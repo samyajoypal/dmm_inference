@@ -13,6 +13,7 @@ import os
 DATASETS = {
     "luad": "tcga_luad_filtered.csv",
     "brca": "tcga_brca_filtered2.csv",
+    "coad": "tcga_coad_filtered.csv",
 }
 
 # ------------------------------------------------------------

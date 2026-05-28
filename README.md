@@ -24,7 +24,7 @@ The repository includes:
 │   └── ...
 │
 ├── real_data/
-│   ├── run_brca_analysis.py
+│   ├── run_coad_analysis.py
 │   ├── run_luad_analysis.py
 │   └── ...
 │
