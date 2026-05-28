@@ -7,7 +7,7 @@ This repository contains the Python implementation and reproducible experiments 
 The repository includes:
 
 - Simulation studies for parameter estimation, consistency analysis, and hypothesis testing
-- Real-data analyses using TCGA BRCA and LUAD gene expression datasets
+- Real-data analyses using TCGA COAD and LUAD gene expression datasets
 - High-dimensional Dirichlet mixture model implementations
 - Likelihood-based inference procedures including Wald, Score, and Likelihood Ratio Tests
 
@@ -170,12 +170,12 @@ cd real_data
 
 ---
 
-## 1. Breast Cancer (TCGA BRCA)
+## 1. Colon Cancer (TCGA COAD)
 
-Run the BRCA analysis:
+Run the COAD analysis:
 
 ```bash
-python run_brca_analysis.py
+python run_coad_analysis.py
 ```
 
 This script performs:
@@ -226,7 +226,7 @@ The repository implements:
 
 The real-data analyses use publicly available TCGA datasets:
 
-- TCGA BRCA (Breast Cancer)
+- TCGA COAD (Colon Cancer)
 - TCGA LUAD (Lung Adenocarcinoma)
 
 After preprocessing and removal of zero-valued genes, the raw read counts are converted into compositional data before fitting the Dirichlet mixture models.
