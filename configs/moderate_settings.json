@@ -1,0 +1,36 @@
+{
+  "calibration_design_sha256": "3394f067a469df2f867f764155245baae5bdede2f37bb2a7ba4b81059bb6fa56",
+  "criterion_protocol": "Frozen finite-interior policy with strict/V1 sensitivity; incomplete grids unresolved",
+  "curvature_relative_tolerance": 1e-07,
+  "density_test_size_per_cell": 20000,
+  "dmm_optimizer": "five-start-with-deterministic-continuation-v1",
+  "higher_failed_likelihood_tolerance": 1e-07,
+  "inference_whitened_score_tolerance": 1e-05,
+  "interval_protocol": "Fixed-K common Louis/OPG evaluator; no post-selection or native comparator interval claim",
+  "kmeans_starts": 20,
+  "legacy_timeout_seconds": 180,
+  "method_timeout_seconds": 180,
+  "mixture_starts": 5,
+  "point_score_max_per_observation": 1e-06,
+  "production_repetitions_per_cell": 100,
+  "production_wall_hours_limit": 9.2,
+  "profile": "production",
+  "publication_selection": "All prespecified cells and failures retained; no favorable-results launch gate",
+  "r_start_timeout_seconds": 60,
+  "resources": {
+    "memory_GiB": 8,
+    "wall_seconds": 33120,
+    "workers": 4
+  },
+  "reuse_protocol": "All paired datasets fresh; engineering pilot excluded from production",
+  "scope": "Two independently calibrated N500 S1/S2 cells; K1..6; no high-dimensional or real-data fits",
+  "selection_policy": "finite-interior-single-observation-support-v2",
+  "selection_sensitivities": [
+    "strict-complete-grid-v2",
+    "finite-interior-single-observation-exception-v1",
+    "finite-interior-single-observation-support-v2"
+  ],
+  "study": "moderate-separation-benchmark-v1",
+  "tasks": 200,
+  "workers": 4
+}

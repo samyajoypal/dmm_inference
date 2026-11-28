@@ -1,0 +1,90 @@
+{
+  "fmvmm/__init__.py": {
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "bytes": 0
+  },
+  "fmvmm/mixtures/DMM_Class.py": {
+    "sha256": "7755d264ade0429e064e994575a27dbf1fc6eebd62702c36a7db44538d97cfae",
+    "bytes": 7882
+  },
+  "fmvmm/mixtures/__init__.py": {
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "bytes": 0
+  },
+  "fmvmm/utils/__init__.py": {
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "bytes": 0
+  },
+  "fmvmm/utils/utils_dmm.py": {
+    "sha256": "d7c9a550a30abb1734df25d75959ac4785ddec03e5c6ba1e2ac6641e54487090",
+    "bytes": 15510
+  },
+  "fmvmm/utils/utils_mixture.py": {
+    "sha256": "f070fae4dc6fe354a39147b5629c6c6ebadcd537163c6d6537ca9cbceebdc0b8",
+    "bytes": 10893
+  },
+  "other_dmm_methods/dmm_gem/core/__init__.py": {
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "bytes": 0
+  },
+  "other_dmm_methods/dmm_gem/core/dirichlet.py": {
+    "sha256": "b8cad19a21915420a96a6248e03d8caafcae839a5129e6065f05bd5b7089e688",
+    "bytes": 2221
+  },
+  "other_dmm_methods/dmm_gem/core/dirmix.py": {
+    "sha256": "89905db9c3347849b0b1bb5e56621398501d7e3419993135d17a0c576820848e",
+    "bytes": 6369
+  },
+  "other_dmm_methods/dmm_gem/dmfit.py": {
+    "sha256": "2af9e705122e894e271f271c9a511ef6a2c455ea4d831163bb8240d44fef66fa",
+    "bytes": 2065
+  },
+  "other_dmm_methods/dmm_gem/tests/dirichlet_test.py": {
+    "sha256": "43602ee23c9577ddafd1b9a5b937cc926e04e61128fad19f45bfe01c16f61dcf",
+    "bytes": 1029
+  },
+  "other_dmm_methods/dmm_newton/cmn_test.py": {
+    "sha256": "382d0e43f2eef99203cc15051ef47969f171841642597b727fc9f278fade7da2",
+    "bytes": 2046
+  },
+  "other_dmm_methods/dmm_newton/contextmn/__init__.py": {
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "bytes": 0
+  },
+  "other_dmm_methods/dmm_newton/contextmn/dirichlet/__init__.py": {
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "bytes": 0
+  },
+  "other_dmm_methods/dmm_newton/contextmn/dirichlet/distribution.py": {
+    "sha256": "2f12717763a3c4ba2d2955409b0c6405f825da803d3d34e6cfcda95e5de58649",
+    "bytes": 1280
+  },
+  "other_dmm_methods/dmm_newton/contextmn/dirichlet/mixturemodel.py": {
+    "sha256": "16010045f8bd2e49b3be0c45fca9608c38123d251cd20a63c63d155b5d58fbcc",
+    "bytes": 4964
+  },
+  "other_dmm_methods/dmm_newton/contextmn/dirichlet/model.py": {
+    "sha256": "7fd621d7ac7f0019b6aac9f7635a8c8e62ecfa920db7be3e3fde1e1f5b11a679",
+    "bytes": 4301
+  },
+  "other_dmm_methods/dmm_newton/contextmn/tagcontext.py": {
+    "sha256": "3042f43509274cf5ce9300ddca93be3ad3948ba6540742bce10d528e234aec12",
+    "bytes": 2486
+  },
+  "other_dmm_methods/vbdmm/DMM.py": {
+    "sha256": "c513265e3ccfa68c2db5f625bbe94d106553d43e7e14bebc59c45f0c24591b5c",
+    "bytes": 6134
+  },
+  "other_dmm_methods/vbdmm/IndIDMM.py": {
+    "sha256": "140d038adcb6618233b6ebde783a7b53e84d0a72a4776c9630c8510e3aa64ce4",
+    "bytes": 5592
+  },
+  "other_dmm_methods/vbdmm/extend_vi.py": {
+    "sha256": "4915a00bc5ceb8072d2ece831d89fee15d09f92b6a99dc97ba11cb73f1080baf",
+    "bytes": 1394
+  },
+  "other_dmm_methods/vbdmm/prob_utils.py": {
+    "sha256": "86622aae4b55e2b7e1aa09733b46840dc50aac7857e56ec924457f19a79cb095",
+    "bytes": 3742
+  }
+}

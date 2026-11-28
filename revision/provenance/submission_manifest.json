@@ -1,0 +1,30 @@
+{
+  "historical_source": {
+    "root": ".",
+    "git_commit": "5b212298a7da47c39ac95f613ea7f3f91f252404",
+    "files": {
+      "fmvmm/__init__.py": {
+        "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+      },
+      "fmvmm/mixtures/__init__.py": {
+        "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+      },
+      "fmvmm/mixtures/DMM_Soft.py": {
+        "sha256": "cdaac953067db4bf2ced7a9f9455c17add941dcc33ceeb0981c33695264ab33a"
+      },
+      "fmvmm/mixtures/_base.py": {
+        "sha256": "8df179e0fc03f7a45a49b916a3dabc8cb06335c0cad32cd9b8c203dd5d8ad440"
+      },
+      "fmvmm/utils/__init__.py": {
+        "sha256": "4c335ba77e8473a54cde378767bf8de672cab1bd659bc22e02670b705ddeaa69"
+      },
+      "fmvmm/utils/utils_dmm.py": {
+        "sha256": "9ff43f5b5f559f7721297b0362c2fd0b3b9ae2c59ec601186016a52cc65cba7f"
+      },
+      "fmvmm/utils/utils_mixture.py": {
+        "sha256": "256fe27b98e7d914002a85591c683869704aa47d2a39d3ead1acb00b5ea18ae4"
+      }
+    },
+    "scope": "Exact source subset imported by the historical DMM_Soft meanprecision baseline."
+  }
+}

@@ -1,255 +1,128 @@
-# Likelihood-Based Inference for Dirichlet Mixture Models
+# Likelihood-based inference for Dirichlet mixture models
 
-This repository contains the Python implementation and reproducible experiments for the paper:
+This directory contains the numerical code and frozen simulation designs for likelihood-based inference for a Dirichlet mixture model (DMM). It includes likelihood fitting, observed information, nuisance-adjusted score tests, Wald tests, likelihood-ratio tests, parameter intervals, component-number selection and the high-dimensional scalar precision correction. The scientific modules are recorded in `SOURCE_MANIFEST.json`.
 
-> **Likelihood-Based Inference for Dirichlet Mixture Models via Unconstrained Parametrization**
-
-The repository includes:
-
-- Simulation studies for parameter estimation, consistency analysis, and hypothesis testing
-- Real-data analyses using TCGA COAD and LUAD gene expression datasets
-- High-dimensional Dirichlet mixture model implementations
-- Likelihood-based inference procedures including Wald, Score, and Likelihood Ratio Tests
-
----
-
-# Repository Structure
-
-```text
-.
-├── sim_dmm/
-│   ├── run_sims.py
-│   ├── run_consistency.py
-│   ├── run_tests_suite_full.py
-│   └── ...
-│
-├── real_data/
-│   ├── run_coad_analysis.py
-│   ├── run_luad_analysis.py
-│   └── ...
-│
-├── requirements.txt
-└── README.md
-```
-
----
-
-# Installation
-
-## Git LFS Requirement
-
-This repository uses Git Large File Storage (Git LFS) for large datasets.
-
-Before cloning, install Git LFS:
-
-### Ubuntu/Debian
+The public study code is on the `publication/reproducible-study-20261128` branch. The default `main` branch preserves the earlier repository. Clone the study branch and enter it before running the commands:
 
 ```bash
-sudo apt install git-lfs
-git lfs install
-```
-
-### macOS (Homebrew)
-
-```bash
-brew install git-lfs
-git lfs install
-```
-
-### Windows
-
-Install from:
-
-https://git-lfs.github.com/
-
-Then initialize:
-
-```bash
-git lfs install
-```
-
-Clone the repository:
-
-```bash
-git clone git@github.com:samyajoypal/dmm_inference.git
+GIT_LFS_SKIP_SMUDGE=1 git clone --branch publication/reproducible-study-20261128 https://github.com/samyajoypal/dmm_inference.git
 cd dmm_inference
 ```
-The large TCGA datasets will be downloaded automatically via Git LFS.
 
-Install all required Python packages:
+Use the commands below from this directory. The older repository files and their results are retained separately. Outputs are created in new directories; existing files are never replaced. Numerical differences can arise across library versions, processors and optimisation implementations. Failed fits, unavailable intervals and incomplete candidate grids must be retained when summarising a run.
 
-```bash
-pip install -r requirements.txt
-```
+## Environment and quick check
 
-We recommend using a virtual environment.
-
-Example:
+Use Linux and Python 3.11. The original implementation uses process alarms; Windows is not supported. Create an isolated environment:
 
 ```bash
-python -m venv venv
-source venv/bin/activate
-pip install -r requirements.txt
+python3.11 -m venv .venv
+source .venv/bin/activate
+python -m pip install -r requirements.txt
+python smoke_check.py
+python reproduce.py --help
 ```
 
----
+`smoke_check.py` uses small synthetic arrays only. It checks imports, source fingerprints, frozen task counts, efficient information calculations and the precision-correction derivatives. It does not launch a study. The bundled historical `fmvmm` subset is MIT-licensed and is used only for the original mean/precision fitting baseline; do not replace it with a different installed version.
 
-# Simulation Studies
-
-All simulation experiments are located inside the `sim_dmm` directory.
-
-Change into the simulation directory:
+All commands use one numerical thread. For long runs, use a scheduler or a detached process. For example:
 
 ```bash
-cd sim_dmm
+nohup .venv/bin/python reproduce.py original --reported-only --output runs/original > original.log 2>&1 &
+tail -f original.log
 ```
 
-## 1. Parameter Estimation Simulations
+A run directory must not already exist. `--limit 1` limits a simulation command to its first planned dataset for an execution check; such checks are not Monte Carlo results.
 
-Run the main simulation study:
+## Original simulation design
 
 ```bash
-python run_sims.py
+python reproduce.py original --reported-only --output runs/original
 ```
 
-This script performs:
+This runs the four estimation scenarios, four sample sizes for consistency and uncertainty assessment, all four null-size experiments, and test T4 power, including its six-point curve. The complete original 8,000-dataset design, including the diagnostic T1–T3 power experiments, is available by omitting `--reported-only`. Only T4 is used for the paper's power presentation. Seeds, sample sizes and generating parameters come from `revision/campaign_design.py`. T4 uses the saved-data component-assignment search in `revision/run_power_retry.py`; initial records and subsequent search records are both retained.
 
-- Parameter estimation
-- Standard error estimation
-- Confidence interval evaluation
-- Coverage probability analysis
+Each dataset produces JSON containing fitting diagnostics, parameter estimates, standard errors, interval endpoints and test results. `summary.json` reports bias, root mean squared error, empirical standard deviation, mean standard error, coverage and valid denominators. The historical sampling scheme and mean/precision starting fit are preserved; constrained models are maximised under their actual restrictions.
 
----
+## Moderate-separation comparisons and component-number selection
 
-## 2. Consistency Experiments
+The frozen design has two settings, each with 100 fresh datasets of size 500. It evaluates the candidate component counts 1–6 and retains the prespecified finite-interior policy and its sensitivity analyses. It includes fixed-component parameter and density comparisons and under-/over-fitted DMM diagnostics.
 
-Run the consistency study:
+Install R, development tools required by its packages, and the unchanged `Compositional` 8.5 source release into a separate library. Obtain `Compositional_8.5.tar.gz` from the [CRAN package archive](https://cran.r-project.org/src/contrib/Archive/Compositional/) if it is no longer the current release. Then:
 
 ```bash
-python run_consistency.py
+mkdir -p Rlibrary
+Rscript --vanilla revision/setup_realdata_compositional.R Rlibrary Compositional_8.5.tar.gz
+python reproduce.py moderate --r-library Rlibrary --without-native --output runs/moderate
 ```
 
-This script evaluates:
+This command runs DMM, `Compositional::mix.diri`, Gaussian mixtures, K-means, Ward and spectral clustering. The log-ratio transformations, start budgets and numerical tolerances are fixed in the supplied modules/configuration. The output explicitly records that the four separately sourced historical implementations are excluded. Common observed-information and outer-product-of-gradients intervals at returned DMM estimates are evaluation procedures; they are not intervals supplied by the comparator packages.
 
-- RMSE behavior as sample size increases
-- Empirical consistency of parameter estimators
-
----
-
-## 3. Hypothesis Testing Simulations
-
-Run the testing framework:
+To include all four historical implementations, first follow [COMPARATORS.md](COMPARATORS.md), then omit `--without-native`:
 
 ```bash
-python run_tests_suite_full.py
-python run_power_curves.py
+python reproduce.py import-native --source /path/to/provided/native/source/tree
+python reproduce.py moderate --r-library Rlibrary --output runs/moderate-all
 ```
 
-This script performs:
+The native sources are not bundled because no redistribution licence was identified for three upstream repositories. Their historical compatibility adaptations and exact file hashes are documented. The importer refuses different source bytes; it never patches another author's implementation. Fresh upstream downloads alone do not reproduce these historical interfaces.
 
-- Wald tests
-- Score tests
-- Likelihood Ratio Tests (LRT)
+## High-dimensional precision and test calibration
 
-for multiple null hypotheses under both:
-
-- Empirical size studies
-- Empirical power studies
-
----
-
-# Real Data Analysis
-
-The real-data applications are located inside the `real_data` directory.
-
-Change into the directory:
+These are substantial computations. Production workers require a Slurm compute allocation; the preparation command performs no fitting:
 
 ```bash
-cd real_data
+python reproduce.py highdim-prepare --output runs/highdim
 ```
 
----
+The four settings use 100 datasets each, sample size 500, two equally weighted components, dimension 10,000 or 15,000, and reversed half-block shape values `(2,4)` or `(2,6)`. Each task fits four starts. Ordinary and corrected scalar precision intervals are saved together with all diagnostics. The correction is evaluated for these separated simulation settings; it is not automatically applied to the real data.
 
-## 1. Colon Cancer (TCGA COAD)
-
-Run the COAD analysis:
+Submit this template from the code directory after activating the environment. Add your institution's partition/account options when required:
 
 ```bash
-python run_coad_analysis.py
+sbatch --array=0-399%2 --cpus-per-task=1 --mem=16G --time=04:00:00 \
+  --export=ALL --wrap='export OPENBLAS_NUM_THREADS=1 OMP_NUM_THREADS=1 MKL_NUM_THREADS=1 NUMEXPR_NUM_THREADS=1; python -m revision.precision_validation_production_worker --task-index "$SLURM_ARRAY_TASK_ID" --output-dir runs/highdim/results'
 ```
 
-This script performs:
-
-- High-dimensional DMM clustering
-- Parameter estimation
-- Inference for mixing proportions and precision parameters
-- Gene-level differential compositional analysis
-- t-SNE visualization
-- Confidence interval construction
-
----
-
-## 2. Lung Cancer (TCGA LUAD)
-
-Run the LUAD analysis:
+After those tasks finish, run the global-null calibration on exactly their saved data and unrestricted fits:
 
 ```bash
-python run_luad_analysis.py
+sbatch --array=0-399%2 --cpus-per-task=1 --mem=16G --time=04:00:00 \
+  --export=ALL --wrap='export OPENBLAS_NUM_THREADS=1 OMP_NUM_THREADS=1 MKL_NUM_THREADS=1 NUMEXPR_NUM_THREADS=1; python -m revision.highdim_global_validation_worker --task-index "$SLURM_ARRAY_TASK_ID" --source-run-dir runs/highdim --output-dir runs/highdim-tests'
 ```
 
-This script performs:
+The test worker authenticates its input and numerical source files. Do not edit the source between estimation and calibration. Summarise the complete studies with:
 
-- High-dimensional DMM clustering
-- Parameter estimation
-- Inference procedures
-- Differential gene analysis
-- Visualization and uncertainty quantification
+```bash
+python -m revision.summarize_precision_validation --results runs/highdim --output-dir runs/highdim-summary --expected-tasks 400
+python -m revision.summarize_highdim_global_validation --results-dir runs/highdim-tests --output-dir runs/highdim-tests-summary
+```
 
----
+These summaries retain every planned task and distinguish numerical availability from coverage and test calibration.
 
-# Main Features
+Monitor with `squeue -u "$USER"`, `sacct -j JOB_ID --format=JobID,State,Elapsed,MaxRSS`, and the per-task `progress.json`/`result.json` files. `%2` limits simultaneous tasks; choose it according to your allocation.
 
-The repository implements:
+## LUNG and COAD applications
 
-- Soft EM estimation for Dirichlet mixture models
-- High-dimensional Dirichlet parameter estimation
-- Louis information matrix
-- Empirical score-based covariance estimation
-- Wald confidence intervals
-- Likelihood Ratio Tests (LRT)
-- Score (Lagrange Multiplier) tests
-- High-dimensional approximation methods
+The exact public expression-input files can be downloaded with hash verification:
 
----
+```bash
+python download_data.py --output data/downloads
+python reproduce.py realdata-prepare --data data/downloads --output data/prepared
+```
 
-# Datasets
+Preparation removes genes containing any zero and closes each remaining row to sum to one. It performs no fitting. This gives LUNG (`luad` in filenames): 594 observations and 15,536 genes; COAD: 521 observations and 13,111 genes. Class labels are retained for external evaluation, never passed to the optimiser. The source expression collection is openly available from [Zenodo](https://zenodo.org/records/61982); raw sequencing files are not included here. The processed data and analysis code are also available from the authors upon request. See [DATA.md](DATA.md) for the source and exact-input distinction.
 
-The real-data analyses use publicly available TCGA datasets:
+Run the following commands inside a Slurm compute job with one CPU, 16 GiB memory and a one-hour limit. Repeat selection for `--K 1` through `--K 6` and for both dataset names; use separate output directories:
 
-- TCGA COAD (Colon Cancer)
-- TCGA LUAD (Lung Adenocarcinoma)
+```bash
+python reproduce.py realdata selection --dataset luad --K 2 --inputs data/prepared --output runs/luad-K2
+python reproduce.py realdata comparison --dataset luad --method compositional --r-library Rlibrary --inputs data/prepared --output runs/luad-compositional
+python reproduce.py realdata inference --dataset luad --fit runs/luad-K2/result.json --inputs data/prepared --output runs/luad-inference
+```
 
-After preprocessing and removal of zero-valued genes, the raw read counts are converted into compositional data before fitting the Dirichlet mixture models.
+The K=2 search uses the unchanged archived parameter starting values supplied in `data/starting_values/` plus five fresh starts. Other K use their fixed fresh-start budgets. Comparison methods and their two-start budgets are listed by `python reproduce.py realdata --help`; these are feasibility comparisons. The Gaussian-mixture options use diagonal covariance after a log-ratio transformation. No full-covariance high-dimensional Gaussian mixture is claimed.
 
----
+Inference reads the selected K=2 fit without re-optimising it, calculates ordinary weight/precision intervals, and fits the equal-weight and equal-precision restrictions. It is conditional on K and the selected local solution; the computation does not establish real-data high-dimensional coverage. Gene-specific intervals can be calculated with `revision.realdata_inference.scalar_targets(..., gene_indices=[...])`; use the preserved gene order and state how genes were selected. `revision.realdata_silhouette.distance_matrices` and `summarize_silhouette` evaluate saved assignments using Aitchison and raw-composition Euclidean distances without refitting.
 
-# Reproducibility
-
-All figures, tables, simulation studies, and real-data analyses reported in the paper can be reproduced directly from the scripts provided in this repository.
-
----
-
-# Citation
-
-If you use this repository or the associated methodology in your work, please cite the corresponding paper.
-
----
-
-# Contact
-
-For questions, suggestions, or collaborations, please contact:
-
-**Samyajoy Pal**  
-RPTU Kaiserslautern-Landau  
-Chair of Data Analytics  
-Email: samyajoy.pal@rptu.de
+Only the portable entry points documented here are supported for this release. Some retained modules also contain internal archival freeze/report commands whose original private run directories are not distributed. Their numerical functions are included for traceability; use `reproduce.py` rather than those internal preparation commands.

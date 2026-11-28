@@ -1,0 +1,421 @@
+{
+  "files": [
+    {
+      "path": ".gitignore",
+      "bytes": 110,
+      "sha256": "ef2e8d78b97622fb6d4fdb2ea4229e270a1bc2bba732e210e071d02c5bcfaec6"
+    },
+    {
+      "path": "COMPARATORS.md",
+      "bytes": 3636,
+      "sha256": "877817d55644f894f2e00ff1b4f883a1ce4814161a89800f19978aa076e43cd4"
+    },
+    {
+      "path": "DATA.md",
+      "bytes": 2435,
+      "sha256": "b1581d403ec2fcadc6d2ff8cc36f7a4d28c7333fd71bb8928c34adb42b41a114"
+    },
+    {
+      "path": "README.md",
+      "bytes": 10935,
+      "sha256": "e7248698f4b932ccadcdd8cfebc3b59d31a448e0f51553e294f2e3f835d8d301"
+    },
+    {
+      "path": "SOURCE_MANIFEST.json",
+      "bytes": 22716,
+      "sha256": "e0ae246138a4d498696f195330f48d3a30ae0bc6aa39cc7be598902ebfcf6741"
+    },
+    {
+      "path": "VALIDATION.json",
+      "bytes": 2112,
+      "sha256": "958e59cf598544a71695f4e27f17da94a36bcecc926766d1231e45bd5ea6187a"
+    },
+    {
+      "path": "configs/moderate_design.json",
+      "bytes": 1506,
+      "sha256": "3394f067a469df2f867f764155245baae5bdede2f37bb2a7ba4b81059bb6fa56"
+    },
+    {
+      "path": "configs/moderate_settings.json",
+      "bytes": 1588,
+      "sha256": "151f8189d512b428e3a4d854086a88daff37645f3e9e6c7a2a55be838e555870"
+    },
+    {
+      "path": "configs/native_sources.json",
+      "bytes": 3350,
+      "sha256": "3bae5058eb8896e46dc74978e869b9e660719189577ea80e52bfbd8c55a75103"
+    },
+    {
+      "path": "data/starting_values/coad/genes.npy",
+      "bytes": 786788,
+      "sha256": "0283cb461b81223b8767f12a772862032aba59929f4ed391bd707e3d8d43f4d9"
+    },
+    {
+      "path": "data/starting_values/coad/saved_alpha.npy",
+      "bytes": 209904,
+      "sha256": "598df80170373866253a758b869b16992e0ec5a7949aed0b7cb71de003f27d8d"
+    },
+    {
+      "path": "data/starting_values/coad/saved_pi.npy",
+      "bytes": 144,
+      "sha256": "6bd2a168b952d4e0769f2a990145f4455aac9352acf86b808ed57196a14ce55a"
+    },
+    {
+      "path": "data/starting_values/luad/genes.npy",
+      "bytes": 932288,
+      "sha256": "d9250c24c528f19225039c05c5c89b6040aaab50c1a8f55d322daa05facca631"
+    },
+    {
+      "path": "data/starting_values/luad/saved_alpha.npy",
+      "bytes": 248704,
+      "sha256": "8d55284aad6b71344ae7ac18d3e3ff87186fca68e0a00d62164ddebe9fedd963"
+    },
+    {
+      "path": "data/starting_values/luad/saved_pi.npy",
+      "bytes": 144,
+      "sha256": "aa19d8714164b14bcc6e93d00cca1b6092f06302629efa87361796eeb896737a"
+    },
+    {
+      "path": "download_data.py",
+      "bytes": 2216,
+      "sha256": "1425d1400d7b9531908a0331341bd4e89d2839535e01599a5d0eca4320230e78"
+    },
+    {
+      "path": "fmvmm/__init__.py",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "fmvmm/mixtures/DMM_Soft.py",
+      "bytes": 34170,
+      "sha256": "cdaac953067db4bf2ced7a9f9455c17add941dcc33ceeb0981c33695264ab33a"
+    },
+    {
+      "path": "fmvmm/mixtures/__init__.py",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "fmvmm/mixtures/_base.py",
+      "bytes": 7658,
+      "sha256": "8df179e0fc03f7a45a49b916a3dabc8cb06335c0cad32cd9b8c203dd5d8ad440"
+    },
+    {
+      "path": "fmvmm/utils/__init__.py",
+      "bytes": 228,
+      "sha256": "4c335ba77e8473a54cde378767bf8de672cab1bd659bc22e02670b705ddeaa69"
+    },
+    {
+      "path": "fmvmm/utils/utils_dmm.py",
+      "bytes": 32920,
+      "sha256": "9ff43f5b5f559f7721297b0362c2fd0b3b9ae2c59ec601186016a52cc65cba7f"
+    },
+    {
+      "path": "fmvmm/utils/utils_mixture.py",
+      "bytes": 9198,
+      "sha256": "256fe27b98e7d914002a85591c683869704aa47d2a39d3ead1acb00b5ea18ae4"
+    },
+    {
+      "path": "licenses/fmvmm-MIT.txt",
+      "bytes": 1068,
+      "sha256": "61d17e6bb3674d420e5e3622c481cb9a94ca9c1b17c60ba716fcea6261943992"
+    },
+    {
+      "path": "reproduce.py",
+      "bytes": 11566,
+      "sha256": "8dce0116bc8dea298879e2d54e569eb4809ea0782f847e766f9752de2b55d397"
+    },
+    {
+      "path": "requirements-native.txt",
+      "bytes": 119,
+      "sha256": "46325677ee6e78d68aba75bac54197abbb9ea76c202756c98adf5770bf5195ed"
+    },
+    {
+      "path": "requirements.txt",
+      "bytes": 193,
+      "sha256": "5bd55b7e76736e50e7f2b0bc10cdde1b79c29e962234fa6bd28af377c979e3bc"
+    },
+    {
+      "path": "revision/__init__.py",
+      "bytes": 306,
+      "sha256": "b51a4ce911e0299659f93e50dd12d3b02b8be18e1f45f7bb8c2dad733870a136"
+    },
+    {
+      "path": "revision/archive_impact.py",
+      "bytes": 15874,
+      "sha256": "4965ba398860d3f318e3631c4ef51e134f94bbb87cc871dc82fe16a230af0663"
+    },
+    {
+      "path": "revision/benchmark_core.py",
+      "bytes": 16663,
+      "sha256": "261b9998489b7f1dcbe4be2b7ea8e373c92cd5bcb20afd38f1517ca678d73b41"
+    },
+    {
+      "path": "revision/benchmark_design.py",
+      "bytes": 5024,
+      "sha256": "a705cd1c9e39ec828acb40f2f06aacbb83431d7a52012bac4a33ef1e8733ecea"
+    },
+    {
+      "path": "revision/benchmark_inference.py",
+      "bytes": 5683,
+      "sha256": "bbb439bf41a18d0b069ca82b2671449585b3607d036caacaa4e143f27bbeaee9"
+    },
+    {
+      "path": "revision/benchmark_legacy.py",
+      "bytes": 5465,
+      "sha256": "7de68918072a32707afa0761310522cd63d1a0f62cb6f988007b07f63fac0a23"
+    },
+    {
+      "path": "revision/benchmark_runner.py",
+      "bytes": 35208,
+      "sha256": "ec65d141c257a6ff3b190305439b32f76096bd85d655982d4ae51bf777d48dbe"
+    },
+    {
+      "path": "revision/campaign_design.py",
+      "bytes": 7720,
+      "sha256": "9349eb24d30e99c2f64105d651dbcd9764766dd8b9abd8877fb5f30e53fb62de"
+    },
+    {
+      "path": "revision/campaign_plots.py",
+      "bytes": 11635,
+      "sha256": "476e58a5a27374e499cb2defcc86586d85cc475c7f1e66c91f148a01d942be96"
+    },
+    {
+      "path": "revision/campaign_summary.py",
+      "bytes": 25097,
+      "sha256": "ab442b0c78452919e2443d1ee293b2d252adcfcaf7f00a3e0b239c5a1d0e6efc"
+    },
+    {
+      "path": "revision/campaign_worker.py",
+      "bytes": 16041,
+      "sha256": "4185c6eb5f7c3cb5b1889f1cf9fd2aa51b5f315d50794a6043ce390762475a03"
+    },
+    {
+      "path": "revision/comparison_estimation.py",
+      "bytes": 22825,
+      "sha256": "fce983a96aa1b41f4b5d314b5d51393ca0da84b80b96aad218d1ac55bac69d76"
+    },
+    {
+      "path": "revision/compositional_adapter.R",
+      "bytes": 3913,
+      "sha256": "93d5a2b5a04ef47771969b19f2f439771eff912cd5cb3ad4d52998eb6cec040d"
+    },
+    {
+      "path": "revision/em_bridge.py",
+      "bytes": 14472,
+      "sha256": "d1d54cb8aef2646b41447faa35c2673ff4fa6d0ee98c9685dc8c1892ca9c904a"
+    },
+    {
+      "path": "revision/finite_interior_selection_v2.py",
+      "bytes": 2901,
+      "sha256": "11f0895c3bd037aacc0bcce4b59b2aa398d4538fb4956d0d8aa0e201902f23f5"
+    },
+    {
+      "path": "revision/fitting.py",
+      "bytes": 17180,
+      "sha256": "97b25f567e556d859c59e2bf4dcd245c625a3943978d4df6d2d95eed460c5b30"
+    },
+    {
+      "path": "revision/highdim_fitting.py",
+      "bytes": 17988,
+      "sha256": "1665ecc7da4c0dbf0fd753dff572bf36c58b5e28b1994fecdb84bdff1528f62d"
+    },
+    {
+      "path": "revision/highdim_global_validation_worker.py",
+      "bytes": 19648,
+      "sha256": "bb924f89535e66013733c11833365358c26d715c8279f020826c2a162aa64cad"
+    },
+    {
+      "path": "revision/highdim_information.py",
+      "bytes": 7904,
+      "sha256": "ea79ab110028ac53a579dbcdcbea43940ed120962ad7edd89c78fffb272765be"
+    },
+    {
+      "path": "revision/highdim_production_worker.py",
+      "bytes": 13872,
+      "sha256": "576d3cf7019e7aa816c344a018e2f4e6fa7d8d2f5002d6e0db054033e0e8d695"
+    },
+    {
+      "path": "revision/highdim_worker.py",
+      "bytes": 17396,
+      "sha256": "b3612c78204add06a42e878caeab855e7c199cf26cca122dfa7d8ea5be29407b"
+    },
+    {
+      "path": "revision/hypotheses.py",
+      "bytes": 4889,
+      "sha256": "270315a93078eab088a3284e5348ce708e65a9e183194d3fe26d346001eae75c"
+    },
+    {
+      "path": "revision/inference.py",
+      "bytes": 13702,
+      "sha256": "aa58b8aef528fd4bac13f50c33e8c00aa6d80d4e99c883102cf7a6f1122ee741"
+    },
+    {
+      "path": "revision/likelihood.py",
+      "bytes": 6142,
+      "sha256": "b4bf6e57ea7272fea8bff252a8eddee1cd88bd0e0bd8c3ab01f835b32be5b573"
+    },
+    {
+      "path": "revision/moderate_benchmark_assessment.py",
+      "bytes": 11245,
+      "sha256": "c80c2da4e4145e9bc7d8c3eb1fd4818608789e888d0dc065eaf8acd83945bdee"
+    },
+    {
+      "path": "revision/moderate_benchmark_design.py",
+      "bytes": 5559,
+      "sha256": "8bc23ec9fe45fb90c09133068ce25d41adb606806e5cf24235d8e2e2b283efd0"
+    },
+    {
+      "path": "revision/moderate_benchmark_runner.py",
+      "bytes": 15225,
+      "sha256": "63d0318923b103cc07ea0f8a48ef9c3bff56715bad6bf08ae074265562e826a1"
+    },
+    {
+      "path": "revision/moderate_fit.py",
+      "bytes": 6560,
+      "sha256": "9427c392539689e46888cd6133430151340f6785df41dadba110ee20d2d0bb5d"
+    },
+    {
+      "path": "revision/opg.py",
+      "bytes": 3368,
+      "sha256": "9050110dffde2293eac11250146aaaf98509aa0998c1d916898ebc264a0120dc"
+    },
+    {
+      "path": "revision/power_initials.py",
+      "bytes": 4345,
+      "sha256": "e3ec076230b8d45bff4d30726102a81a8cd7012c8850a30394a0622555eec50a"
+    },
+    {
+      "path": "revision/power_polish.py",
+      "bytes": 7603,
+      "sha256": "c344bfa3b6c4f6d8da24a96a3b0d3330129654e599816116f75f62ac8ec8a53a"
+    },
+    {
+      "path": "revision/precision_bias_correction.py",
+      "bytes": 5201,
+      "sha256": "3482b2c73a0748cd8d538e3f0f70be2110267ba1a62438f898aa54a8a1787325"
+    },
+    {
+      "path": "revision/precision_validation_production_worker.py",
+      "bytes": 7338,
+      "sha256": "d569e517b8863bc9c09e1d95e474e572bb9b69bf4bdbd7e664f1ba7559950013"
+    },
+    {
+      "path": "revision/precision_validation_worker.py",
+      "bytes": 9545,
+      "sha256": "99a92228a5bfa8c39819f48739e5507475f521aa99177fad0f88fcfab5428677"
+    },
+    {
+      "path": "revision/provenance/submission_manifest.json",
+      "bytes": 1137,
+      "sha256": "1ebdd0b4f8f1569ca56beb6469990ab46e0b397484ae609e6c91bc47b0041647"
+    },
+    {
+      "path": "revision/realdata_comparators.py",
+      "bytes": 19374,
+      "sha256": "ae72dea62c00a3ef8084782d6f4b01626ef8aecba6be805beea153678f22a101"
+    },
+    {
+      "path": "revision/realdata_compositional_adapter.R",
+      "bytes": 2901,
+      "sha256": "c340a474f3534d77254f4c664a81ed5bcf89dd4125f2bc29a51bd3069c0d35f0"
+    },
+    {
+      "path": "revision/realdata_fitting.py",
+      "bytes": 21328,
+      "sha256": "184261ee74b4e6221ef40609d0cd77dafc2eba63742aa95e33321acb10feccc1"
+    },
+    {
+      "path": "revision/realdata_inference.py",
+      "bytes": 10557,
+      "sha256": "eac42fed80ff73a8b248c22df1d8d91cdf4a1af439d03fa517d9a6cfcec0335c"
+    },
+    {
+      "path": "revision/realdata_information.py",
+      "bytes": 16558,
+      "sha256": "61890a135f6b8b9026a64a3be3a24e763e2c0719d4bba5598c729348045e6acd"
+    },
+    {
+      "path": "revision/realdata_runner.py",
+      "bytes": 13782,
+      "sha256": "a4630523685386e2883e22a11d352e71ce659d5f360d7fc9bbf9247a79e25670"
+    },
+    {
+      "path": "revision/realdata_selection.py",
+      "bytes": 12544,
+      "sha256": "c1fcc48f05c23efa329b4b630195318719cab30e0290a9ffd670a7bef3012485"
+    },
+    {
+      "path": "revision/realdata_silhouette.py",
+      "bytes": 15679,
+      "sha256": "71d19aab29dbcd3f8c448c413295d5d711236cf2ce36133f5b02b9c1971b0009"
+    },
+    {
+      "path": "revision/records.py",
+      "bytes": 3333,
+      "sha256": "17bc92bf56a7a909c88b4ce309016ef4d5c89496eb03e66aef2e9a1dc4c098dd"
+    },
+    {
+      "path": "revision/regular_local_selection.py",
+      "bytes": 18186,
+      "sha256": "09e174b695d6cc6cb82893264e89afb9725a60bb6a95198acf4bec3b7bbfe364"
+    },
+    {
+      "path": "revision/run_calibration.py",
+      "bytes": 15094,
+      "sha256": "eb0ff39393983aaa6430ac838df6bb1c1e1a9bbe34b9cde0099448accdc68ebb"
+    },
+    {
+      "path": "revision/run_campaign.py",
+      "bytes": 14216,
+      "sha256": "233248887161a01022eb5b6213626a07d9e6addefcbf751799263c47e1acb2e2"
+    },
+    {
+      "path": "revision/run_power_retry.py",
+      "bytes": 15869,
+      "sha256": "9e7acae6d0d438c4622696ac75e8f0d0b97ccc628b855d7e15246377ffe94964"
+    },
+    {
+      "path": "revision/run_validation.py",
+      "bytes": 5658,
+      "sha256": "9c900f358577e066948bc82d3fdbf33e067ae4a5965c2f7cb1701c0f8cb73cf3"
+    },
+    {
+      "path": "revision/separation_calibration.py",
+      "bytes": 12615,
+      "sha256": "2efa520acdc5c3128e782d880f126d60a8ba4d5124cd006f48f5e66b8d3e07f0"
+    },
+    {
+      "path": "revision/setup_realdata_compositional.R",
+      "bytes": 2610,
+      "sha256": "197df40844f9c81ec8b29f07e3b02a7bbe37dff82bc4bfd5aa3bf777ecbb6da7"
+    },
+    {
+      "path": "revision/summarize_highdim_global_validation.py",
+      "bytes": 16291,
+      "sha256": "cd3bc9229a1871978b3d44791305d0b0a1bfac6679370ea710ce16263070e679"
+    },
+    {
+      "path": "revision/summarize_precision_validation.py",
+      "bytes": 16677,
+      "sha256": "ecf3e86f33284518e49f8ce07bcf54dc9ba78198e71fae8c52d30e935a818f18"
+    },
+    {
+      "path": "sim_dmm/fit.py",
+      "bytes": 1524,
+      "sha256": "faba032fa10d3a1ad2f4e0948371a89c65478bf7de54bece714bd01f217e3dcf"
+    },
+    {
+      "path": "sim_dmm/scenarios.py",
+      "bytes": 3104,
+      "sha256": "64601bf78687e275efcd04f8954342fa581413d1ca6e3ff25d19a82a396a9474"
+    },
+    {
+      "path": "smoke_check.py",
+      "bytes": 2633,
+      "sha256": "b2791b310264dbab53527a0ca39d8c2ab6096e012efe8e7b3416403c7672a8fb"
+    }
+  ],
+  "total_files_excluding_manifest": 83,
+  "total_bytes_excluding_manifest": 2950903
+}

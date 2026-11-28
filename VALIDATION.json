@@ -1,0 +1,35 @@
+{
+  "date": "2026-11-28",
+  "environment": {
+    "python": "3.11",
+    "numpy": "1.25.2",
+    "scipy": "1.10.1",
+    "pandas": "2.1.4",
+    "scikit-learn": "1.7.2"
+  },
+  "passed": [
+    "Python syntax for all included Python modules",
+    "Imports of original-simulation, moderate-benchmark, high-dimensional and real-data modules",
+    "Hashes of all copied scientific modules and starting-value files",
+    "Historical meanprecision baseline module fingerprints",
+    "Frozen design sizes: original 8000, moderate 200, high-dimensional 400; specifications only",
+    "Small synthetic structured-information solve against dense observed information",
+    "First-order precision-bias analytic gradient against central finite differences",
+    "Public CLI help for reproduce.py and both high-dimensional summary tools",
+    "highdim-prepare generated 400 specifications and copied code without generating data",
+    "Unauthenticated public LUNG/COAD HTTP HEAD returned 200 and expected content lengths",
+    "No manuscript/supplement/reviewer files, private paths, actual cluster host/account/user names, email addresses or token patterns found; at-sign matches were matrix products"
+  ],
+  "limits": [
+    "No new simulation, real-data fit or high-dimensional calculation was run for packaging.",
+    "The existing recovered Python environment was used; a fresh network-dependent pip installation was not performed.",
+    "Native historical comparators require separately supplied, hash-matching source trees and requirements-native.txt; their original code is not redistributed.",
+    "The documented portable entry points bypass internal archived freeze/report commands that reference undistributed historical run directories.",
+    "Third-party R installation was not repeated; supplied installer pins unchanged Compositional 8.5 but dependencies follow the installed R environment."
+  ],
+  "largest_generated_matrix": [
+    200,
+    3
+  ],
+  "scientific_changes": "None. Two source-path defaults and a reduced, sanitised historical-module manifest were adapted; numerical module functions are unchanged."
+}
