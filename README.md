@@ -1,5 +1,7 @@
 # Likelihood-Based Inference for Dirichlet Mixture Models
 
+The current study code, tested entry points, dependency instructions and data-access details are available on the [public study-code branch](https://github.com/samyajoypal/dmm_inference/tree/publication/reproducible-study-20261128). The scientific code and data on this branch are preserved.
+
 This repository contains the Python implementation and reproducible experiments for the paper:
 
 > **Likelihood-Based Inference for Dirichlet Mixture Models via Unconstrained Parametrization**
@@ -244,12 +246,3 @@ All figures, tables, simulation studies, and real-data analyses reported in the 
 If you use this repository or the associated methodology in your work, please cite the corresponding paper.
 
 ---
-
-# Contact
-
-For questions, suggestions, or collaborations, please contact:
-
-**Samyajoy Pal**  
-RPTU Kaiserslautern-Landau  
-Chair of Data Analytics  
-Email: samyajoy.pal@rptu.de
