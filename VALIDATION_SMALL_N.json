@@ -1,0 +1,31 @@
+{
+  "date": "2026-12-03",
+  "scope": "Portable Scenario 1 N100/N200 extension; replay of the same frozen production datasets for code validation",
+  "production_tasks_verified": 200,
+  "sample_sizes": [
+    100,
+    200
+  ],
+  "datasets_per_sample_size": 100,
+  "valid_point_estimates": 200,
+  "valid_louis_intervals": 200,
+  "valid_opg_intervals": 200,
+  "all_sample_hashes_identical_to_recorded_study": true,
+  "all_parameter_estimates_and_intervals_identical_to_recorded_study": true,
+  "all_96_method_parameter_sample_size_summary_rows_identical": true,
+  "summary_csv_byte_identical": true,
+  "existing_output_directory_refused_without_modification": true,
+  "original_8000_task_design_unchanged": true,
+  "opg_numerical_function_bodies_unchanged": true,
+  "failure_denominator_check": "All 200 synthetic unavailable-fit records retained in 96 parameter/method summary rows",
+  "environment": {
+    "python": "3.11",
+    "numpy": "1.25.2",
+    "scipy": "1.10.1"
+  },
+  "limits": [
+    "The existing compatible environment was used; a new dependency installation was not performed.",
+    "No high-dimensional or real-data fit was run.",
+    "Runtime values are not compared across executions."
+  ]
+}

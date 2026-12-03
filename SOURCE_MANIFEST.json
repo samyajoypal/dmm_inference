@@ -483,12 +483,20 @@
       "source_sha256": "cd3bc9229a1871978b3d44791305d0b0a1bfac6679370ea710ce16263070e679",
       "release_sha256": "cd3bc9229a1871978b3d44791305d0b0a1bfac6679370ea710ce16263070e679",
       "adapted": false
+    },
+    {
+      "path": "revision/opg_supplement.py",
+      "source": "revision/opg_supplement.py",
+      "source_sha256": "719177ba62e4ed08605e9f60f16fdf55426ccd3c2ba3e7c9b2721d4f5433f4e7",
+      "release_sha256": "3368c347a02f73acc89085a9ad2f94acc4e4a63c0bfcb42cf8fa7273e596c060",
+      "adapted": true
     }
   ],
   "adaptations": [
     "benchmark_runner: replace machine-specific comparator source root with vendor/legacy.",
     "moderate_benchmark_design: move unchanged frozen calibration JSON to configs/.",
-    "historical source manifest: retain only imported MIT-licensed baseline modules, omit private filesystem metadata."
+    "historical source manifest: retain only imported MIT-licensed baseline modules, omit private filesystem metadata.",
+    "opg_supplement: retain the five unchanged replay/summary functions; omit private archival run paths and CLI."
   ],
   "new_portable_files": [
     "reproduce.py",
@@ -499,6 +507,16 @@
     "COMPARATORS.md",
     "requirements.txt",
     "requirements-native.txt",
-    ".gitignore"
+    ".gitignore",
+    "revision/consistency_extension.py"
+  ],
+  "extensions": [
+    {
+      "date": "2026-12-03",
+      "scope": "Scenario 1 consistency at N100 and N200, 100 production datasets each",
+      "frozen_tasks": "configs/consistency_small_n_design.json",
+      "recorded_results": "results/consistency-small-n",
+      "original_campaign_design_unchanged": true
+    }
   ]
 }

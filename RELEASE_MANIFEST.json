@@ -1,6 +1,11 @@
 {
   "files": [
     {
+      "path": ".gitattributes",
+      "bytes": 185,
+      "sha256": "5e6a5d9fc4d6cf9e67c9b21b8571390974fd84974d69be964572b604fa39e08e"
+    },
+    {
       "path": ".gitignore",
       "bytes": 110,
       "sha256": "ef2e8d78b97622fb6d4fdb2ea4229e270a1bc2bba732e210e071d02c5bcfaec6"
@@ -17,18 +22,28 @@
     },
     {
       "path": "README.md",
-      "bytes": 10935,
-      "sha256": "e7248698f4b932ccadcdd8cfebc3b59d31a448e0f51553e294f2e3f835d8d301"
+      "bytes": 12788,
+      "sha256": "a7fc08947622161d66223fc53dd61c7c9bac6e38a20561ba8a38978fb1c8a327"
     },
     {
       "path": "SOURCE_MANIFEST.json",
-      "bytes": 22716,
-      "sha256": "e0ae246138a4d498696f195330f48d3a30ae0bc6aa39cc7be598902ebfcf6741"
+      "bytes": 23503,
+      "sha256": "236e914b4872936b3ffabfafa462c8681b5149b34d56940c353e93588695e180"
     },
     {
       "path": "VALIDATION.json",
       "bytes": 2112,
       "sha256": "958e59cf598544a71695f4e27f17da94a36bcecc926766d1231e45bd5ea6187a"
+    },
+    {
+      "path": "VALIDATION_SMALL_N.json",
+      "bytes": 1204,
+      "sha256": "606ba09eacdccc843b728f162a9fbbdf634602a963ebe77a5b3f9a8166263393"
+    },
+    {
+      "path": "configs/consistency_small_n_design.json",
+      "bytes": 892,
+      "sha256": "9aa164fd791d5c466559e4f2e65a30b54052286d7b6b6507fa2aff7a0d0e1f1a"
     },
     {
       "path": "configs/moderate_design.json",
@@ -122,8 +137,8 @@
     },
     {
       "path": "reproduce.py",
-      "bytes": 11566,
-      "sha256": "8dce0116bc8dea298879e2d54e569eb4809ea0782f847e766f9752de2b55d397"
+      "bytes": 14291,
+      "sha256": "a791533198b181c79d9bec2e0c5115c5fb364841b4b204c92dc7d6e4e29d9643"
     },
     {
       "path": "requirements-native.txt",
@@ -134,6 +149,21 @@
       "path": "requirements.txt",
       "bytes": 193,
       "sha256": "5bd55b7e76736e50e7f2b0bc10cdde1b79c29e962234fa6bd28af377c979e3bc"
+    },
+    {
+      "path": "results/consistency-small-n/README.md",
+      "bytes": 1862,
+      "sha256": "33ad9a1f22372e5021083f978e2640b533adca8f86864d46c19cb217c22e91d7"
+    },
+    {
+      "path": "results/consistency-small-n/summary.csv",
+      "bytes": 33019,
+      "sha256": "62aa6ad084f5d17e363953aa8bcf83ea2e7561f306927560f9a4d33a6a42b802"
+    },
+    {
+      "path": "results/consistency-small-n/summary.json",
+      "bytes": 160468,
+      "sha256": "8b6c716c02704b31e9442386eea55211721c41e38aface4954ea6f753efb5976"
     },
     {
       "path": "revision/__init__.py",
@@ -199,6 +229,11 @@
       "path": "revision/compositional_adapter.R",
       "bytes": 3913,
       "sha256": "93d5a2b5a04ef47771969b19f2f439771eff912cd5cb3ad4d52998eb6cec040d"
+    },
+    {
+      "path": "revision/consistency_extension.py",
+      "bytes": 4255,
+      "sha256": "8cbe2486a2d28b7f0a957c3eb482f9bdced575e2e462dcc786b2dbbb95925308"
     },
     {
       "path": "revision/em_bridge.py",
@@ -279,6 +314,11 @@
       "path": "revision/opg.py",
       "bytes": 3368,
       "sha256": "9050110dffde2293eac11250146aaaf98509aa0998c1d916898ebc264a0120dc"
+    },
+    {
+      "path": "revision/opg_supplement.py",
+      "bytes": 9282,
+      "sha256": "3368c347a02f73acc89085a9ad2f94acc4e4a63c0bfcb42cf8fa7273e596c060"
     },
     {
       "path": "revision/power_initials.py",
@@ -412,10 +452,10 @@
     },
     {
       "path": "smoke_check.py",
-      "bytes": 2633,
-      "sha256": "b2791b310264dbab53527a0ca39d8c2ab6096e012efe8e7b3416403c7672a8fb"
+      "bytes": 3715,
+      "sha256": "e70c7dca1be8857c6ad9b93a858b753dd709c7cd8bce2ead3239533d109bb2f8"
     }
   ],
-  "total_files_excluding_manifest": 83,
-  "total_bytes_excluding_manifest": 2950903
+  "total_files_excluding_manifest": 91,
+  "total_bytes_excluding_manifest": 3168517
 }

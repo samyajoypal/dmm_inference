@@ -1,0 +1,60 @@
+{
+  "sample_sizes": [
+    100,
+    200
+  ],
+  "replicates_per_sample_size": 100,
+  "total_production_datasets": 200,
+  "scenario": 1,
+  "K": 3,
+  "p": 3,
+  "pi": [
+    0.35,
+    0.4,
+    0.25
+  ],
+  "alpha": [
+    [
+      64.0,
+      8.0,
+      8.0
+    ],
+    [
+      9.0,
+      72.0,
+      9.0
+    ],
+    [
+      10.0,
+      15.0,
+      75.0
+    ]
+  ],
+  "data_seed_namespace": [
+    20261203,
+    910,
+    2
+  ],
+  "fit_seed_namespace": [
+    20261203,
+    911,
+    2
+  ],
+  "task_sha256_canonical_json": "c15ab6fd8694ddf7b447cfe904c596bb4d9b8fbc9b18346a1732052ee9d7080c",
+  "canonicalisation": "UTF-8 json.dumps(tasks, sort_keys=True, separators=(comma, colon))",
+  "excluded_engineering_pilots": 4,
+  "original_consistency_sample_sizes": [
+    500,
+    1000,
+    5000,
+    10000
+  ],
+  "combined_consistency_sample_sizes": [
+    100,
+    200,
+    500,
+    1000,
+    5000,
+    10000
+  ]
+}

@@ -65,6 +65,57 @@ def original(args):
     save(output/'summary.json', summarise_campaign(records))
 
 
+def consistency_small_n(args):
+    from revision.campaign_design import SETTINGS
+    from revision.campaign_worker import execute_task
+    from revision.consistency_extension import make_tasks, summarise_attempts
+    from revision.highdim_worker import deadline
+    from revision.opg_supplement import replay_record, write_summary_csv
+    tasks = make_tasks()
+    if args.limit:
+        tasks = tasks[:args.limit]
+    output = new_output(args.output)
+    (output/'replicates').mkdir(); (output/'paired_information').mkdir()
+    save(output/'tasks.json', tasks)
+    save(output/'configuration.json', {
+        'sample_sizes': [100, 200], 'replicates_per_sample_size': 100,
+        'planned_production_datasets': 200, 'selected_tasks': len(tasks),
+        'settings': SETTINGS, 'limit': args.limit,
+        'execution_check_only': args.limit is not None,
+        'data_seed_namespace': [20261203, 910, 2],
+        'fit_seed_namespace': [20261203, 911, 2],
+        'excluded_engineering_pilots': 4,
+        'failure_policy': 'Retain every attempted dataset; no replacement or retries',
+        'source_manifest_sha256': hashlib.sha256((ROOT/'SOURCE_MANIFEST.json').read_bytes()).hexdigest(),
+    })
+    records, pairs = [], []
+    for task in tasks:
+        try:
+            with deadline(SETTINGS['task_timeout_seconds']):
+                record = execute_task(task, SETTINGS)
+        except Exception as exc:
+            record = {'task': task, 'error': f'{type(exc).__name__}: {exc}'}
+        path = output/'replicates'/(task['id']+'.json')
+        save(path, record)
+        # Replay the serialised record, exactly as for saved study estimates.
+        record = json.loads(path.read_text())
+        try:
+            pair = replay_record(record)
+        except Exception as exc:
+            pair = {'task': task, 'error': f'{type(exc).__name__}: {exc}',
+                    'paired': False}
+        pair['source_record_sha256'] = hashlib.sha256(path.read_bytes()).hexdigest()
+        save(output/'paired_information'/path.name, pair)
+        records.append(record); pairs.append(pair)
+        print(task['id'], record.get('error', pair.get('error', 'completed')), flush=True)
+    summary = summarise_attempts(records, pairs)
+    summary.update({'planned_production_datasets': 200,
+                    'execution_check_only': args.limit is not None,
+                    'excluded_engineering_pilots': 4})
+    save(output/'summary.json', summary)
+    write_summary_csv(output/'summary.csv', summary)
+
+
 def moderate(args):
     from revision.moderate_benchmark_design import make_tasks
     from revision.moderate_benchmark_runner import execute
@@ -194,6 +245,7 @@ def realdata(args):
 def main():
     p=argparse.ArgumentParser(description=__doc__);sub=p.add_subparsers(dest='command',required=True)
     s=sub.add_parser('original');s.add_argument('--output',required=True);s.add_argument('--limit',type=int);s.add_argument('--reported-only',action='store_true');s.set_defaults(run=original)
+    s=sub.add_parser('consistency-small-n',help='Scenario 1 at N=100 and 200, with Louis and OPG intervals');s.add_argument('--output',required=True);s.add_argument('--limit',type=int);s.set_defaults(run=consistency_small_n)
     s=sub.add_parser('moderate');s.add_argument('--output',required=True);s.add_argument('--limit',type=int);s.add_argument('--r-library',required=True);s.add_argument('--without-native',action='store_true');s.set_defaults(run=moderate)
     s=sub.add_parser('import-native');s.add_argument('--source',required=True);s.set_defaults(run=import_native)
     s=sub.add_parser('highdim-prepare');s.add_argument('--output',required=True);s.set_defaults(run=highdim_prepare)

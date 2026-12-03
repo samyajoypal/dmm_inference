@@ -1,0 +1,4621 @@
+{
+  "all_point_estimates_unchanged": true,
+  "all_samples_sha256_verified": true,
+  "cells": [
+    {
+      "K": 3,
+      "attempted": 100,
+      "kind": "consistency",
+      "methods": {
+        "louis": {
+          "attempted": 100,
+          "failure_reasons": {},
+          "interval_interpretation": "Raw symmetric intervals and separate marginal log/logit sensitivity intervals; not joint simplex regions.",
+          "parameters": [
+            {
+              "attempted": 100,
+              "bias": -0.002299999853810464,
+              "emp_se": 0.04966259795701263,
+              "estimate_invalid": 0,
+              "estimate_valid": 100,
+              "mean": 0.3477000001461895,
+              "mean_se": 0.0473394486197319,
+              "mean_se_over_empirical_sd": 0.9532213490061147,
+              "paired_em_reference_max_abs_difference": null,
+              "paired_em_reference_mean_difference": null,
+              "paired_em_reference_rmse_difference": null,
+              "paired_em_reference_valid": 0,
+              "parameter": "$\\pi_{1}$",
+              "parameter_kind": "pi",
+              "raw_interval": {
+                "all_attempts_bounds": [
+                  0.89,
+                  0.89
+                ],
+                "cover": 0.89,
+                "covered": 89,
+                "mean_ci_len": 0.18556722868531786,
+                "valid": 100,
+                "wilson_95": [
+                  0.8136870349691969,
+                  0.9374580364293543
+                ]
+              },
+              "rmse": 0.049467159801316704,
+              "se_valid": 100,
+              "transformed_interval": {
+                "all_attempts_bounds": [
+                  0.9,
+                  0.9
+                ],
+                "cover": 0.9,
+                "covered": 90,
+                "mean_ci_len": 0.18376045587487383,
+                "valid": 100,
+                "wilson_95": [
+                  0.8256343384950865,
+                  0.9447708629393249
+                ]
+              },
+              "true": 0.35
+            },
+            {
+              "attempted": 100,
+              "bias": 0.001300001351020652,
+              "emp_se": 0.051691683469422094,
+              "estimate_invalid": 0,
+              "estimate_valid": 100,
+              "mean": 0.4013000013510207,
+              "mean_se": 0.048731632680035754,
+              "mean_se_over_empirical_sd": 0.942736421205215,
+              "paired_em_reference_max_abs_difference": null,
+              "paired_em_reference_mean_difference": null,
+              "paired_em_reference_rmse_difference": null,
+              "paired_em_reference_valid": 0,
+              "parameter": "$\\pi_{2}$",
+              "parameter_kind": "pi",
+              "raw_interval": {
+                "all_attempts_bounds": [
+                  0.94,
+                  0.94
+                ],
+                "cover": 0.94,
+                "covered": 94,
+                "mean_ci_len": 0.19102448992141047,
+                "valid": 100,
+                "wilson_95": [
+                  0.8752318455410406,
+                  0.9722138760368118
+                ]
+              },
+              "rmse": 0.051449002342286006,
+              "se_valid": 100,
+              "transformed_interval": {
+                "all_attempts_bounds": [
+                  0.94,
+                  0.94
+                ],
+                "cover": 0.94,
+                "covered": 94,
+                "mean_ci_len": 0.18886594596552939,
+                "valid": 100,
+                "wilson_95": [
+                  0.8752318455410406,
+                  0.9722138760368118
+                ]
+              },
+              "true": 0.4
+            },
+            {
+              "attempted": 100,
+              "bias": 0.0009999985027897562,
+              "emp_se": 0.042127751230158814,
+              "estimate_invalid": 0,
+              "estimate_valid": 100,
+              "mean": 0.25099999850278976,
+              "mean_se": 0.0430876159238722,
+              "mean_se_over_empirical_sd": 1.022784617400281,
+              "paired_em_reference_max_abs_difference": null,
+              "paired_em_reference_mean_difference": null,
+              "paired_em_reference_rmse_difference": null,
+              "paired_em_reference_valid": 0,
+              "parameter": "$\\pi_{3}$",
+              "parameter_kind": "pi",
+              "raw_interval": {
+                "all_attempts_bounds": [
+                  0.95,
+                  0.95
+                ],
+                "cover": 0.95,
+                "covered": 95,
+                "mean_ci_len": 0.16890035078096813,
+                "valid": 100,
+                "wilson_95": [
+                  0.8882495307680808,
+                  0.9784563208456319
+                ]
+              },
+              "rmse": 0.04192850994822767,
+              "se_valid": 100,
+              "transformed_interval": {
+                "all_attempts_bounds": [
+                  0.95,
+                  0.95
+                ],
+                "cover": 0.95,
+                "covered": 95,
+                "mean_ci_len": 0.1682309852146955,
+                "valid": 100,
+                "wilson_95": [
+                  0.8882495307680808,
+                  0.9784563208456319
+                ]
+              },
+              "true": 0.25
+            },
+            {
+              "attempted": 100,
+              "bias": 3.494072711187755,
+              "emp_se": 12.61281951147891,
+              "estimate_invalid": 0,
+              "estimate_valid": 100,
+              "mean": 67.49407271118775,
+              "mean_se": 11.643469780142263,
+              "mean_se_over_empirical_sd": 0.9231456748862185,
+              "paired_em_reference_max_abs_difference": null,
+              "paired_em_reference_mean_difference": null,
+              "paired_em_reference_rmse_difference": null,
+              "paired_em_reference_valid": 0,
+              "parameter": "$\\alpha_{11}$",
+              "parameter_kind": "alpha",
+              "raw_interval": {
+                "all_attempts_bounds": [
+                  0.95,
+                  0.95
+                ],
+                "cover": 0.95,
+                "covered": 95,
+                "mean_ci_len": 45.64156284831867,
+                "valid": 100,
+                "wilson_95": [
+                  0.8882495307680808,
+                  0.9784563208456319
+                ]
+              },
+              "rmse": 13.026930873383746,
+              "se_valid": 100,
+              "transformed_interval": {
+                "all_attempts_bounds": [
+                  0.92,
+                  0.92
+                ],
+                "cover": 0.92,
+                "covered": 92,
+                "mean_ci_len": 46.53072227917664,
+                "valid": 100,
+                "wilson_95": [
+                  0.8500189229905127,
+                  0.9589065385156194
+                ]
+              },
+              "true": 64.0
+            },
+            {
+              "attempted": 100,
+              "bias": 0.38862878900416753,
+              "emp_se": 1.5972200579409244,
+              "estimate_invalid": 0,
+              "estimate_valid": 100,
+              "mean": 8.388628789004168,
+              "mean_se": 1.443744623958898,
+              "mean_se_over_empirical_sd": 0.9039109024338944,
+              "paired_em_reference_max_abs_difference": null,
+              "paired_em_reference_mean_difference": null,
+              "paired_em_reference_rmse_difference": null,
+              "paired_em_reference_valid": 0,
+              "parameter": "$\\alpha_{12}$",
+              "parameter_kind": "alpha",
+              "raw_interval": {
+                "all_attempts_bounds": [
+                  0.92,
+                  0.92
+                ],
+                "cover": 0.92,
+                "covered": 92,
+                "mean_ci_len": 5.659374931665526,
+                "valid": 100,
+                "wilson_95": [
+                  0.8500189229905127,
+                  0.9589065385156194
+                ]
+              },
+              "rmse": 1.6360419096089096,
+              "se_valid": 100,
+              "transformed_interval": {
+                "all_attempts_bounds": [
+                  0.89,
+                  0.89
+                ],
+                "cover": 0.89,
+                "covered": 89,
+                "mean_ci_len": 5.769083052151998,
+                "valid": 100,
+                "wilson_95": [
+                  0.8136870349691969,
+                  0.9374580364293543
+                ]
+              },
+              "true": 8.0
+            },
+            {
+              "attempted": 100,
+              "bias": 0.335935978788342,
+              "emp_se": 1.477397800584615,
+              "estimate_invalid": 0,
+              "estimate_valid": 100,
+              "mean": 8.335935978788342,
+              "mean_se": 1.435711038485332,
+              "mean_se_over_empirical_sd": 0.9717836576697304,
+              "paired_em_reference_max_abs_difference": null,
+              "paired_em_reference_mean_difference": null,
+              "paired_em_reference_rmse_difference": null,
+              "paired_em_reference_valid": 0,
+              "parameter": "$\\alpha_{13}$",
+              "parameter_kind": "alpha",
+              "raw_interval": {
+                "all_attempts_bounds": [
+                  0.96,
+                  0.96
+                ],
+                "cover": 0.96,
+                "covered": 96,
+                "mean_ci_len": 5.627883855275701,
+                "valid": 100,
+                "wilson_95": [
+                  0.9016292856411208,
+                  0.9843366960084523
+                ]
+              },
+              "rmse": 1.5078893196800012,
+              "se_valid": 100,
+              "transformed_interval": {
+                "all_attempts_bounds": [
+                  0.97,
+                  0.97
+                ],
+                "cover": 0.97,
+                "covered": 97,
+                "mean_ci_len": 5.737163475659535,
+                "valid": 100,
+                "wilson_95": [
+                  0.9154806357094724,
+                  0.9897454759759611
+                ]
+              },
+              "true": 8.0
+            },
+            {
+              "attempted": 100,
+              "bias": 0.5938290376043351,
+              "emp_se": 1.4729591124455952,
+              "estimate_invalid": 0,
+              "estimate_valid": 100,
+              "mean": 9.593829037604335,
+              "mean_se": 1.5362334319460615,
+              "mean_se_over_empirical_sd": 1.042957281682728,
+              "paired_em_reference_max_abs_difference": null,
+              "paired_em_reference_mean_difference": null,
+              "paired_em_reference_rmse_difference": null,
+              "paired_em_reference_valid": 0,
+              "parameter": "$\\alpha_{21}$",
+              "parameter_kind": "alpha",
+              "raw_interval": {
+                "all_attempts_bounds": [
+                  0.97,
+                  0.97
+                ],
+                "cover": 0.97,
+                "covered": 97,
+                "mean_ci_len": 6.021924396921289,
+                "valid": 100,
+                "wilson_95": [
+                  0.9154806357094724,
+                  0.9897454759759611
+                ]
+              },
+              "rmse": 1.581311287308492,
+              "se_valid": 100,
+              "transformed_interval": {
+                "all_attempts_bounds": [
+                  0.97,
+                  0.97
+                ],
+                "cover": 0.97,
+                "covered": 97,
+                "mean_ci_len": 6.122654467265672,
+                "valid": 100,
+                "wilson_95": [
+                  0.9154806357094724,
+                  0.9897454759759611
+                ]
+              },
+              "true": 9.0
+            },
+            {
+              "attempted": 100,
+              "bias": 4.265615653756129,
+              "emp_se": 11.720284717224828,
+              "estimate_invalid": 0,
+              "estimate_valid": 100,
+              "mean": 76.26561565375613,
+              "mean_se": 12.219078828066259,
+              "mean_se_over_empirical_sd": 1.0425581905965453,
+              "paired_em_reference_max_abs_difference": null,
+              "paired_em_reference_mean_difference": null,
+              "paired_em_reference_rmse_difference": null,
+              "paired_em_reference_valid": 0,
+              "parameter": "$\\alpha_{22}$",
+              "parameter_kind": "alpha",
+              "raw_interval": {
+                "all_attempts_bounds": [
+                  0.98,
+                  0.98
+                ],
+                "cover": 0.98,
+                "covered": 98,
+                "mean_ci_len": 47.897908854531515,
+                "valid": 100,
+                "wilson_95": [
+                  0.929988209271456,
+                  0.9944980324498376
+                ]
+              },
+              "rmse": 12.417201778978024,
+              "se_valid": 100,
+              "transformed_interval": {
+                "all_attempts_bounds": [
+                  0.95,
+                  0.95
+                ],
+                "cover": 0.95,
+                "covered": 95,
+                "mean_ci_len": 48.69990136004951,
+                "valid": 100,
+                "wilson_95": [
+                  0.8882495307680808,
+                  0.9784563208456319
+                ]
+              },
+              "true": 72.0
+            },
+            {
+              "attempted": 100,
+              "bias": 0.5392019202651337,
+              "emp_se": 1.4800638343645158,
+              "estimate_invalid": 0,
+              "estimate_valid": 100,
+              "mean": 9.539201920265134,
+              "mean_se": 1.5266016907039914,
+              "mean_se_over_empirical_sd": 1.0314431413422498,
+              "paired_em_reference_max_abs_difference": null,
+              "paired_em_reference_mean_difference": null,
+              "paired_em_reference_rmse_difference": null,
+              "paired_em_reference_valid": 0,
+              "parameter": "$\\alpha_{23}$",
+              "parameter_kind": "alpha",
+              "raw_interval": {
+                "all_attempts_bounds": [
+                  0.97,
+                  0.97
+                ],
+                "cover": 0.97,
+                "covered": 97,
+                "mean_ci_len": 5.984168665035558,
+                "valid": 100,
+                "wilson_95": [
+                  0.9154806357094724,
+                  0.9897454759759611
+                ]
+              },
+              "rmse": 1.5682543719286932,
+              "se_valid": 100,
+              "transformed_interval": {
+                "all_attempts_bounds": [
+                  0.94,
+                  0.94
+                ],
+                "cover": 0.94,
+                "covered": 94,
+                "mean_ci_len": 6.084140508320264,
+                "valid": 100,
+                "wilson_95": [
+                  0.8752318455410406,
+                  0.9722138760368118
+                ]
+              },
+              "true": 9.0
+            },
+            {
+              "attempted": 100,
+              "bias": 0.71529074815653,
+              "emp_se": 2.122978733751795,
+              "estimate_invalid": 0,
+              "estimate_valid": 100,
+              "mean": 10.71529074815653,
+              "mean_se": 2.1790543646848777,
+              "mean_se_over_empirical_sd": 1.0264136564542896,
+              "paired_em_reference_max_abs_difference": null,
+              "paired_em_reference_mean_difference": null,
+              "paired_em_reference_rmse_difference": null,
+              "paired_em_reference_valid": 0,
+              "parameter": "$\\alpha_{31}$",
+              "parameter_kind": "alpha",
+              "raw_interval": {
+                "all_attempts_bounds": [
+                  0.97,
+                  0.97
+                ],
+                "cover": 0.97,
+                "covered": 97,
+                "mean_ci_len": 8.541736150274339,
+                "valid": 100,
+                "wilson_95": [
+                  0.9154806357094724,
+                  0.9897454759759611
+                ]
+              },
+              "rmse": 2.230159001354182,
+              "se_valid": 100,
+              "transformed_interval": {
+                "all_attempts_bounds": [
+                  0.95,
+                  0.95
+                ],
+                "cover": 0.95,
+                "covered": 95,
+                "mean_ci_len": 8.775461074841397,
+                "valid": 100,
+                "wilson_95": [
+                  0.8882495307680808,
+                  0.9784563208456319
+                ]
+              },
+              "true": 10.0
+            },
+            {
+              "attempted": 100,
+              "bias": 1.2430043131164048,
+              "emp_se": 3.225732574830167,
+              "estimate_invalid": 0,
+              "estimate_valid": 100,
+              "mean": 16.243004313116405,
+              "mean_se": 3.3021367370691195,
+              "mean_se_over_empirical_sd": 1.0236858327423424,
+              "paired_em_reference_max_abs_difference": null,
+              "paired_em_reference_mean_difference": null,
+              "paired_em_reference_rmse_difference": null,
+              "paired_em_reference_valid": 0,
+              "parameter": "$\\alpha_{32}$",
+              "parameter_kind": "alpha",
+              "raw_interval": {
+                "all_attempts_bounds": [
+                  0.99,
+                  0.99
+                ],
+                "cover": 0.99,
+                "covered": 99,
+                "mean_ci_len": 12.944138153364168,
+                "valid": 100,
+                "wilson_95": [
+                  0.9455138038212946,
+                  0.9982325679358593
+                ]
+              },
+              "rmse": 3.4418536953658023,
+              "se_valid": 100,
+              "transformed_interval": {
+                "all_attempts_bounds": [
+                  0.94,
+                  0.94
+                ],
+                "cover": 0.94,
+                "covered": 94,
+                "mean_ci_len": 13.298312230864084,
+                "valid": 100,
+                "wilson_95": [
+                  0.8752318455410406,
+                  0.9722138760368118
+                ]
+              },
+              "true": 15.0
+            },
+            {
+              "attempted": 100,
+              "bias": 5.627519375050326,
+              "emp_se": 15.277737753610662,
+              "estimate_invalid": 0,
+              "estimate_valid": 100,
+              "mean": 80.62751937505033,
+              "mean_se": 16.404450725468013,
+              "mean_se_over_empirical_sd": 1.0737486786347716,
+              "paired_em_reference_max_abs_difference": null,
+              "paired_em_reference_mean_difference": null,
+              "paired_em_reference_rmse_difference": null,
+              "paired_em_reference_valid": 0,
+              "parameter": "$\\alpha_{33}$",
+              "parameter_kind": "alpha",
+              "raw_interval": {
+                "all_attempts_bounds": [
+                  0.99,
+                  0.99
+                ],
+                "cover": 0.99,
+                "covered": 99,
+                "mean_ci_len": 64.30426521615854,
+                "valid": 100,
+                "wilson_95": [
+                  0.9455138038212946,
+                  0.9982325679358593
+                ]
+              },
+              "rmse": 16.2093847038062,
+              "se_valid": 100,
+              "transformed_interval": {
+                "all_attempts_bounds": [
+                  0.96,
+                  0.96
+                ],
+                "cover": 0.96,
+                "covered": 96,
+                "mean_ci_len": 66.06626837845866,
+                "valid": 100,
+                "wilson_95": [
+                  0.9016292856411208,
+                  0.9843366960084523
+                ]
+              },
+              "true": 75.0
+            },
+            {
+              "attempted": 100,
+              "bias": 0.001073710148631668,
+              "emp_se": 0.007779942386093057,
+              "estimate_invalid": 0,
+              "estimate_valid": 100,
+              "mean": 0.8010737101486317,
+              "mean_se": 0.007481055047366344,
+              "mean_se_over_empirical_sd": 0.9615823197790018,
+              "paired_em_reference_max_abs_difference": null,
+              "paired_em_reference_mean_difference": null,
+              "paired_em_reference_rmse_difference": null,
+              "paired_em_reference_valid": 0,
+              "parameter": "$\\mu_{1,1}$",
+              "parameter_kind": "mu",
+              "raw_interval": {
+                "all_attempts_bounds": [
+                  0.94,
+                  0.94
+                ],
+                "cover": 0.94,
+                "covered": 94,
+                "mean_ci_len": 0.02932519691839924,
+                "valid": 100,
+                "wilson_95": [
+                  0.8752318455410406,
+                  0.9722138760368118
+                ]
+              },
+              "rmse": 0.00781505482891148,
+              "se_valid": 100,
+              "transformed_interval": {
+                "all_attempts_bounds": [
+                  0.95,
+                  0.95
+                ],
+                "cover": 0.95,
+                "covered": 95,
+                "mean_ci_len": 0.02932704473316233,
+                "valid": 100,
+                "wilson_95": [
+                  0.8882495307680808,
+                  0.9784563208456319
+                ]
+              },
+              "true": 0.8
+            },
+            {
+              "attempted": 100,
+              "bias": -0.0003667251486336037,
+              "emp_se": 0.005461671578006537,
+              "estimate_invalid": 0,
+              "estimate_valid": 100,
+              "mean": 0.0996332748513664,
+              "mean_se": 0.005533174250974136,
+              "mean_se_over_empirical_sd": 1.0130917196221632,
+              "paired_em_reference_max_abs_difference": null,
+              "paired_em_reference_mean_difference": null,
+              "paired_em_reference_rmse_difference": null,
+              "paired_em_reference_valid": 0,
+              "parameter": "$\\mu_{1,2}$",
+              "parameter_kind": "mu",
+              "raw_interval": {
+                "all_attempts_bounds": [
+                  0.95,
+                  0.95
+                ],
+                "cover": 0.95,
+                "covered": 95,
+                "mean_ci_len": 0.02168964450418739,
+                "valid": 100,
+                "wilson_95": [
+                  0.8882495307680808,
+                  0.9784563208456319
+                ]
+              },
+              "rmse": 0.005446654495778552,
+              "se_valid": 100,
+              "transformed_interval": {
+                "all_attempts_bounds": [
+                  0.95,
+                  0.95
+                ],
+                "cover": 0.95,
+                "covered": 95,
+                "mean_ci_len": 0.02171519189751064,
+                "valid": 100,
+                "wilson_95": [
+                  0.8882495307680808,
+                  0.9784563208456319
+                ]
+              },
+              "true": 0.1
+            },
+            {
+              "attempted": 100,
+              "bias": -0.0007069849999981059,
+              "emp_se": 0.006190503312770178,
+              "estimate_invalid": 0,
+              "estimate_valid": 100,
+              "mean": 0.0992930150000019,
+              "mean_se": 0.005529190118471817,
+              "mean_se_over_empirical_sd": 0.8931729520386233,
+              "paired_em_reference_max_abs_difference": null,
+              "paired_em_reference_mean_difference": null,
+              "paired_em_reference_rmse_difference": null,
+              "paired_em_reference_valid": 0,
+              "parameter": "$\\mu_{1,3}$",
+              "parameter_kind": "mu",
+              "raw_interval": {
+                "all_attempts_bounds": [
+                  0.91,
+                  0.91
+                ],
+                "cover": 0.91,
+                "covered": 91,
+                "mean_ci_len": 0.02167402699175903,
+                "valid": 100,
+                "wilson_95": [
+                  0.837737871472837,
+                  0.9519274599974348
+                ]
+              },
+              "rmse": 0.006199914172227446,
+              "se_valid": 100,
+              "transformed_interval": {
+                "all_attempts_bounds": [
+                  0.92,
+                  0.92
+                ],
+                "cover": 0.92,
+                "covered": 92,
+                "mean_ci_len": 0.02169949130610324,
+                "valid": 100,
+                "wilson_95": [
+                  0.8500189229905127,
+                  0.9589065385156194
+                ]
+              },
+              "true": 0.1
+            },
+            {
+              "attempted": 100,
+              "bias": 0.0006520310928170847,
+              "emp_se": 0.004608743587848844,
+              "estimate_invalid": 0,
+              "estimate_valid": 100,
+              "mean": 0.10065203109281709,
+              "mean_se": 0.004854134148963,
+              "mean_se_over_empirical_sd": 1.0532445679471385,
+              "paired_em_reference_max_abs_difference": null,
+              "paired_em_reference_mean_difference": null,
+              "paired_em_reference_rmse_difference": null,
+              "paired_em_reference_valid": 0,
+              "parameter": "$\\mu_{2,1}$",
+              "parameter_kind": "mu",
+              "raw_interval": {
+                "all_attempts_bounds": [
+                  0.97,
+                  0.97
+                ],
+                "cover": 0.97,
+                "covered": 97,
+                "mean_ci_len": 0.019027856216186932,
+                "valid": 100,
+                "wilson_95": [
+                  0.9154806357094724,
+                  0.9897454759759611
+                ]
+              },
+              "rmse": 0.0046317660595017835,
+              "se_valid": 100,
+              "transformed_interval": {
+                "all_attempts_bounds": [
+                  0.97,
+                  0.97
+                ],
+                "cover": 0.97,
+                "covered": 97,
+                "mean_ci_len": 0.019044325624341725,
+                "valid": 100,
+                "wilson_95": [
+                  0.9154806357094724,
+                  0.9897454759759611
+                ]
+              },
+              "true": 0.1
+            },
+            {
+              "attempted": 100,
+              "bias": -0.0007265909116388469,
+              "emp_se": 0.005810439742432077,
+              "estimate_invalid": 0,
+              "estimate_valid": 100,
+              "mean": 0.7992734090883612,
+              "mean_se": 0.006538830881956368,
+              "mean_se_over_empirical_sd": 1.1253590385259564,
+              "paired_em_reference_max_abs_difference": null,
+              "paired_em_reference_mean_difference": null,
+              "paired_em_reference_rmse_difference": null,
+              "paired_em_reference_valid": 0,
+              "parameter": "$\\mu_{2,2}$",
+              "parameter_kind": "mu",
+              "raw_interval": {
+                "all_attempts_bounds": [
+                  0.98,
+                  0.98
+                ],
+                "cover": 0.98,
+                "covered": 98,
+                "mean_ci_len": 0.025631746059265527,
+                "valid": 100,
+                "wilson_95": [
+                  0.929988209271456,
+                  0.9944980324498376
+                ]
+              },
+              "rmse": 0.005826794337653107,
+              "se_valid": 100,
+              "transformed_interval": {
+                "all_attempts_bounds": [
+                  0.98,
+                  0.98
+                ],
+                "cover": 0.98,
+                "covered": 98,
+                "mean_ci_len": 0.025632755708736358,
+                "valid": 100,
+                "wilson_95": [
+                  0.929988209271456,
+                  0.9944980324498376
+                ]
+              },
+              "true": 0.8
+            },
+            {
+              "attempted": 100,
+              "bias": 7.455981882187324e-05,
+              "emp_se": 0.004700097979135283,
+              "estimate_invalid": 0,
+              "estimate_valid": 100,
+              "mean": 0.10007455981882188,
+              "mean_se": 0.004840039872287696,
+              "mean_se_over_empirical_sd": 1.0297742501908778,
+              "paired_em_reference_max_abs_difference": null,
+              "paired_em_reference_mean_difference": null,
+              "paired_em_reference_rmse_difference": null,
+              "paired_em_reference_valid": 0,
+              "parameter": "$\\mu_{2,3}$",
+              "parameter_kind": "mu",
+              "raw_interval": {
+                "all_attempts_bounds": [
+                  0.94,
+                  0.94
+                ],
+                "cover": 0.94,
+                "covered": 94,
+                "mean_ci_len": 0.018972607666843454,
+                "valid": 100,
+                "wilson_95": [
+                  0.8752318455410406,
+                  0.9722138760368118
+                ]
+              },
+              "rmse": 0.004677132772321051,
+              "se_valid": 100,
+              "transformed_interval": {
+                "all_attempts_bounds": [
+                  0.94,
+                  0.94
+                ],
+                "cover": 0.94,
+                "covered": 94,
+                "mean_ci_len": 0.01898925803110304,
+                "valid": 100,
+                "wilson_95": [
+                  0.8752318455410406,
+                  0.9722138760368118
+                ]
+              },
+              "true": 0.1
+            },
+            {
+              "attempted": 100,
+              "bias": -0.0004476758215942178,
+              "emp_se": 0.005156613856451184,
+              "estimate_invalid": 0,
+              "estimate_valid": 100,
+              "mean": 0.09955232417840579,
+              "mean_se": 0.005798432413675344,
+              "mean_se_over_empirical_sd": 1.1244651189891235,
+              "paired_em_reference_max_abs_difference": null,
+              "paired_em_reference_mean_difference": null,
+              "paired_em_reference_rmse_difference": null,
+              "paired_em_reference_valid": 0,
+              "parameter": "$\\mu_{3,1}$",
+              "parameter_kind": "mu",
+              "raw_interval": {
+                "all_attempts_bounds": [
+                  0.97,
+                  0.97
+                ],
+                "cover": 0.97,
+                "covered": 97,
+                "mean_ci_len": 0.022729437395186666,
+                "valid": 100,
+                "wilson_95": [
+                  0.9154806357094724,
+                  0.9897454759759611
+                ]
+              },
+              "rmse": 0.005150259550851682,
+              "se_valid": 100,
+              "transformed_interval": {
+                "all_attempts_bounds": [
+                  0.97,
+                  0.97
+                ],
+                "cover": 0.97,
+                "covered": 97,
+                "mean_ci_len": 0.02275877869653238,
+                "valid": 100,
+                "wilson_95": [
+                  0.9154806357094724,
+                  0.9897454759759611
+                ]
+              },
+              "true": 0.1
+            },
+            {
+              "attempted": 100,
+              "bias": 0.0009018759865269121,
+              "emp_se": 0.006452360605373634,
+              "estimate_invalid": 0,
+              "estimate_valid": 100,
+              "mean": 0.1509018759865269,
+              "mean_se": 0.006960785194240714,
+              "mean_se_over_empirical_sd": 1.0787966792252213,
+              "paired_em_reference_max_abs_difference": null,
+              "paired_em_reference_mean_difference": null,
+              "paired_em_reference_rmse_difference": null,
+              "paired_em_reference_valid": 0,
+              "parameter": "$\\mu_{3,2}$",
+              "parameter_kind": "mu",
+              "raw_interval": {
+                "all_attempts_bounds": [
+                  0.95,
+                  0.95
+                ],
+                "cover": 0.95,
+                "covered": 95,
+                "mean_ci_len": 0.02728577656966289,
+                "valid": 100,
+                "wilson_95": [
+                  0.8882495307680808,
+                  0.9784563208456319
+                ]
+              },
+              "rmse": 0.006483055460431736,
+              "se_valid": 100,
+              "transformed_interval": {
+                "all_attempts_bounds": [
+                  0.95,
+                  0.95
+                ],
+                "cover": 0.95,
+                "covered": 95,
+                "mean_ci_len": 0.027298254081641275,
+                "valid": 100,
+                "wilson_95": [
+                  0.8882495307680808,
+                  0.9784563208456319
+                ]
+              },
+              "true": 0.15
+            },
+            {
+              "attempted": 100,
+              "bias": -0.00045420016493280535,
+              "emp_se": 0.007798730631575092,
+              "estimate_invalid": 0,
+              "estimate_valid": 100,
+              "mean": 0.7495457998350672,
+              "mean_se": 0.008481719541281612,
+              "mean_se_over_empirical_sd": 1.0875769329615348,
+              "paired_em_reference_max_abs_difference": null,
+              "paired_em_reference_mean_difference": null,
+              "paired_em_reference_rmse_difference": null,
+              "paired_em_reference_valid": 0,
+              "parameter": "$\\mu_{3,3}$",
+              "parameter_kind": "mu",
+              "raw_interval": {
+                "all_attempts_bounds": [
+                  0.95,
+                  0.95
+                ],
+                "cover": 0.95,
+                "covered": 95,
+                "mean_ci_len": 0.0332477296557631,
+                "valid": 100,
+                "wilson_95": [
+                  0.8882495307680808,
+                  0.9784563208456319
+                ]
+              },
+              "rmse": 0.0077729206389267795,
+              "se_valid": 100,
+              "transformed_interval": {
+                "all_attempts_bounds": [
+                  0.94,
+                  0.94
+                ],
+                "cover": 0.94,
+                "covered": 94,
+                "mean_ci_len": 0.03324204308736828,
+                "valid": 100,
+                "wilson_95": [
+                  0.8752318455410406,
+                  0.9722138760368118
+                ]
+              },
+              "true": 0.75
+            },
+            {
+              "attempted": 100,
+              "bias": 4.21863747898027,
+              "emp_se": 15.518473337975294,
+              "estimate_invalid": 0,
+              "estimate_valid": 100,
+              "mean": 84.21863747898027,
+              "mean_se": 14.359095937793217,
+              "mean_se_over_empirical_sd": 0.9252904989471509,
+              "paired_em_reference_max_abs_difference": null,
+              "paired_em_reference_mean_difference": null,
+              "paired_em_reference_rmse_difference": null,
+              "paired_em_reference_valid": 0,
+              "parameter": "$\\tau_{1}$",
+              "parameter_kind": "tau",
+              "raw_interval": {
+                "all_attempts_bounds": [
+                  0.96,
+                  0.96
+                ],
+                "cover": 0.96,
+                "covered": 96,
+                "mean_ci_len": 56.28662177726021,
+                "valid": 100,
+                "wilson_95": [
+                  0.9016292856411208,
+                  0.9843366960084523
+                ]
+              },
+              "rmse": 16.006613844692218,
+              "se_valid": 100,
+              "transformed_interval": {
+                "all_attempts_bounds": [
+                  0.93,
+                  0.93
+                ],
+                "cover": 0.93,
+                "covered": 93,
+                "mean_ci_len": 57.35743705764496,
+                "valid": 100,
+                "wilson_95": [
+                  0.8625048526092651,
+                  0.9656807389327273
+                ]
+              },
+              "true": 80.0
+            },
+            {
+              "attempted": 100,
+              "bias": 5.398646611625608,
+              "emp_se": 14.52661518407743,
+              "estimate_invalid": 0,
+              "estimate_valid": 100,
+              "mean": 95.39864661162561,
+              "mean_se": 15.128734568238423,
+              "mean_se_over_empirical_sd": 1.0414493931677198,
+              "paired_em_reference_max_abs_difference": null,
+              "paired_em_reference_mean_difference": null,
+              "paired_em_reference_rmse_difference": null,
+              "paired_em_reference_valid": 0,
+              "parameter": "$\\tau_{2}$",
+              "parameter_kind": "tau",
+              "raw_interval": {
+                "all_attempts_bounds": [
+                  0.98,
+                  0.98
+                ],
+                "cover": 0.98,
+                "covered": 98,
+                "mean_ci_len": 59.303549770826876,
+                "valid": 100,
+                "wilson_95": [
+                  0.929988209271456,
+                  0.9944980324498376
+                ]
+              },
+              "rmse": 15.429118848995321,
+              "se_valid": 100,
+              "transformed_interval": {
+                "all_attempts_bounds": [
+                  0.95,
+                  0.95
+                ],
+                "cover": 0.95,
+                "covered": 95,
+                "mean_ci_len": 60.276235739038704,
+                "valid": 100,
+                "wilson_95": [
+                  0.8882495307680808,
+                  0.9784563208456319
+                ]
+              },
+              "true": 90.0
+            },
+            {
+              "attempted": 100,
+              "bias": 7.585814436323275,
+              "emp_se": 20.438806655210385,
+              "estimate_invalid": 0,
+              "estimate_valid": 100,
+              "mean": 107.58581443632328,
+              "mean_se": 21.689352343019877,
+              "mean_se_over_empirical_sd": 1.061184868026074,
+              "paired_em_reference_max_abs_difference": null,
+              "paired_em_reference_mean_difference": null,
+              "paired_em_reference_rmse_difference": null,
+              "paired_em_reference_valid": 0,
+              "parameter": "$\\tau_{3}$",
+              "parameter_kind": "tau",
+              "raw_interval": {
+                "all_attempts_bounds": [
+                  0.99,
+                  0.99
+                ],
+                "cover": 0.99,
+                "covered": 99,
+                "mean_ci_len": 85.02069888063683,
+                "valid": 100,
+                "wilson_95": [
+                  0.9455138038212946,
+                  0.9982325679358593
+                ]
+              },
+              "rmse": 21.705113452283825,
+              "se_valid": 100,
+              "transformed_interval": {
+                "all_attempts_bounds": [
+                  0.96,
+                  0.96
+                ],
+                "cover": 0.96,
+                "covered": 96,
+                "mean_ci_len": 87.3078959006401,
+                "valid": 100,
+                "wilson_95": [
+                  0.9016292856411208,
+                  0.9843366960084523
+                ]
+              },
+              "true": 100.0
+            }
+          ]
+        },
+        "opg": {
+          "attempted": 100,
+          "failure_reasons": {},
+          "interval_interpretation": "Raw symmetric intervals and separate marginal log/logit sensitivity intervals; not joint simplex regions.",
+          "parameters": [
+            {
+              "attempted": 100,
+              "bias": -0.002299999853810464,
+              "emp_se": 0.04966259795701263,
+              "estimate_invalid": 0,
+              "estimate_valid": 100,
+              "mean": 0.3477000001461895,
+              "mean_se": 0.04733944863552314,
+              "mean_se_over_empirical_sd": 0.9532213493240852,
+              "paired_em_reference_max_abs_difference": null,
+              "paired_em_reference_mean_difference": null,
+              "paired_em_reference_rmse_difference": null,
+              "paired_em_reference_valid": 0,
+              "parameter": "$\\pi_{1}$",
+              "parameter_kind": "pi",
+              "raw_interval": {
+                "all_attempts_bounds": [
+                  0.89,
+                  0.89
+                ],
+                "cover": 0.89,
+                "covered": 89,
+                "mean_ci_len": 0.18556722874721834,
+                "valid": 100,
+                "wilson_95": [
+                  0.8136870349691969,
+                  0.9374580364293543
+                ]
+              },
+              "rmse": 0.049467159801316704,
+              "se_valid": 100,
+              "transformed_interval": {
+                "all_attempts_bounds": [
+                  0.9,
+                  0.9
+                ],
+                "cover": 0.9,
+                "covered": 90,
+                "mean_ci_len": 0.18376045593523074,
+                "valid": 100,
+                "wilson_95": [
+                  0.8256343384950865,
+                  0.9447708629393249
+                ]
+              },
+              "true": 0.35
+            },
+            {
+              "attempted": 100,
+              "bias": 0.001300001351020652,
+              "emp_se": 0.051691683469422094,
+              "estimate_invalid": 0,
+              "estimate_valid": 100,
+              "mean": 0.4013000013510207,
+              "mean_se": 0.048731632726520084,
+              "mean_se_over_empirical_sd": 0.9427364221044763,
+              "paired_em_reference_max_abs_difference": null,
+              "paired_em_reference_mean_difference": null,
+              "paired_em_reference_rmse_difference": null,
+              "paired_em_reference_valid": 0,
+              "parameter": "$\\pi_{2}$",
+              "parameter_kind": "pi",
+              "raw_interval": {
+                "all_attempts_bounds": [
+                  0.94,
+                  0.94
+                ],
+                "cover": 0.94,
+                "covered": 94,
+                "mean_ci_len": 0.1910244901036256,
+                "valid": 100,
+                "wilson_95": [
+                  0.8752318455410406,
+                  0.9722138760368118
+                ]
+              },
+              "rmse": 0.051449002342286006,
+              "se_valid": 100,
+              "transformed_interval": {
+                "all_attempts_bounds": [
+                  0.94,
+                  0.94
+                ],
+                "cover": 0.94,
+                "covered": 94,
+                "mean_ci_len": 0.18886594614330604,
+                "valid": 100,
+                "wilson_95": [
+                  0.8752318455410406,
+                  0.9722138760368118
+                ]
+              },
+              "true": 0.4
+            },
+            {
+              "attempted": 100,
+              "bias": 0.0009999985027897562,
+              "emp_se": 0.042127751230158814,
+              "estimate_invalid": 0,
+              "estimate_valid": 100,
+              "mean": 0.25099999850278976,
+              "mean_se": 0.043087615846643945,
+              "mean_se_over_empirical_sd": 1.022784615567089,
+              "paired_em_reference_max_abs_difference": null,
+              "paired_em_reference_mean_difference": null,
+              "paired_em_reference_rmse_difference": null,
+              "paired_em_reference_valid": 0,
+              "parameter": "$\\pi_{3}$",
+              "parameter_kind": "pi",
+              "raw_interval": {
+                "all_attempts_bounds": [
+                  0.95,
+                  0.95
+                ],
+                "cover": 0.95,
+                "covered": 95,
+                "mean_ci_len": 0.1689003504782389,
+                "valid": 100,
+                "wilson_95": [
+                  0.8882495307680808,
+                  0.9784563208456319
+                ]
+              },
+              "rmse": 0.04192850994822767,
+              "se_valid": 100,
+              "transformed_interval": {
+                "all_attempts_bounds": [
+                  0.95,
+                  0.95
+                ],
+                "cover": 0.95,
+                "covered": 95,
+                "mean_ci_len": 0.16823098491872066,
+                "valid": 100,
+                "wilson_95": [
+                  0.8882495307680808,
+                  0.9784563208456319
+                ]
+              },
+              "true": 0.25
+            },
+            {
+              "attempted": 100,
+              "bias": 3.494072711187755,
+              "emp_se": 12.61281951147891,
+              "estimate_invalid": 0,
+              "estimate_valid": 100,
+              "mean": 67.49407271118775,
+              "mean_se": 13.188285722322089,
+              "mean_se_over_empirical_sd": 1.0456255011275986,
+              "paired_em_reference_max_abs_difference": null,
+              "paired_em_reference_mean_difference": null,
+              "paired_em_reference_rmse_difference": null,
+              "paired_em_reference_valid": 0,
+              "parameter": "$\\alpha_{11}$",
+              "parameter_kind": "alpha",
+              "raw_interval": {
+                "all_attempts_bounds": [
+                  0.98,
+                  0.98
+                ],
+                "cover": 0.98,
+                "covered": 98,
+                "mean_ci_len": 51.69713006715021,
+                "valid": 100,
+                "wilson_95": [
+                  0.929988209271456,
+                  0.9944980324498376
+                ]
+              },
+              "rmse": 13.026930873383746,
+              "se_valid": 100,
+              "transformed_interval": {
+                "all_attempts_bounds": [
+                  0.94,
+                  0.94
+                ],
+                "cover": 0.94,
+                "covered": 94,
+                "mean_ci_len": 53.080268943798835,
+                "valid": 100,
+                "wilson_95": [
+                  0.8752318455410406,
+                  0.9722138760368118
+                ]
+              },
+              "true": 64.0
+            },
+            {
+              "attempted": 100,
+              "bias": 0.38862878900416753,
+              "emp_se": 1.5972200579409244,
+              "estimate_invalid": 0,
+              "estimate_valid": 100,
+              "mean": 8.388628789004168,
+              "mean_se": 1.6279565439780987,
+              "mean_se_over_empirical_sd": 1.0192437390729983,
+              "paired_em_reference_max_abs_difference": null,
+              "paired_em_reference_mean_difference": null,
+              "paired_em_reference_rmse_difference": null,
+              "paired_em_reference_valid": 0,
+              "parameter": "$\\alpha_{12}$",
+              "parameter_kind": "alpha",
+              "raw_interval": {
+                "all_attempts_bounds": [
+                  0.96,
+                  0.96
+                ],
+                "cover": 0.96,
+                "covered": 96,
+                "mean_ci_len": 6.38147238918674,
+                "valid": 100,
+                "wilson_95": [
+                  0.9016292856411208,
+                  0.9843366960084523
+                ]
+              },
+              "rmse": 1.6360419096089096,
+              "se_valid": 100,
+              "transformed_interval": {
+                "all_attempts_bounds": [
+                  0.95,
+                  0.95
+                ],
+                "cover": 0.95,
+                "covered": 95,
+                "mean_ci_len": 6.54953207600588,
+                "valid": 100,
+                "wilson_95": [
+                  0.8882495307680808,
+                  0.9784563208456319
+                ]
+              },
+              "true": 8.0
+            },
+            {
+              "attempted": 100,
+              "bias": 0.335935978788342,
+              "emp_se": 1.477397800584615,
+              "estimate_invalid": 0,
+              "estimate_valid": 100,
+              "mean": 8.335935978788342,
+              "mean_se": 1.6237994137024787,
+              "mean_se_over_empirical_sd": 1.0990942406032633,
+              "paired_em_reference_max_abs_difference": null,
+              "paired_em_reference_mean_difference": null,
+              "paired_em_reference_rmse_difference": null,
+              "paired_em_reference_valid": 0,
+              "parameter": "$\\alpha_{13}$",
+              "parameter_kind": "alpha",
+              "raw_interval": {
+                "all_attempts_bounds": [
+                  0.97,
+                  0.97
+                ],
+                "cover": 0.97,
+                "covered": 97,
+                "mean_ci_len": 6.365176737948227,
+                "valid": 100,
+                "wilson_95": [
+                  0.9154806357094724,
+                  0.9897454759759611
+                ]
+              },
+              "rmse": 1.5078893196800012,
+              "se_valid": 100,
+              "transformed_interval": {
+                "all_attempts_bounds": [
+                  0.96,
+                  0.96
+                ],
+                "cover": 0.96,
+                "covered": 96,
+                "mean_ci_len": 6.53459583156456,
+                "valid": 100,
+                "wilson_95": [
+                  0.9016292856411208,
+                  0.9843366960084523
+                ]
+              },
+              "true": 8.0
+            },
+            {
+              "attempted": 100,
+              "bias": 0.5938290376043351,
+              "emp_se": 1.4729591124455952,
+              "estimate_invalid": 0,
+              "estimate_valid": 100,
+              "mean": 9.593829037604335,
+              "mean_se": 1.6916127438049782,
+              "mean_se_over_empirical_sd": 1.1484451465841072,
+              "paired_em_reference_max_abs_difference": null,
+              "paired_em_reference_mean_difference": null,
+              "paired_em_reference_rmse_difference": null,
+              "paired_em_reference_valid": 0,
+              "parameter": "$\\alpha_{21}$",
+              "parameter_kind": "alpha",
+              "raw_interval": {
+                "all_attempts_bounds": [
+                  0.98,
+                  0.98
+                ],
+                "cover": 0.98,
+                "covered": 98,
+                "mean_ci_len": 6.6310001072934766,
+                "valid": 100,
+                "wilson_95": [
+                  0.929988209271456,
+                  0.9944980324498376
+                ]
+              },
+              "rmse": 1.581311287308492,
+              "se_valid": 100,
+              "transformed_interval": {
+                "all_attempts_bounds": [
+                  0.95,
+                  0.95
+                ],
+                "cover": 0.95,
+                "covered": 95,
+                "mean_ci_len": 6.77373262907839,
+                "valid": 100,
+                "wilson_95": [
+                  0.8882495307680808,
+                  0.9784563208456319
+                ]
+              },
+              "true": 9.0
+            },
+            {
+              "attempted": 100,
+              "bias": 4.265615653756129,
+              "emp_se": 11.720284717224828,
+              "estimate_invalid": 0,
+              "estimate_valid": 100,
+              "mean": 76.26561565375613,
+              "mean_se": 13.578662355087097,
+              "mean_se_over_empirical_sd": 1.158560792907282,
+              "paired_em_reference_max_abs_difference": null,
+              "paired_em_reference_mean_difference": null,
+              "paired_em_reference_rmse_difference": null,
+              "paired_em_reference_valid": 0,
+              "parameter": "$\\alpha_{22}$",
+              "parameter_kind": "alpha",
+              "raw_interval": {
+                "all_attempts_bounds": [
+                  0.99,
+                  0.99
+                ],
+                "cover": 0.99,
+                "covered": 99,
+                "mean_ci_len": 53.227378348401096,
+                "valid": 100,
+                "wilson_95": [
+                  0.9455138038212946,
+                  0.9982325679358593
+                ]
+              },
+              "rmse": 12.417201778978024,
+              "se_valid": 100,
+              "transformed_interval": {
+                "all_attempts_bounds": [
+                  0.96,
+                  0.96
+                ],
+                "cover": 0.96,
+                "covered": 96,
+                "mean_ci_len": 54.40632931757295,
+                "valid": 100,
+                "wilson_95": [
+                  0.9016292856411208,
+                  0.9843366960084523
+                ]
+              },
+              "true": 72.0
+            },
+            {
+              "attempted": 100,
+              "bias": 0.5392019202651337,
+              "emp_se": 1.4800638343645158,
+              "estimate_invalid": 0,
+              "estimate_valid": 100,
+              "mean": 9.539201920265134,
+              "mean_se": 1.6903660236479083,
+              "mean_se_over_empirical_sd": 1.142089945312182,
+              "paired_em_reference_max_abs_difference": null,
+              "paired_em_reference_mean_difference": null,
+              "paired_em_reference_rmse_difference": null,
+              "paired_em_reference_valid": 0,
+              "parameter": "$\\alpha_{23}$",
+              "parameter_kind": "alpha",
+              "raw_interval": {
+                "all_attempts_bounds": [
+                  0.98,
+                  0.98
+                ],
+                "cover": 0.98,
+                "covered": 98,
+                "mean_ci_len": 6.626113054080164,
+                "valid": 100,
+                "wilson_95": [
+                  0.929988209271456,
+                  0.9944980324498376
+                ]
+              },
+              "rmse": 1.5682543719286932,
+              "se_valid": 100,
+              "transformed_interval": {
+                "all_attempts_bounds": [
+                  0.95,
+                  0.95
+                ],
+                "cover": 0.95,
+                "covered": 95,
+                "mean_ci_len": 6.771067353687547,
+                "valid": 100,
+                "wilson_95": [
+                  0.8882495307680808,
+                  0.9784563208456319
+                ]
+              },
+              "true": 9.0
+            },
+            {
+              "attempted": 100,
+              "bias": 0.71529074815653,
+              "emp_se": 2.122978733751795,
+              "estimate_invalid": 0,
+              "estimate_valid": 100,
+              "mean": 10.71529074815653,
+              "mean_se": 2.5297624219599872,
+              "mean_se_over_empirical_sd": 1.1916098742493342,
+              "paired_em_reference_max_abs_difference": null,
+              "paired_em_reference_mean_difference": null,
+              "paired_em_reference_rmse_difference": null,
+              "paired_em_reference_valid": 0,
+              "parameter": "$\\alpha_{31}$",
+              "parameter_kind": "alpha",
+              "raw_interval": {
+                "all_attempts_bounds": [
+                  0.99,
+                  0.99
+                ],
+                "cover": 0.99,
+                "covered": 99,
+                "mean_ci_len": 9.916486472968787,
+                "valid": 100,
+                "wilson_95": [
+                  0.9455138038212946,
+                  0.9982325679358593
+                ]
+              },
+              "rmse": 2.230159001354182,
+              "se_valid": 100,
+              "transformed_interval": {
+                "all_attempts_bounds": [
+                  1.0,
+                  1.0
+                ],
+                "cover": 1.0,
+                "covered": 100,
+                "mean_ci_len": 10.307354152107187,
+                "valid": 100,
+                "wilson_95": [
+                  0.9630065017930143,
+                  1.0
+                ]
+              },
+              "true": 10.0
+            },
+            {
+              "attempted": 100,
+              "bias": 1.2430043131164048,
+              "emp_se": 3.225732574830167,
+              "estimate_invalid": 0,
+              "estimate_valid": 100,
+              "mean": 16.243004313116405,
+              "mean_se": 3.8328215308907634,
+              "mean_se_over_empirical_sd": 1.1882018865412485,
+              "paired_em_reference_max_abs_difference": null,
+              "paired_em_reference_mean_difference": null,
+              "paired_em_reference_rmse_difference": null,
+              "paired_em_reference_valid": 0,
+              "parameter": "$\\alpha_{32}$",
+              "parameter_kind": "alpha",
+              "raw_interval": {
+                "all_attempts_bounds": [
+                  1.0,
+                  1.0
+                ],
+                "cover": 1.0,
+                "covered": 100,
+                "mean_ci_len": 15.02438431943114,
+                "valid": 100,
+                "wilson_95": [
+                  0.9630065017930143,
+                  1.0
+                ]
+              },
+              "rmse": 3.4418536953658023,
+              "se_valid": 100,
+              "transformed_interval": {
+                "all_attempts_bounds": [
+                  0.97,
+                  0.97
+                ],
+                "cover": 0.97,
+                "covered": 97,
+                "mean_ci_len": 15.618888185088426,
+                "valid": 100,
+                "wilson_95": [
+                  0.9154806357094724,
+                  0.9897454759759611
+                ]
+              },
+              "true": 15.0
+            },
+            {
+              "attempted": 100,
+              "bias": 5.627519375050326,
+              "emp_se": 15.277737753610662,
+              "estimate_invalid": 0,
+              "estimate_valid": 100,
+              "mean": 80.62751937505033,
+              "mean_se": 19.17533116527229,
+              "mean_se_over_empirical_sd": 1.2551158734702388,
+              "paired_em_reference_max_abs_difference": null,
+              "paired_em_reference_mean_difference": null,
+              "paired_em_reference_rmse_difference": null,
+              "paired_em_reference_valid": 0,
+              "parameter": "$\\alpha_{33}$",
+              "parameter_kind": "alpha",
+              "raw_interval": {
+                "all_attempts_bounds": [
+                  1.0,
+                  1.0
+                ],
+                "cover": 1.0,
+                "covered": 100,
+                "mean_ci_len": 75.1659169511243,
+                "valid": 100,
+                "wilson_95": [
+                  0.9630065017930143,
+                  1.0
+                ]
+              },
+              "rmse": 16.2093847038062,
+              "se_valid": 100,
+              "transformed_interval": {
+                "all_attempts_bounds": [
+                  0.99,
+                  0.99
+                ],
+                "cover": 0.99,
+                "covered": 99,
+                "mean_ci_len": 78.17045718768131,
+                "valid": 100,
+                "wilson_95": [
+                  0.9455138038212946,
+                  0.9982325679358593
+                ]
+              },
+              "true": 75.0
+            },
+            {
+              "attempted": 100,
+              "bias": 0.001073710148631668,
+              "emp_se": 0.007779942386093057,
+              "estimate_invalid": 0,
+              "estimate_valid": 100,
+              "mean": 0.8010737101486317,
+              "mean_se": 0.00786305052907133,
+              "mean_se_over_empirical_sd": 1.0106823596954693,
+              "paired_em_reference_max_abs_difference": null,
+              "paired_em_reference_mean_difference": null,
+              "paired_em_reference_rmse_difference": null,
+              "paired_em_reference_valid": 0,
+              "parameter": "$\\mu_{1,1}$",
+              "parameter_kind": "mu",
+              "raw_interval": {
+                "all_attempts_bounds": [
+                  0.96,
+                  0.96
+                ],
+                "cover": 0.96,
+                "covered": 96,
+                "mean_ci_len": 0.030822591691196853,
+                "valid": 100,
+                "wilson_95": [
+                  0.9016292856411208,
+                  0.9843366960084523
+                ]
+              },
+              "rmse": 0.00781505482891148,
+              "se_valid": 100,
+              "transformed_interval": {
+                "all_attempts_bounds": [
+                  0.96,
+                  0.96
+                ],
+                "cover": 0.96,
+                "covered": 96,
+                "mean_ci_len": 0.030824869113602688,
+                "valid": 100,
+                "wilson_95": [
+                  0.9016292856411208,
+                  0.9843366960084523
+                ]
+              },
+              "true": 0.8
+            },
+            {
+              "attempted": 100,
+              "bias": -0.0003667251486336037,
+              "emp_se": 0.005461671578006537,
+              "estimate_invalid": 0,
+              "estimate_valid": 100,
+              "mean": 0.0996332748513664,
+              "mean_se": 0.0059220254007640305,
+              "mean_se_over_empirical_sd": 1.0842880821709018,
+              "paired_em_reference_max_abs_difference": null,
+              "paired_em_reference_mean_difference": null,
+              "paired_em_reference_rmse_difference": null,
+              "paired_em_reference_valid": 0,
+              "parameter": "$\\mu_{1,2}$",
+              "parameter_kind": "mu",
+              "raw_interval": {
+                "all_attempts_bounds": [
+                  0.94,
+                  0.94
+                ],
+                "cover": 0.94,
+                "covered": 94,
+                "mean_ci_len": 0.02321391300205776,
+                "valid": 100,
+                "wilson_95": [
+                  0.8752318455410406,
+                  0.9722138760368118
+                ]
+              },
+              "rmse": 0.005446654495778552,
+              "se_valid": 100,
+              "transformed_interval": {
+                "all_attempts_bounds": [
+                  0.95,
+                  0.95
+                ],
+                "cover": 0.95,
+                "covered": 95,
+                "mean_ci_len": 0.023246493842025505,
+                "valid": 100,
+                "wilson_95": [
+                  0.8882495307680808,
+                  0.9784563208456319
+                ]
+              },
+              "true": 0.1
+            },
+            {
+              "attempted": 100,
+              "bias": -0.0007069849999981059,
+              "emp_se": 0.006190503312770178,
+              "estimate_invalid": 0,
+              "estimate_valid": 100,
+              "mean": 0.0992930150000019,
+              "mean_se": 0.005790202255122052,
+              "mean_se_over_empirical_sd": 0.9353362663061082,
+              "paired_em_reference_max_abs_difference": null,
+              "paired_em_reference_mean_difference": null,
+              "paired_em_reference_rmse_difference": null,
+              "paired_em_reference_valid": 0,
+              "parameter": "$\\mu_{1,3}$",
+              "parameter_kind": "mu",
+              "raw_interval": {
+                "all_attempts_bounds": [
+                  0.93,
+                  0.93
+                ],
+                "cover": 0.93,
+                "covered": 93,
+                "mean_ci_len": 0.022697175766483647,
+                "valid": 100,
+                "wilson_95": [
+                  0.8625048526092651,
+                  0.9656807389327273
+                ]
+              },
+              "rmse": 0.006199914172227446,
+              "se_valid": 100,
+              "transformed_interval": {
+                "all_attempts_bounds": [
+                  0.93,
+                  0.93
+                ],
+                "cover": 0.93,
+                "covered": 93,
+                "mean_ci_len": 0.022727651321642717,
+                "valid": 100,
+                "wilson_95": [
+                  0.8625048526092651,
+                  0.9656807389327273
+                ]
+              },
+              "true": 0.1
+            },
+            {
+              "attempted": 100,
+              "bias": 0.0006520310928170847,
+              "emp_se": 0.004608743587848844,
+              "estimate_invalid": 0,
+              "estimate_valid": 100,
+              "mean": 0.10065203109281709,
+              "mean_se": 0.005136955599199735,
+              "mean_se_over_empirical_sd": 1.114610848115644,
+              "paired_em_reference_max_abs_difference": null,
+              "paired_em_reference_mean_difference": null,
+              "paired_em_reference_rmse_difference": null,
+              "paired_em_reference_valid": 0,
+              "parameter": "$\\mu_{2,1}$",
+              "parameter_kind": "mu",
+              "raw_interval": {
+                "all_attempts_bounds": [
+                  0.98,
+                  0.98
+                ],
+                "cover": 0.98,
+                "covered": 98,
+                "mean_ci_len": 0.0201364959292257,
+                "valid": 100,
+                "wilson_95": [
+                  0.929988209271456,
+                  0.9944980324498376
+                ]
+              },
+              "rmse": 0.0046317660595017835,
+              "se_valid": 100,
+              "transformed_interval": {
+                "all_attempts_bounds": [
+                  0.99,
+                  0.99
+                ],
+                "cover": 0.99,
+                "covered": 99,
+                "mean_ci_len": 0.020156420033219286,
+                "valid": 100,
+                "wilson_95": [
+                  0.9455138038212946,
+                  0.9982325679358593
+                ]
+              },
+              "true": 0.1
+            },
+            {
+              "attempted": 100,
+              "bias": -0.0007265909116388469,
+              "emp_se": 0.005810439742432077,
+              "estimate_invalid": 0,
+              "estimate_valid": 100,
+              "mean": 0.7992734090883612,
+              "mean_se": 0.006887770419045116,
+              "mean_se_over_empirical_sd": 1.1854129333354209,
+              "paired_em_reference_max_abs_difference": null,
+              "paired_em_reference_mean_difference": null,
+              "paired_em_reference_rmse_difference": null,
+              "paired_em_reference_valid": 0,
+              "parameter": "$\\mu_{2,2}$",
+              "parameter_kind": "mu",
+              "raw_interval": {
+                "all_attempts_bounds": [
+                  0.99,
+                  0.99
+                ],
+                "cover": 0.99,
+                "covered": 99,
+                "mean_ci_len": 0.02699956391021757,
+                "valid": 100,
+                "wilson_95": [
+                  0.9455138038212946,
+                  0.9982325679358593
+                ]
+              },
+              "rmse": 0.005826794337653107,
+              "se_valid": 100,
+              "transformed_interval": {
+                "all_attempts_bounds": [
+                  1.0,
+                  1.0
+                ],
+                "cover": 1.0,
+                "covered": 100,
+                "mean_ci_len": 0.027000771791335514,
+                "valid": 100,
+                "wilson_95": [
+                  0.9630065017930143,
+                  1.0
+                ]
+              },
+              "true": 0.8
+            },
+            {
+              "attempted": 100,
+              "bias": 7.455981882187324e-05,
+              "emp_se": 0.004700097979135283,
+              "estimate_invalid": 0,
+              "estimate_valid": 100,
+              "mean": 0.10007455981882188,
+              "mean_se": 0.0050312561600067305,
+              "mean_se_over_empirical_sd": 1.070457718613852,
+              "paired_em_reference_max_abs_difference": null,
+              "paired_em_reference_mean_difference": null,
+              "paired_em_reference_rmse_difference": null,
+              "paired_em_reference_valid": 0,
+              "parameter": "$\\mu_{2,3}$",
+              "parameter_kind": "mu",
+              "raw_interval": {
+                "all_attempts_bounds": [
+                  0.94,
+                  0.94
+                ],
+                "cover": 0.94,
+                "covered": 94,
+                "mean_ci_len": 0.01972216174121697,
+                "valid": 100,
+                "wilson_95": [
+                  0.8752318455410406,
+                  0.9722138760368118
+                ]
+              },
+              "rmse": 0.004677132772321051,
+              "se_valid": 100,
+              "transformed_interval": {
+                "all_attempts_bounds": [
+                  0.94,
+                  0.94
+                ],
+                "cover": 0.94,
+                "covered": 94,
+                "mean_ci_len": 0.019741544696291424,
+                "valid": 100,
+                "wilson_95": [
+                  0.8752318455410406,
+                  0.9722138760368118
+                ]
+              },
+              "true": 0.1
+            },
+            {
+              "attempted": 100,
+              "bias": -0.0004476758215942178,
+              "emp_se": 0.005156613856451184,
+              "estimate_invalid": 0,
+              "estimate_valid": 100,
+              "mean": 0.09955232417840579,
+              "mean_se": 0.0062025476803958856,
+              "mean_se_over_empirical_sd": 1.202833458750491,
+              "paired_em_reference_max_abs_difference": null,
+              "paired_em_reference_mean_difference": null,
+              "paired_em_reference_rmse_difference": null,
+              "paired_em_reference_valid": 0,
+              "parameter": "$\\mu_{3,1}$",
+              "parameter_kind": "mu",
+              "raw_interval": {
+                "all_attempts_bounds": [
+                  0.97,
+                  0.97
+                ],
+                "cover": 0.97,
+                "covered": 97,
+                "mean_ci_len": 0.02431354013193678,
+                "valid": 100,
+                "wilson_95": [
+                  0.9154806357094724,
+                  0.9897454759759611
+                ]
+              },
+              "rmse": 0.005150259550851682,
+              "se_valid": 100,
+              "transformed_interval": {
+                "all_attempts_bounds": [
+                  0.97,
+                  0.97
+                ],
+                "cover": 0.97,
+                "covered": 97,
+                "mean_ci_len": 0.02435040149294239,
+                "valid": 100,
+                "wilson_95": [
+                  0.9154806357094724,
+                  0.9897454759759611
+                ]
+              },
+              "true": 0.1
+            },
+            {
+              "attempted": 100,
+              "bias": 0.0009018759865269121,
+              "emp_se": 0.006452360605373634,
+              "estimate_invalid": 0,
+              "estimate_valid": 100,
+              "mean": 0.1509018759865269,
+              "mean_se": 0.007590087946171993,
+              "mean_se_over_empirical_sd": 1.1763273025768028,
+              "paired_em_reference_max_abs_difference": null,
+              "paired_em_reference_mean_difference": null,
+              "paired_em_reference_rmse_difference": null,
+              "paired_em_reference_valid": 0,
+              "parameter": "$\\mu_{3,2}$",
+              "parameter_kind": "mu",
+              "raw_interval": {
+                "all_attempts_bounds": [
+                  0.97,
+                  0.97
+                ],
+                "cover": 0.97,
+                "covered": 97,
+                "mean_ci_len": 0.02975259802797739,
+                "valid": 100,
+                "wilson_95": [
+                  0.9154806357094724,
+                  0.9897454759759611
+                ]
+              },
+              "rmse": 0.006483055460431736,
+              "se_valid": 100,
+              "transformed_interval": {
+                "all_attempts_bounds": [
+                  0.97,
+                  0.97
+                ],
+                "cover": 0.97,
+                "covered": 97,
+                "mean_ci_len": 0.029769808324279886,
+                "valid": 100,
+                "wilson_95": [
+                  0.9154806357094724,
+                  0.9897454759759611
+                ]
+              },
+              "true": 0.15
+            },
+            {
+              "attempted": 100,
+              "bias": -0.00045420016493280535,
+              "emp_se": 0.007798730631575092,
+              "estimate_invalid": 0,
+              "estimate_valid": 100,
+              "mean": 0.7495457998350672,
+              "mean_se": 0.00931263583920338,
+              "mean_se_over_empirical_sd": 1.1941220025601176,
+              "paired_em_reference_max_abs_difference": null,
+              "paired_em_reference_mean_difference": null,
+              "paired_em_reference_rmse_difference": null,
+              "paired_em_reference_valid": 0,
+              "parameter": "$\\mu_{3,3}$",
+              "parameter_kind": "mu",
+              "raw_interval": {
+                "all_attempts_bounds": [
+                  0.96,
+                  0.96
+                ],
+                "cover": 0.96,
+                "covered": 96,
+                "mean_ci_len": 0.03650486169195113,
+                "valid": 100,
+                "wilson_95": [
+                  0.9016292856411208,
+                  0.9843366960084523
+                ]
+              },
+              "rmse": 0.0077729206389267795,
+              "se_valid": 100,
+              "transformed_interval": {
+                "all_attempts_bounds": [
+                  0.95,
+                  0.95
+                ],
+                "cover": 0.95,
+                "covered": 95,
+                "mean_ci_len": 0.036496774463610014,
+                "valid": 100,
+                "wilson_95": [
+                  0.8882495307680808,
+                  0.9784563208456319
+                ]
+              },
+              "true": 0.75
+            },
+            {
+              "attempted": 100,
+              "bias": 4.21863747898027,
+              "emp_se": 15.518473337975294,
+              "estimate_invalid": 0,
+              "estimate_valid": 100,
+              "mean": 84.21863747898027,
+              "mean_se": 16.280992423930602,
+              "mean_se_over_empirical_sd": 1.0491362178062544,
+              "paired_em_reference_max_abs_difference": null,
+              "paired_em_reference_mean_difference": null,
+              "paired_em_reference_rmse_difference": null,
+              "paired_em_reference_valid": 0,
+              "parameter": "$\\tau_{1}$",
+              "parameter_kind": "tau",
+              "raw_interval": {
+                "all_attempts_bounds": [
+                  0.98,
+                  0.98
+                ],
+                "cover": 0.98,
+                "covered": 98,
+                "mean_ci_len": 63.820317566946905,
+                "valid": 100,
+                "wilson_95": [
+                  0.929988209271456,
+                  0.9944980324498376
+                ]
+              },
+              "rmse": 16.006613844692218,
+              "se_valid": 100,
+              "transformed_interval": {
+                "all_attempts_bounds": [
+                  0.94,
+                  0.94
+                ],
+                "cover": 0.94,
+                "covered": 94,
+                "mean_ci_len": 65.49008780697466,
+                "valid": 100,
+                "wilson_95": [
+                  0.8752318455410406,
+                  0.9722138760368118
+                ]
+              },
+              "true": 80.0
+            },
+            {
+              "attempted": 100,
+              "bias": 5.398646611625608,
+              "emp_se": 14.52661518407743,
+              "estimate_invalid": 0,
+              "estimate_valid": 100,
+              "mean": 95.39864661162561,
+              "mean_se": 16.812002137830188,
+              "mean_se_over_empirical_sd": 1.1573241202298634,
+              "paired_em_reference_max_abs_difference": null,
+              "paired_em_reference_mean_difference": null,
+              "paired_em_reference_rmse_difference": null,
+              "paired_em_reference_valid": 0,
+              "parameter": "$\\tau_{2}$",
+              "parameter_kind": "tau",
+              "raw_interval": {
+                "all_attempts_bounds": [
+                  0.98,
+                  0.98
+                ],
+                "cover": 0.98,
+                "covered": 98,
+                "mean_ci_len": 65.90183739631512,
+                "valid": 100,
+                "wilson_95": [
+                  0.929988209271456,
+                  0.9944980324498376
+                ]
+              },
+              "rmse": 15.429118848995321,
+              "se_valid": 100,
+              "transformed_interval": {
+                "all_attempts_bounds": [
+                  0.95,
+                  0.95
+                ],
+                "cover": 0.95,
+                "covered": 95,
+                "mean_ci_len": 67.32926813605384,
+                "valid": 100,
+                "wilson_95": [
+                  0.8882495307680808,
+                  0.9784563208456319
+                ]
+              },
+              "true": 90.0
+            },
+            {
+              "attempted": 100,
+              "bias": 7.585814436323275,
+              "emp_se": 20.438806655210385,
+              "estimate_invalid": 0,
+              "estimate_valid": 100,
+              "mean": 107.58581443632328,
+              "mean_se": 25.347919148295134,
+              "mean_se_over_empirical_sd": 1.2401858668120083,
+              "paired_em_reference_max_abs_difference": null,
+              "paired_em_reference_mean_difference": null,
+              "paired_em_reference_rmse_difference": null,
+              "paired_em_reference_valid": 0,
+              "parameter": "$\\tau_{3}$",
+              "parameter_kind": "tau",
+              "raw_interval": {
+                "all_attempts_bounds": [
+                  1.0,
+                  1.0
+                ],
+                "cover": 1.0,
+                "covered": 100,
+                "mean_ci_len": 99.36201722738333,
+                "valid": 100,
+                "wilson_95": [
+                  0.9630065017930143,
+                  1.0
+                ]
+              },
+              "rmse": 21.705113452283825,
+              "se_valid": 100,
+              "transformed_interval": {
+                "all_attempts_bounds": [
+                  0.99,
+                  0.99
+                ],
+                "cover": 0.99,
+                "covered": 99,
+                "mean_ci_len": 103.25760043548912,
+                "valid": 100,
+                "wilson_95": [
+                  0.9455138038212946,
+                  0.9982325679358593
+                ]
+              },
+              "true": 100.0
+            }
+          ]
+        }
+      },
+      "n": 100,
+      "p": 3,
+      "scenario": 1
+    },
+    {
+      "K": 3,
+      "attempted": 100,
+      "kind": "consistency",
+      "methods": {
+        "louis": {
+          "attempted": 100,
+          "failure_reasons": {},
+          "interval_interpretation": "Raw symmetric intervals and separate marginal log/logit sensitivity intervals; not joint simplex regions.",
+          "parameters": [
+            {
+              "attempted": 100,
+              "bias": 0.0016500008298547253,
+              "emp_se": 0.03328067781999347,
+              "estimate_invalid": 0,
+              "estimate_valid": 100,
+              "mean": 0.3516500008298547,
+              "mean_se": 0.033674518762950884,
+              "mean_se_over_empirical_sd": 1.011833921925737,
+              "paired_em_reference_max_abs_difference": null,
+              "paired_em_reference_mean_difference": null,
+              "paired_em_reference_rmse_difference": null,
+              "paired_em_reference_valid": 0,
+              "parameter": "$\\pi_{1}$",
+              "parameter_kind": "pi",
+              "raw_interval": {
+                "all_attempts_bounds": [
+                  0.96,
+                  0.96
+                ],
+                "cover": 0.96,
+                "covered": 96,
+                "mean_ci_len": 0.13200168794420403,
+                "valid": 100,
+                "wilson_95": [
+                  0.9016292856411208,
+                  0.9843366960084523
+                ]
+              },
+              "rmse": 0.033154939054915254,
+              "se_valid": 100,
+              "transformed_interval": {
+                "all_attempts_bounds": [
+                  0.97,
+                  0.97
+                ],
+                "cover": 0.97,
+                "covered": 97,
+                "mean_ci_len": 0.13133324391408657,
+                "valid": 100,
+                "wilson_95": [
+                  0.9154806357094724,
+                  0.9897454759759611
+                ]
+              },
+              "true": 0.35
+            },
+            {
+              "attempted": 100,
+              "bias": 0.0049999993554623035,
+              "emp_se": 0.03534105105321651,
+              "estimate_invalid": 0,
+              "estimate_valid": 100,
+              "mean": 0.4049999993554623,
+              "mean_se": 0.03461825971695873,
+              "mean_se_over_empirical_sd": 0.9795481086521901,
+              "paired_em_reference_max_abs_difference": null,
+              "paired_em_reference_mean_difference": null,
+              "paired_em_reference_rmse_difference": null,
+              "paired_em_reference_valid": 0,
+              "parameter": "$\\pi_{2}$",
+              "parameter_kind": "pi",
+              "raw_interval": {
+                "all_attempts_bounds": [
+                  0.95,
+                  0.95
+                ],
+                "cover": 0.95,
+                "covered": 95,
+                "mean_ci_len": 0.1357010845053857,
+                "valid": 100,
+                "wilson_95": [
+                  0.8882495307680808,
+                  0.9784563208456319
+                ]
+              },
+              "rmse": 0.03551760104800462,
+              "se_valid": 100,
+              "transformed_interval": {
+                "all_attempts_bounds": [
+                  0.95,
+                  0.95
+                ],
+                "cover": 0.95,
+                "covered": 95,
+                "mean_ci_len": 0.13491253912853238,
+                "valid": 100,
+                "wilson_95": [
+                  0.8882495307680808,
+                  0.9784563208456319
+                ]
+              },
+              "true": 0.4
+            },
+            {
+              "attempted": 100,
+              "bias": -0.0066500001853170565,
+              "emp_se": 0.03014321824407154,
+              "estimate_invalid": 0,
+              "estimate_valid": 100,
+              "mean": 0.24334999981468294,
+              "mean_se": 0.03024141676556478,
+              "mean_se_over_empirical_sd": 1.0032577318287026,
+              "paired_em_reference_max_abs_difference": null,
+              "paired_em_reference_mean_difference": null,
+              "paired_em_reference_rmse_difference": null,
+              "paired_em_reference_valid": 0,
+              "parameter": "$\\pi_{3}$",
+              "parameter_kind": "pi",
+              "raw_interval": {
+                "all_attempts_bounds": [
+                  0.93,
+                  0.93
+                ],
+                "cover": 0.93,
+                "covered": 93,
+                "mean_ci_len": 0.11854417540394546,
+                "valid": 100,
+                "wilson_95": [
+                  0.8625048526092651,
+                  0.9656807389327273
+                ]
+              },
+              "rmse": 0.030720513871244838,
+              "se_valid": 100,
+              "transformed_interval": {
+                "all_attempts_bounds": [
+                  0.96,
+                  0.96
+                ],
+                "cover": 0.96,
+                "covered": 96,
+                "mean_ci_len": 0.11834066160684201,
+                "valid": 100,
+                "wilson_95": [
+                  0.9016292856411208,
+                  0.9843366960084523
+                ]
+              },
+              "true": 0.25
+            },
+            {
+              "attempted": 100,
+              "bias": 1.52057652643974,
+              "emp_se": 8.422330957453964,
+              "estimate_invalid": 0,
+              "estimate_valid": 100,
+              "mean": 65.52057652643974,
+              "mean_se": 7.927945796021771,
+              "mean_se_over_empirical_sd": 0.9413006727081118,
+              "paired_em_reference_max_abs_difference": null,
+              "paired_em_reference_mean_difference": null,
+              "paired_em_reference_rmse_difference": null,
+              "paired_em_reference_valid": 0,
+              "parameter": "$\\alpha_{11}$",
+              "parameter_kind": "alpha",
+              "raw_interval": {
+                "all_attempts_bounds": [
+                  0.95,
+                  0.95
+                ],
+                "cover": 0.95,
+                "covered": 95,
+                "mean_ci_len": 31.076976463176806,
+                "valid": 100,
+                "wilson_95": [
+                  0.8882495307680808,
+                  0.9784563208456319
+                ]
+              },
+              "rmse": 8.516951047298443,
+              "se_valid": 100,
+              "transformed_interval": {
+                "all_attempts_bounds": [
+                  0.93,
+                  0.93
+                ],
+                "cover": 0.93,
+                "covered": 93,
+                "mean_ci_len": 31.371078762951907,
+                "valid": 100,
+                "wilson_95": [
+                  0.8625048526092651,
+                  0.9656807389327273
+                ]
+              },
+              "true": 64.0
+            },
+            {
+              "attempted": 100,
+              "bias": 0.14091627011078955,
+              "emp_se": 1.0816542513487108,
+              "estimate_invalid": 0,
+              "estimate_valid": 100,
+              "mean": 8.14091627011079,
+              "mean_se": 0.983148373819888,
+              "mean_se_over_empirical_sd": 0.9089303468220125,
+              "paired_em_reference_max_abs_difference": null,
+              "paired_em_reference_mean_difference": null,
+              "paired_em_reference_rmse_difference": null,
+              "paired_em_reference_valid": 0,
+              "parameter": "$\\alpha_{12}$",
+              "parameter_kind": "alpha",
+              "raw_interval": {
+                "all_attempts_bounds": [
+                  0.94,
+                  0.94
+                ],
+                "cover": 0.94,
+                "covered": 94,
+                "mean_ci_len": 3.8538708082922057,
+                "valid": 100,
+                "wilson_95": [
+                  0.8752318455410406,
+                  0.9722138760368118
+                ]
+              },
+              "rmse": 1.0854186083940471,
+              "se_valid": 100,
+              "transformed_interval": {
+                "all_attempts_bounds": [
+                  0.94,
+                  0.94
+                ],
+                "cover": 0.94,
+                "covered": 94,
+                "mean_ci_len": 3.890201825729727,
+                "valid": 100,
+                "wilson_95": [
+                  0.8752318455410406,
+                  0.9722138760368118
+                ]
+              },
+              "true": 8.0
+            },
+            {
+              "attempted": 100,
+              "bias": 0.05768428263148273,
+              "emp_se": 1.0292405033012575,
+              "estimate_invalid": 0,
+              "estimate_valid": 100,
+              "mean": 8.057684282631483,
+              "mean_se": 0.9732637659628329,
+              "mean_se_over_empirical_sd": 0.9456135498371072,
+              "paired_em_reference_max_abs_difference": null,
+              "paired_em_reference_mean_difference": null,
+              "paired_em_reference_rmse_difference": null,
+              "paired_em_reference_valid": 0,
+              "parameter": "$\\alpha_{13}$",
+              "parameter_kind": "alpha",
+              "raw_interval": {
+                "all_attempts_bounds": [
+                  0.93,
+                  0.93
+                ],
+                "cover": 0.93,
+                "covered": 93,
+                "mean_ci_len": 3.8151238574899464,
+                "valid": 100,
+                "wilson_95": [
+                  0.8625048526092651,
+                  0.9656807389327273
+                ]
+              },
+              "rmse": 1.0257046992005914,
+              "se_valid": 100,
+              "transformed_interval": {
+                "all_attempts_bounds": [
+                  0.95,
+                  0.95
+                ],
+                "cover": 0.95,
+                "covered": 95,
+                "mean_ci_len": 3.8511019480963067,
+                "valid": 100,
+                "wilson_95": [
+                  0.8882495307680808,
+                  0.9784563208456319
+                ]
+              },
+              "true": 8.0
+            },
+            {
+              "attempted": 100,
+              "bias": 0.23996938365381482,
+              "emp_se": 1.15426533713452,
+              "estimate_invalid": 0,
+              "estimate_valid": 100,
+              "mean": 9.239969383653815,
+              "mean_se": 1.0384872478498248,
+              "mean_se_over_empirical_sd": 0.8996954291531305,
+              "paired_em_reference_max_abs_difference": null,
+              "paired_em_reference_mean_difference": null,
+              "paired_em_reference_rmse_difference": null,
+              "paired_em_reference_valid": 0,
+              "parameter": "$\\alpha_{21}$",
+              "parameter_kind": "alpha",
+              "raw_interval": {
+                "all_attempts_bounds": [
+                  0.94,
+                  0.94
+                ],
+                "cover": 0.94,
+                "covered": 94,
+                "mean_ci_len": 4.070795208379555,
+                "valid": 100,
+                "wilson_95": [
+                  0.8752318455410406,
+                  0.9722138760368118
+                ]
+              },
+              "rmse": 1.173281930703936,
+              "se_valid": 100,
+              "transformed_interval": {
+                "all_attempts_bounds": [
+                  0.91,
+                  0.91
+                ],
+                "cover": 0.91,
+                "covered": 91,
+                "mean_ci_len": 4.103996201867109,
+                "valid": 100,
+                "wilson_95": [
+                  0.837737871472837,
+                  0.9519274599974348
+                ]
+              },
+              "true": 9.0
+            },
+            {
+              "attempted": 100,
+              "bias": 2.052867235156455,
+              "emp_se": 9.058896352519685,
+              "estimate_invalid": 0,
+              "estimate_valid": 100,
+              "mean": 74.05286723515646,
+              "mean_se": 8.333240697006765,
+              "mean_se_over_empirical_sd": 0.9198957988617363,
+              "paired_em_reference_max_abs_difference": null,
+              "paired_em_reference_mean_difference": null,
+              "paired_em_reference_rmse_difference": null,
+              "paired_em_reference_valid": 0,
+              "parameter": "$\\alpha_{22}$",
+              "parameter_kind": "alpha",
+              "raw_interval": {
+                "all_attempts_bounds": [
+                  0.96,
+                  0.96
+                ],
+                "cover": 0.96,
+                "covered": 96,
+                "mean_ci_len": 32.66570328127344,
+                "valid": 100,
+                "wilson_95": [
+                  0.9016292856411208,
+                  0.9843366960084523
+                ]
+              },
+              "rmse": 9.244308031411352,
+              "se_valid": 100,
+              "transformed_interval": {
+                "all_attempts_bounds": [
+                  0.94,
+                  0.94
+                ],
+                "cover": 0.94,
+                "covered": 94,
+                "mean_ci_len": 32.93278489976667,
+                "valid": 100,
+                "wilson_95": [
+                  0.8752318455410406,
+                  0.9722138760368118
+                ]
+              },
+              "true": 72.0
+            },
+            {
+              "attempted": 100,
+              "bias": 0.2746681040717416,
+              "emp_se": 1.139536215166909,
+              "estimate_invalid": 0,
+              "estimate_valid": 100,
+              "mean": 9.274668104071742,
+              "mean_se": 1.0421712101603844,
+              "mean_se_over_empirical_sd": 0.9145573403366882,
+              "paired_em_reference_max_abs_difference": null,
+              "paired_em_reference_mean_difference": null,
+              "paired_em_reference_rmse_difference": null,
+              "paired_em_reference_valid": 0,
+              "parameter": "$\\alpha_{23}$",
+              "parameter_kind": "alpha",
+              "raw_interval": {
+                "all_attempts_bounds": [
+                  0.95,
+                  0.95
+                ],
+                "cover": 0.95,
+                "covered": 95,
+                "mean_ci_len": 4.085236075277755,
+                "valid": 100,
+                "wilson_95": [
+                  0.8882495307680808,
+                  0.9784563208456319
+                ]
+              },
+              "rmse": 1.166619014594962,
+              "se_valid": 100,
+              "transformed_interval": {
+                "all_attempts_bounds": [
+                  0.93,
+                  0.93
+                ],
+                "cover": 0.93,
+                "covered": 93,
+                "mean_ci_len": 4.118539671325542,
+                "valid": 100,
+                "wilson_95": [
+                  0.8625048526092651,
+                  0.9656807389327273
+                ]
+              },
+              "true": 9.0
+            },
+            {
+              "attempted": 100,
+              "bias": 0.33963094889193,
+              "emp_se": 1.497098839945034,
+              "estimate_invalid": 0,
+              "estimate_valid": 100,
+              "mean": 10.33963094889193,
+              "mean_se": 1.5010095563380792,
+              "mean_se_over_empirical_sd": 1.002612196528847,
+              "paired_em_reference_max_abs_difference": null,
+              "paired_em_reference_mean_difference": null,
+              "paired_em_reference_rmse_difference": null,
+              "paired_em_reference_valid": 0,
+              "parameter": "$\\alpha_{31}$",
+              "parameter_kind": "alpha",
+              "raw_interval": {
+                "all_attempts_bounds": [
+                  0.97,
+                  0.97
+                ],
+                "cover": 0.97,
+                "covered": 97,
+                "mean_ci_len": 5.8838493417461635,
+                "valid": 100,
+                "wilson_95": [
+                  0.9154806357094724,
+                  0.9897454759759611
+                ]
+              },
+              "rmse": 1.5278223288865596,
+              "se_valid": 100,
+              "transformed_interval": {
+                "all_attempts_bounds": [
+                  0.96,
+                  0.96
+                ],
+                "cover": 0.96,
+                "covered": 96,
+                "mean_ci_len": 5.964518429508064,
+                "valid": 100,
+                "wilson_95": [
+                  0.9016292856411208,
+                  0.9843366960084523
+                ]
+              },
+              "true": 10.0
+            },
+            {
+              "attempted": 100,
+              "bias": 0.6462115496279601,
+              "emp_se": 2.250396967918184,
+              "estimate_invalid": 0,
+              "estimate_valid": 100,
+              "mean": 15.64621154962796,
+              "mean_se": 2.2711178505842735,
+              "mean_se_over_empirical_sd": 1.00920765667635,
+              "paired_em_reference_max_abs_difference": null,
+              "paired_em_reference_mean_difference": null,
+              "paired_em_reference_rmse_difference": null,
+              "paired_em_reference_valid": 0,
+              "parameter": "$\\alpha_{32}$",
+              "parameter_kind": "alpha",
+              "raw_interval": {
+                "all_attempts_bounds": [
+                  0.95,
+                  0.95
+                ],
+                "cover": 0.95,
+                "covered": 95,
+                "mean_ci_len": 8.902618383582391,
+                "valid": 100,
+                "wilson_95": [
+                  0.8882495307680808,
+                  0.9784563208456319
+                ]
+              },
+              "rmse": 2.330500593210775,
+              "se_valid": 100,
+              "transformed_interval": {
+                "all_attempts_bounds": [
+                  0.97,
+                  0.97
+                ],
+                "cover": 0.97,
+                "covered": 97,
+                "mean_ci_len": 9.024630906360283,
+                "valid": 100,
+                "wilson_95": [
+                  0.9154806357094724,
+                  0.9897454759759611
+                ]
+              },
+              "true": 15.0
+            },
+            {
+              "attempted": 100,
+              "bias": 3.0530275500157984,
+              "emp_se": 11.390905047339304,
+              "estimate_invalid": 0,
+              "estimate_valid": 100,
+              "mean": 78.0530275500158,
+              "mean_se": 11.338834059796035,
+              "mean_se_over_empirical_sd": 0.9954287225354905,
+              "paired_em_reference_max_abs_difference": null,
+              "paired_em_reference_mean_difference": null,
+              "paired_em_reference_rmse_difference": null,
+              "paired_em_reference_valid": 0,
+              "parameter": "$\\alpha_{33}$",
+              "parameter_kind": "alpha",
+              "raw_interval": {
+                "all_attempts_bounds": [
+                  0.97,
+                  0.97
+                ],
+                "cover": 0.97,
+                "covered": 97,
+                "mean_ci_len": 44.44741276775264,
+                "valid": 100,
+                "wilson_95": [
+                  0.9154806357094724,
+                  0.9897454759759611
+                ]
+              },
+              "rmse": 11.737809328860324,
+              "se_valid": 100,
+              "transformed_interval": {
+                "all_attempts_bounds": [
+                  0.95,
+                  0.95
+                ],
+                "cover": 0.95,
+                "covered": 95,
+                "mean_ci_len": 45.05761593412716,
+                "valid": 100,
+                "wilson_95": [
+                  0.8882495307680808,
+                  0.9784563208456319
+                ]
+              },
+              "true": 75.0
+            },
+            {
+              "attempted": 100,
+              "bias": 0.0016720077607552675,
+              "emp_se": 0.005299115660768722,
+              "estimate_invalid": 0,
+              "estimate_valid": 100,
+              "mean": 0.8016720077607553,
+              "mean_se": 0.005271885110271919,
+              "mean_se_over_empirical_sd": 0.9948613028588146,
+              "paired_em_reference_max_abs_difference": null,
+              "paired_em_reference_mean_difference": null,
+              "paired_em_reference_rmse_difference": null,
+              "paired_em_reference_valid": 0,
+              "parameter": "$\\mu_{1,1}$",
+              "parameter_kind": "mu",
+              "raw_interval": {
+                "all_attempts_bounds": [
+                  0.97,
+                  0.97
+                ],
+                "cover": 0.97,
+                "covered": 97,
+                "mean_ci_len": 0.02066540989353187,
+                "valid": 100,
+                "wilson_95": [
+                  0.9154806357094724,
+                  0.9897454759759611
+                ]
+              },
+              "rmse": 0.00553131362972386,
+              "se_valid": 100,
+              "transformed_interval": {
+                "all_attempts_bounds": [
+                  0.97,
+                  0.97
+                ],
+                "cover": 0.97,
+                "covered": 97,
+                "mean_ci_len": 0.020666087521591957,
+                "valid": 100,
+                "wilson_95": [
+                  0.9154806357094724,
+                  0.9897454759759611
+                ]
+              },
+              "true": 0.8
+            },
+            {
+              "attempted": 100,
+              "bias": -0.00033203183179240925,
+              "emp_se": 0.004644301868493771,
+              "estimate_invalid": 0,
+              "estimate_valid": 100,
+              "mean": 0.0996679681682076,
+              "mean_se": 0.003905512960591158,
+              "mean_se_over_empirical_sd": 0.8409257346266739,
+              "paired_em_reference_max_abs_difference": null,
+              "paired_em_reference_mean_difference": null,
+              "paired_em_reference_rmse_difference": null,
+              "paired_em_reference_valid": 0,
+              "parameter": "$\\mu_{1,2}$",
+              "parameter_kind": "mu",
+              "raw_interval": {
+                "all_attempts_bounds": [
+                  0.9,
+                  0.9
+                ],
+                "cover": 0.9,
+                "covered": 90,
+                "mean_ci_len": 0.01530932948782614,
+                "valid": 100,
+                "wilson_95": [
+                  0.8256343384950865,
+                  0.9447708629393249
+                ]
+              },
+              "rmse": 0.004632935309775135,
+              "se_valid": 100,
+              "transformed_interval": {
+                "all_attempts_bounds": [
+                  0.9,
+                  0.9
+                ],
+                "cover": 0.9,
+                "covered": 90,
+                "mean_ci_len": 0.01531805763029029,
+                "valid": 100,
+                "wilson_95": [
+                  0.8256343384950865,
+                  0.9447708629393249
+                ]
+              },
+              "true": 0.1
+            },
+            {
+              "attempted": 100,
+              "bias": -0.0013399759289632052,
+              "emp_se": 0.003487192297074069,
+              "estimate_invalid": 0,
+              "estimate_valid": 100,
+              "mean": 0.0986600240710368,
+              "mean_se": 0.003888284261056525,
+              "mean_se_over_empirical_sd": 1.1150185965709412,
+              "paired_em_reference_max_abs_difference": null,
+              "paired_em_reference_mean_difference": null,
+              "paired_em_reference_rmse_difference": null,
+              "paired_em_reference_valid": 0,
+              "parameter": "$\\mu_{1,3}$",
+              "parameter_kind": "mu",
+              "raw_interval": {
+                "all_attempts_bounds": [
+                  0.96,
+                  0.96
+                ],
+                "cover": 0.96,
+                "covered": 96,
+                "mean_ci_len": 0.01524179422664945,
+                "valid": 100,
+                "wilson_95": [
+                  0.9016292856411208,
+                  0.9843366960084523
+                ]
+              },
+              "rmse": 0.0037194677718466393,
+              "se_valid": 100,
+              "transformed_interval": {
+                "all_attempts_bounds": [
+                  0.97,
+                  0.97
+                ],
+                "cover": 0.97,
+                "covered": 97,
+                "mean_ci_len": 0.01525063321119156,
+                "valid": 100,
+                "wilson_95": [
+                  0.9154806357094724,
+                  0.9897454759759611
+                ]
+              },
+              "true": 0.1
+            },
+            {
+              "attempted": 100,
+              "bias": -0.00015722549075448955,
+              "emp_se": 0.0039055041152932014,
+              "estimate_invalid": 0,
+              "estimate_valid": 100,
+              "mean": 0.09984277450924552,
+              "mean_se": 0.003427226078042693,
+              "mean_se_over_empirical_sd": 0.8775374386682468,
+              "paired_em_reference_max_abs_difference": null,
+              "paired_em_reference_mean_difference": null,
+              "paired_em_reference_rmse_difference": null,
+              "paired_em_reference_valid": 0,
+              "parameter": "$\\mu_{2,1}$",
+              "parameter_kind": "mu",
+              "raw_interval": {
+                "all_attempts_bounds": [
+                  0.88,
+                  0.88
+                ],
+                "cover": 0.88,
+                "covered": 88,
+                "mean_ci_len": 0.01343447935968028,
+                "valid": 100,
+                "wilson_95": [
+                  0.8018790057328857,
+                  0.9300059356298052
+                ]
+              },
+              "rmse": 0.0038891069187628933,
+              "se_valid": 100,
+              "transformed_interval": {
+                "all_attempts_bounds": [
+                  0.88,
+                  0.88
+                ],
+                "cover": 0.88,
+                "covered": 88,
+                "mean_ci_len": 0.013440333937646359,
+                "valid": 100,
+                "wilson_95": [
+                  0.8018790057328857,
+                  0.9300059356298052
+                ]
+              },
+              "true": 0.1
+            },
+            {
+              "attempted": 100,
+              "bias": -6.135166532816871e-05,
+              "emp_se": 0.00480077055621761,
+              "estimate_invalid": 0,
+              "estimate_valid": 100,
+              "mean": 0.7999386483346719,
+              "mean_se": 0.0046293206856791915,
+              "mean_se_over_empirical_sd": 0.9642870100683381,
+              "paired_em_reference_max_abs_difference": null,
+              "paired_em_reference_mean_difference": null,
+              "paired_em_reference_rmse_difference": null,
+              "paired_em_reference_valid": 0,
+              "parameter": "$\\mu_{2,2}$",
+              "parameter_kind": "mu",
+              "raw_interval": {
+                "all_attempts_bounds": [
+                  0.94,
+                  0.94
+                ],
+                "cover": 0.94,
+                "covered": 94,
+                "mean_ci_len": 0.01814660363363496,
+                "valid": 100,
+                "wilson_95": [
+                  0.8752318455410406,
+                  0.9722138760368118
+                ]
+              },
+              "rmse": 0.0047771003737570785,
+              "se_valid": 100,
+              "transformed_interval": {
+                "all_attempts_bounds": [
+                  0.94,
+                  0.94
+                ],
+                "cover": 0.94,
+                "covered": 94,
+                "mean_ci_len": 0.01814699861828281,
+                "valid": 100,
+                "wilson_95": [
+                  0.8752318455410406,
+                  0.9722138760368118
+                ]
+              },
+              "true": 0.8
+            },
+            {
+              "attempted": 100,
+              "bias": 0.0002185771560825056,
+              "emp_se": 0.0033190933065921327,
+              "estimate_invalid": 0,
+              "estimate_valid": 100,
+              "mean": 0.10021857715608251,
+              "mean_se": 0.0034330735971503813,
+              "mean_se_over_empirical_sd": 1.034340791303417,
+              "paired_em_reference_max_abs_difference": null,
+              "paired_em_reference_mean_difference": null,
+              "paired_em_reference_rmse_difference": null,
+              "paired_em_reference_valid": 0,
+              "parameter": "$\\mu_{2,3}$",
+              "parameter_kind": "mu",
+              "raw_interval": {
+                "all_attempts_bounds": [
+                  0.97,
+                  0.97
+                ],
+                "cover": 0.97,
+                "covered": 97,
+                "mean_ci_len": 0.013457401213380238,
+                "valid": 100,
+                "wilson_95": [
+                  0.9154806357094724,
+                  0.9897454759759611
+                ]
+              },
+              "rmse": 0.0033096816383524205,
+              "se_valid": 100,
+              "transformed_interval": {
+                "all_attempts_bounds": [
+                  0.97,
+                  0.97
+                ],
+                "cover": 0.97,
+                "covered": 97,
+                "mean_ci_len": 0.013463226661711982,
+                "valid": 100,
+                "wilson_95": [
+                  0.9154806357094724,
+                  0.9897454759759611
+                ]
+              },
+              "true": 0.1
+            },
+            {
+              "attempted": 100,
+              "bias": -0.00052183218991049,
+              "emp_se": 0.004281654007186876,
+              "estimate_invalid": 0,
+              "estimate_valid": 100,
+              "mean": 0.09947816781008952,
+              "mean_se": 0.004194353708542694,
+              "mean_se_over_empirical_sd": 0.9796106134457276,
+              "paired_em_reference_max_abs_difference": null,
+              "paired_em_reference_mean_difference": null,
+              "paired_em_reference_rmse_difference": null,
+              "paired_em_reference_valid": 0,
+              "parameter": "$\\mu_{3,1}$",
+              "parameter_kind": "mu",
+              "raw_interval": {
+                "all_attempts_bounds": [
+                  0.94,
+                  0.94
+                ],
+                "cover": 0.94,
+                "covered": 94,
+                "mean_ci_len": 0.01644156441433138,
+                "valid": 100,
+                "wilson_95": [
+                  0.8752318455410406,
+                  0.9722138760368118
+                ]
+              },
+              "rmse": 0.004292032649143483,
+              "se_valid": 100,
+              "transformed_interval": {
+                "all_attempts_bounds": [
+                  0.93,
+                  0.93
+                ],
+                "cover": 0.93,
+                "covered": 93,
+                "mean_ci_len": 0.01645249637761104,
+                "valid": 100,
+                "wilson_95": [
+                  0.8625048526092651,
+                  0.9656807389327273
+                ]
+              },
+              "true": 0.1
+            },
+            {
+              "attempted": 100,
+              "bias": 0.00047305891215518314,
+              "emp_se": 0.005183929269184897,
+              "estimate_invalid": 0,
+              "estimate_valid": 100,
+              "mean": 0.15047305891215518,
+              "mean_se": 0.0050306086888554855,
+              "mean_se_over_empirical_sd": 0.9704238672312134,
+              "paired_em_reference_max_abs_difference": null,
+              "paired_em_reference_mean_difference": null,
+              "paired_em_reference_rmse_difference": null,
+              "paired_em_reference_valid": 0,
+              "parameter": "$\\mu_{3,2}$",
+              "parameter_kind": "mu",
+              "raw_interval": {
+                "all_attempts_bounds": [
+                  0.96,
+                  0.96
+                ],
+                "cover": 0.96,
+                "covered": 96,
+                "mean_ci_len": 0.019719623700942025,
+                "valid": 100,
+                "wilson_95": [
+                  0.9016292856411208,
+                  0.9843366960084523
+                ]
+              },
+              "rmse": 0.005179592278896301,
+              "se_valid": 100,
+              "transformed_interval": {
+                "all_attempts_bounds": [
+                  0.95,
+                  0.95
+                ],
+                "cover": 0.95,
+                "covered": 95,
+                "mean_ci_len": 0.01972430752028124,
+                "valid": 100,
+                "wilson_95": [
+                  0.8882495307680808,
+                  0.9784563208456319
+                ]
+              },
+              "true": 0.15
+            },
+            {
+              "attempted": 100,
+              "bias": 4.8773277755209676e-05,
+              "emp_se": 0.0063449979619800674,
+              "estimate_invalid": 0,
+              "estimate_valid": 100,
+              "mean": 0.7500487732777552,
+              "mean_se": 0.006133315683448961,
+              "mean_se_over_empirical_sd": 0.9666379280498544,
+              "paired_em_reference_max_abs_difference": null,
+              "paired_em_reference_mean_difference": null,
+              "paired_em_reference_rmse_difference": null,
+              "paired_em_reference_valid": 0,
+              "parameter": "$\\mu_{3,3}$",
+              "parameter_kind": "mu",
+              "raw_interval": {
+                "all_attempts_bounds": [
+                  0.94,
+                  0.94
+                ],
+                "cover": 0.94,
+                "covered": 94,
+                "mean_ci_len": 0.024042155690749255,
+                "valid": 100,
+                "wilson_95": [
+                  0.8752318455410406,
+                  0.9722138760368118
+                ]
+              },
+              "rmse": 0.006313381659521218,
+              "se_valid": 100,
+              "transformed_interval": {
+                "all_attempts_bounds": [
+                  0.95,
+                  0.95
+                ],
+                "cover": 0.95,
+                "covered": 95,
+                "mean_ci_len": 0.02404003272688706,
+                "valid": 100,
+                "wilson_95": [
+                  0.8882495307680808,
+                  0.9784563208456319
+                ]
+              },
+              "true": 0.75
+            },
+            {
+              "attempted": 100,
+              "bias": 1.7191770791820176,
+              "emp_se": 10.413712081373902,
+              "estimate_invalid": 0,
+              "estimate_valid": 100,
+              "mean": 81.71917707918202,
+              "mean_se": 9.76974702980255,
+              "mean_se_over_empirical_sd": 0.938161815254797,
+              "paired_em_reference_max_abs_difference": null,
+              "paired_em_reference_mean_difference": null,
+              "paired_em_reference_rmse_difference": null,
+              "paired_em_reference_valid": 0,
+              "parameter": "$\\tau_{1}$",
+              "parameter_kind": "tau",
+              "raw_interval": {
+                "all_attempts_bounds": [
+                  0.95,
+                  0.95
+                ],
+                "cover": 0.95,
+                "covered": 95,
+                "mean_ci_len": 38.296704632960335,
+                "valid": 100,
+                "wilson_95": [
+                  0.8882495307680808,
+                  0.9784563208456319
+                ]
+              },
+              "rmse": 10.50316691051799,
+              "se_valid": 100,
+              "transformed_interval": {
+                "all_attempts_bounds": [
+                  0.94,
+                  0.94
+                ],
+                "cover": 0.94,
+                "covered": 94,
+                "mean_ci_len": 38.65050139502943,
+                "valid": 100,
+                "wilson_95": [
+                  0.8752318455410406,
+                  0.9722138760368118
+                ]
+              },
+              "true": 80.0
+            },
+            {
+              "attempted": 100,
+              "bias": 2.5675047228820347,
+              "emp_se": 11.242005933723679,
+              "estimate_invalid": 0,
+              "estimate_valid": 100,
+              "mean": 92.56750472288203,
+              "mean_se": 10.306557026611916,
+              "mean_se_over_empirical_sd": 0.9167898582666986,
+              "paired_em_reference_max_abs_difference": null,
+              "paired_em_reference_mean_difference": null,
+              "paired_em_reference_rmse_difference": null,
+              "paired_em_reference_valid": 0,
+              "parameter": "$\\tau_{2}$",
+              "parameter_kind": "tau",
+              "raw_interval": {
+                "all_attempts_bounds": [
+                  0.96,
+                  0.96
+                ],
+                "cover": 0.96,
+                "covered": 96,
+                "mean_ci_len": 40.40096115353517,
+                "valid": 100,
+                "wilson_95": [
+                  0.9016292856411208,
+                  0.9843366960084523
+                ]
+              },
+              "rmse": 11.476539153497498,
+              "se_valid": 100,
+              "transformed_interval": {
+                "all_attempts_bounds": [
+                  0.94,
+                  0.94
+                ],
+                "cover": 0.94,
+                "covered": 94,
+                "mean_ci_len": 40.724323822879164,
+                "valid": 100,
+                "wilson_95": [
+                  0.8752318455410406,
+                  0.9722138760368118
+                ]
+              },
+              "true": 90.0
+            },
+            {
+              "attempted": 100,
+              "bias": 4.038870048535671,
+              "emp_se": 14.98828937528349,
+              "estimate_invalid": 0,
+              "estimate_valid": 100,
+              "mean": 104.03887004853567,
+              "mean_se": 14.970789617214127,
+              "mean_se_over_empirical_sd": 0.998832437936632,
+              "paired_em_reference_max_abs_difference": null,
+              "paired_em_reference_mean_difference": null,
+              "paired_em_reference_rmse_difference": null,
+              "paired_em_reference_valid": 0,
+              "parameter": "$\\tau_{3}$",
+              "parameter_kind": "tau",
+              "raw_interval": {
+                "all_attempts_bounds": [
+                  0.97,
+                  0.97
+                ],
+                "cover": 0.97,
+                "covered": 97,
+                "mean_ci_len": 58.68441693973175,
+                "valid": 100,
+                "wilson_95": [
+                  0.9154806357094724,
+                  0.9897454759759611
+                ]
+              },
+              "rmse": 15.450398101091835,
+              "se_valid": 100,
+              "transformed_interval": {
+                "all_attempts_bounds": [
+                  0.96,
+                  0.96
+                ],
+                "cover": 0.96,
+                "covered": 96,
+                "mean_ci_len": 59.47485123703184,
+                "valid": 100,
+                "wilson_95": [
+                  0.9016292856411208,
+                  0.9843366960084523
+                ]
+              },
+              "true": 100.0
+            }
+          ]
+        },
+        "opg": {
+          "attempted": 100,
+          "failure_reasons": {},
+          "interval_interpretation": "Raw symmetric intervals and separate marginal log/logit sensitivity intervals; not joint simplex regions.",
+          "parameters": [
+            {
+              "attempted": 100,
+              "bias": 0.0016500008298547253,
+              "emp_se": 0.03328067781999347,
+              "estimate_invalid": 0,
+              "estimate_valid": 100,
+              "mean": 0.3516500008298547,
+              "mean_se": 0.03367451878273915,
+              "mean_se_over_empirical_sd": 1.0118339225203243,
+              "paired_em_reference_max_abs_difference": null,
+              "paired_em_reference_mean_difference": null,
+              "paired_em_reference_rmse_difference": null,
+              "paired_em_reference_valid": 0,
+              "parameter": "$\\pi_{1}$",
+              "parameter_kind": "pi",
+              "raw_interval": {
+                "all_attempts_bounds": [
+                  0.96,
+                  0.96
+                ],
+                "cover": 0.96,
+                "covered": 96,
+                "mean_ci_len": 0.13200168802177262,
+                "valid": 100,
+                "wilson_95": [
+                  0.9016292856411208,
+                  0.9843366960084523
+                ]
+              },
+              "rmse": 0.033154939054915254,
+              "se_valid": 100,
+              "transformed_interval": {
+                "all_attempts_bounds": [
+                  0.97,
+                  0.97
+                ],
+                "cover": 0.97,
+                "covered": 97,
+                "mean_ci_len": 0.13133324399050936,
+                "valid": 100,
+                "wilson_95": [
+                  0.9154806357094724,
+                  0.9897454759759611
+                ]
+              },
+              "true": 0.35
+            },
+            {
+              "attempted": 100,
+              "bias": 0.0049999993554623035,
+              "emp_se": 0.03534105105321651,
+              "estimate_invalid": 0,
+              "estimate_valid": 100,
+              "mean": 0.4049999993554623,
+              "mean_se": 0.03461825970879375,
+              "mean_se_over_empirical_sd": 0.9795481084211564,
+              "paired_em_reference_max_abs_difference": null,
+              "paired_em_reference_mean_difference": null,
+              "paired_em_reference_rmse_difference": null,
+              "paired_em_reference_valid": 0,
+              "parameter": "$\\pi_{2}$",
+              "parameter_kind": "pi",
+              "raw_interval": {
+                "all_attempts_bounds": [
+                  0.95,
+                  0.95
+                ],
+                "cover": 0.95,
+                "covered": 95,
+                "mean_ci_len": 0.13570108447337964,
+                "valid": 100,
+                "wilson_95": [
+                  0.8882495307680808,
+                  0.9784563208456319
+                ]
+              },
+              "rmse": 0.03551760104800462,
+              "se_valid": 100,
+              "transformed_interval": {
+                "all_attempts_bounds": [
+                  0.95,
+                  0.95
+                ],
+                "cover": 0.95,
+                "covered": 95,
+                "mean_ci_len": 0.13491253909708253,
+                "valid": 100,
+                "wilson_95": [
+                  0.8882495307680808,
+                  0.9784563208456319
+                ]
+              },
+              "true": 0.4
+            },
+            {
+              "attempted": 100,
+              "bias": -0.0066500001853170565,
+              "emp_se": 0.03014321824407154,
+              "estimate_invalid": 0,
+              "estimate_valid": 100,
+              "mean": 0.24334999981468294,
+              "mean_se": 0.030241416759793912,
+              "mean_se_over_empirical_sd": 1.0032577316372542,
+              "paired_em_reference_max_abs_difference": null,
+              "paired_em_reference_mean_difference": null,
+              "paired_em_reference_rmse_difference": null,
+              "paired_em_reference_valid": 0,
+              "parameter": "$\\pi_{3}$",
+              "parameter_kind": "pi",
+              "raw_interval": {
+                "all_attempts_bounds": [
+                  0.93,
+                  0.93
+                ],
+                "cover": 0.93,
+                "covered": 93,
+                "mean_ci_len": 0.1185441753813241,
+                "valid": 100,
+                "wilson_95": [
+                  0.8625048526092651,
+                  0.9656807389327273
+                ]
+              },
+              "rmse": 0.030720513871244838,
+              "se_valid": 100,
+              "transformed_interval": {
+                "all_attempts_bounds": [
+                  0.96,
+                  0.96
+                ],
+                "cover": 0.96,
+                "covered": 96,
+                "mean_ci_len": 0.11834066158408717,
+                "valid": 100,
+                "wilson_95": [
+                  0.9016292856411208,
+                  0.9843366960084523
+                ]
+              },
+              "true": 0.25
+            },
+            {
+              "attempted": 100,
+              "bias": 1.52057652643974,
+              "emp_se": 8.422330957453964,
+              "estimate_invalid": 0,
+              "estimate_valid": 100,
+              "mean": 65.52057652643974,
+              "mean_se": 8.37856919135569,
+              "mean_se_over_empirical_sd": 0.9948040790228572,
+              "paired_em_reference_max_abs_difference": null,
+              "paired_em_reference_mean_difference": null,
+              "paired_em_reference_rmse_difference": null,
+              "paired_em_reference_valid": 0,
+              "parameter": "$\\alpha_{11}$",
+              "parameter_kind": "alpha",
+              "raw_interval": {
+                "all_attempts_bounds": [
+                  0.97,
+                  0.97
+                ],
+                "cover": 0.97,
+                "covered": 97,
+                "mean_ci_len": 32.843387714068065,
+                "valid": 100,
+                "wilson_95": [
+                  0.9154806357094724,
+                  0.9897454759759611
+                ]
+              },
+              "rmse": 8.516951047298443,
+              "se_valid": 100,
+              "transformed_interval": {
+                "all_attempts_bounds": [
+                  0.93,
+                  0.93
+                ],
+                "cover": 0.93,
+                "covered": 93,
+                "mean_ci_len": 33.20015667087576,
+                "valid": 100,
+                "wilson_95": [
+                  0.8625048526092651,
+                  0.9656807389327273
+                ]
+              },
+              "true": 64.0
+            },
+            {
+              "attempted": 100,
+              "bias": 0.14091627011078955,
+              "emp_se": 1.0816542513487108,
+              "estimate_invalid": 0,
+              "estimate_valid": 100,
+              "mean": 8.14091627011079,
+              "mean_se": 1.043501821104059,
+              "mean_se_over_empirical_sd": 0.9647277027783326,
+              "paired_em_reference_max_abs_difference": null,
+              "paired_em_reference_mean_difference": null,
+              "paired_em_reference_rmse_difference": null,
+              "paired_em_reference_valid": 0,
+              "parameter": "$\\alpha_{12}$",
+              "parameter_kind": "alpha",
+              "raw_interval": {
+                "all_attempts_bounds": [
+                  0.92,
+                  0.92
+                ],
+                "cover": 0.92,
+                "covered": 92,
+                "mean_ci_len": 4.090451974331828,
+                "valid": 100,
+                "wilson_95": [
+                  0.8500189229905127,
+                  0.9589065385156194
+                ]
+              },
+              "rmse": 1.0854186083940471,
+              "se_valid": 100,
+              "transformed_interval": {
+                "all_attempts_bounds": [
+                  0.95,
+                  0.95
+                ],
+                "cover": 0.95,
+                "covered": 95,
+                "mean_ci_len": 4.134976772726384,
+                "valid": 100,
+                "wilson_95": [
+                  0.8882495307680808,
+                  0.9784563208456319
+                ]
+              },
+              "true": 8.0
+            },
+            {
+              "attempted": 100,
+              "bias": 0.05768428263148273,
+              "emp_se": 1.0292405033012575,
+              "estimate_invalid": 0,
+              "estimate_valid": 100,
+              "mean": 8.057684282631483,
+              "mean_se": 1.0331386227575723,
+              "mean_se_over_empirical_sd": 1.0037873747135015,
+              "paired_em_reference_max_abs_difference": null,
+              "paired_em_reference_mean_difference": null,
+              "paired_em_reference_rmse_difference": null,
+              "paired_em_reference_valid": 0,
+              "parameter": "$\\alpha_{13}$",
+              "parameter_kind": "alpha",
+              "raw_interval": {
+                "all_attempts_bounds": [
+                  0.96,
+                  0.96
+                ],
+                "cover": 0.96,
+                "covered": 96,
+                "mean_ci_len": 4.0498289832843115,
+                "valid": 100,
+                "wilson_95": [
+                  0.9016292856411208,
+                  0.9843366960084523
+                ]
+              },
+              "rmse": 1.0257046992005914,
+              "se_valid": 100,
+              "transformed_interval": {
+                "all_attempts_bounds": [
+                  0.95,
+                  0.95
+                ],
+                "cover": 0.95,
+                "covered": 95,
+                "mean_ci_len": 4.0941744734820995,
+                "valid": 100,
+                "wilson_95": [
+                  0.8882495307680808,
+                  0.9784563208456319
+                ]
+              },
+              "true": 8.0
+            },
+            {
+              "attempted": 100,
+              "bias": 0.23996938365381482,
+              "emp_se": 1.15426533713452,
+              "estimate_invalid": 0,
+              "estimate_valid": 100,
+              "mean": 9.239969383653815,
+              "mean_se": 1.0720986409965811,
+              "mean_se_over_empirical_sd": 0.9288147244013072,
+              "paired_em_reference_max_abs_difference": null,
+              "paired_em_reference_mean_difference": null,
+              "paired_em_reference_rmse_difference": null,
+              "paired_em_reference_valid": 0,
+              "parameter": "$\\alpha_{21}$",
+              "parameter_kind": "alpha",
+              "raw_interval": {
+                "all_attempts_bounds": [
+                  0.94,
+                  0.94
+                ],
+                "cover": 0.94,
+                "covered": 94,
+                "mean_ci_len": 4.2025494484552715,
+                "valid": 100,
+                "wilson_95": [
+                  0.8752318455410406,
+                  0.9722138760368118
+                ]
+              },
+              "rmse": 1.173281930703936,
+              "se_valid": 100,
+              "transformed_interval": {
+                "all_attempts_bounds": [
+                  0.9,
+                  0.9
+                ],
+                "cover": 0.9,
+                "covered": 90,
+                "mean_ci_len": 4.240127365646942,
+                "valid": 100,
+                "wilson_95": [
+                  0.8256343384950865,
+                  0.9447708629393249
+                ]
+              },
+              "true": 9.0
+            },
+            {
+              "attempted": 100,
+              "bias": 2.052867235156455,
+              "emp_se": 9.058896352519685,
+              "estimate_invalid": 0,
+              "estimate_valid": 100,
+              "mean": 74.05286723515646,
+              "mean_se": 8.566187621139836,
+              "mean_se_over_empirical_sd": 0.9456105123398608,
+              "paired_em_reference_max_abs_difference": null,
+              "paired_em_reference_mean_difference": null,
+              "paired_em_reference_rmse_difference": null,
+              "paired_em_reference_valid": 0,
+              "parameter": "$\\alpha_{22}$",
+              "parameter_kind": "alpha",
+              "raw_interval": {
+                "all_attempts_bounds": [
+                  0.97,
+                  0.97
+                ],
+                "cover": 0.97,
+                "covered": 97,
+                "mean_ci_len": 33.57883844449384,
+                "valid": 100,
+                "wilson_95": [
+                  0.9154806357094724,
+                  0.9897454759759611
+                ]
+              },
+              "rmse": 9.244308031411352,
+              "se_valid": 100,
+              "transformed_interval": {
+                "all_attempts_bounds": [
+                  0.92,
+                  0.92
+                ],
+                "cover": 0.92,
+                "covered": 92,
+                "mean_ci_len": 33.877431442183536,
+                "valid": 100,
+                "wilson_95": [
+                  0.8500189229905127,
+                  0.9589065385156194
+                ]
+              },
+              "true": 72.0
+            },
+            {
+              "attempted": 100,
+              "bias": 0.2746681040717416,
+              "emp_se": 1.139536215166909,
+              "estimate_invalid": 0,
+              "estimate_valid": 100,
+              "mean": 9.274668104071742,
+              "mean_se": 1.0699671470057888,
+              "mean_se_over_empirical_sd": 0.9389496645782948,
+              "paired_em_reference_max_abs_difference": null,
+              "paired_em_reference_mean_difference": null,
+              "paired_em_reference_rmse_difference": null,
+              "paired_em_reference_valid": 0,
+              "parameter": "$\\alpha_{23}$",
+              "parameter_kind": "alpha",
+              "raw_interval": {
+                "all_attempts_bounds": [
+                  0.93,
+                  0.93
+                ],
+                "cover": 0.93,
+                "covered": 93,
+                "mean_ci_len": 4.194194145544838,
+                "valid": 100,
+                "wilson_95": [
+                  0.8625048526092651,
+                  0.9656807389327273
+                ]
+              },
+              "rmse": 1.166619014594962,
+              "se_valid": 100,
+              "transformed_interval": {
+                "all_attempts_bounds": [
+                  0.93,
+                  0.93
+                ],
+                "cover": 0.93,
+                "covered": 93,
+                "mean_ci_len": 4.231121651029065,
+                "valid": 100,
+                "wilson_95": [
+                  0.8625048526092651,
+                  0.9656807389327273
+                ]
+              },
+              "true": 9.0
+            },
+            {
+              "attempted": 100,
+              "bias": 0.33963094889193,
+              "emp_se": 1.497098839945034,
+              "estimate_invalid": 0,
+              "estimate_valid": 100,
+              "mean": 10.33963094889193,
+              "mean_se": 1.649220920270947,
+              "mean_se_over_empirical_sd": 1.101611247211639,
+              "paired_em_reference_max_abs_difference": null,
+              "paired_em_reference_mean_difference": null,
+              "paired_em_reference_rmse_difference": null,
+              "paired_em_reference_valid": 0,
+              "parameter": "$\\alpha_{31}$",
+              "parameter_kind": "alpha",
+              "raw_interval": {
+                "all_attempts_bounds": [
+                  0.99,
+                  0.99
+                ],
+                "cover": 0.99,
+                "covered": 99,
+                "mean_ci_len": 6.464827212562118,
+                "valid": 100,
+                "wilson_95": [
+                  0.9455138038212946,
+                  0.9982325679358593
+                ]
+              },
+              "rmse": 1.5278223288865596,
+              "se_valid": 100,
+              "transformed_interval": {
+                "all_attempts_bounds": [
+                  0.97,
+                  0.97
+                ],
+                "cover": 0.97,
+                "covered": 97,
+                "mean_ci_len": 6.577395046817396,
+                "valid": 100,
+                "wilson_95": [
+                  0.9154806357094724,
+                  0.9897454759759611
+                ]
+              },
+              "true": 10.0
+            },
+            {
+              "attempted": 100,
+              "bias": 0.6462115496279601,
+              "emp_se": 2.250396967918184,
+              "estimate_invalid": 0,
+              "estimate_valid": 100,
+              "mean": 15.64621154962796,
+              "mean_se": 2.4947253489387897,
+              "mean_se_over_empirical_sd": 1.1085712363213105,
+              "paired_em_reference_max_abs_difference": null,
+              "paired_em_reference_mean_difference": null,
+              "paired_em_reference_rmse_difference": null,
+              "paired_em_reference_valid": 0,
+              "parameter": "$\\alpha_{32}$",
+              "parameter_kind": "alpha",
+              "raw_interval": {
+                "all_attempts_bounds": [
+                  0.98,
+                  0.98
+                ],
+                "cover": 0.98,
+                "covered": 98,
+                "mean_ci_len": 9.779143670478295,
+                "valid": 100,
+                "wilson_95": [
+                  0.929988209271456,
+                  0.9944980324498376
+                ]
+              },
+              "rmse": 2.330500593210775,
+              "se_valid": 100,
+              "transformed_interval": {
+                "all_attempts_bounds": [
+                  0.97,
+                  0.97
+                ],
+                "cover": 0.97,
+                "covered": 97,
+                "mean_ci_len": 9.949484026427047,
+                "valid": 100,
+                "wilson_95": [
+                  0.9154806357094724,
+                  0.9897454759759611
+                ]
+              },
+              "true": 15.0
+            },
+            {
+              "attempted": 100,
+              "bias": 3.0530275500157984,
+              "emp_se": 11.390905047339304,
+              "estimate_invalid": 0,
+              "estimate_valid": 100,
+              "mean": 78.0530275500158,
+              "mean_se": 12.331484470555692,
+              "mean_se_over_empirical_sd": 1.0825728438001587,
+              "paired_em_reference_max_abs_difference": null,
+              "paired_em_reference_mean_difference": null,
+              "paired_em_reference_rmse_difference": null,
+              "paired_em_reference_valid": 0,
+              "parameter": "$\\alpha_{33}$",
+              "parameter_kind": "alpha",
+              "raw_interval": {
+                "all_attempts_bounds": [
+                  0.99,
+                  0.99
+                ],
+                "cover": 0.99,
+                "covered": 99,
+                "mean_ci_len": 48.33853087640826,
+                "valid": 100,
+                "wilson_95": [
+                  0.9455138038212946,
+                  0.9982325679358593
+                ]
+              },
+              "rmse": 11.737809328860324,
+              "se_valid": 100,
+              "transformed_interval": {
+                "all_attempts_bounds": [
+                  0.98,
+                  0.98
+                ],
+                "cover": 0.98,
+                "covered": 98,
+                "mean_ci_len": 49.15832224570617,
+                "valid": 100,
+                "wilson_95": [
+                  0.929988209271456,
+                  0.9944980324498376
+                ]
+              },
+              "true": 75.0
+            },
+            {
+              "attempted": 100,
+              "bias": 0.0016720077607552675,
+              "emp_se": 0.005299115660768722,
+              "estimate_invalid": 0,
+              "estimate_valid": 100,
+              "mean": 0.8016720077607553,
+              "mean_se": 0.005389654718512243,
+              "mean_se_over_empirical_sd": 1.0170856919417357,
+              "paired_em_reference_max_abs_difference": null,
+              "paired_em_reference_mean_difference": null,
+              "paired_em_reference_rmse_difference": null,
+              "paired_em_reference_valid": 0,
+              "parameter": "$\\mu_{1,1}$",
+              "parameter_kind": "mu",
+              "raw_interval": {
+                "all_attempts_bounds": [
+                  0.95,
+                  0.95
+                ],
+                "cover": 0.95,
+                "covered": 95,
+                "mean_ci_len": 0.02112705827478072,
+                "valid": 100,
+                "wilson_95": [
+                  0.8882495307680808,
+                  0.9784563208456319
+                ]
+              },
+              "rmse": 0.00553131362972386,
+              "se_valid": 100,
+              "transformed_interval": {
+                "all_attempts_bounds": [
+                  0.95,
+                  0.95
+                ],
+                "cover": 0.95,
+                "covered": 95,
+                "mean_ci_len": 0.02112780175663241,
+                "valid": 100,
+                "wilson_95": [
+                  0.8882495307680808,
+                  0.9784563208456319
+                ]
+              },
+              "true": 0.8
+            },
+            {
+              "attempted": 100,
+              "bias": -0.00033203183179240925,
+              "emp_se": 0.004644301868493771,
+              "estimate_invalid": 0,
+              "estimate_valid": 100,
+              "mean": 0.0996679681682076,
+              "mean_se": 0.004038737594369253,
+              "mean_se_over_empirical_sd": 0.8696113449832853,
+              "paired_em_reference_max_abs_difference": null,
+              "paired_em_reference_mean_difference": null,
+              "paired_em_reference_rmse_difference": null,
+              "paired_em_reference_valid": 0,
+              "parameter": "$\\mu_{1,2}$",
+              "parameter_kind": "mu",
+              "raw_interval": {
+                "all_attempts_bounds": [
+                  0.91,
+                  0.91
+                ],
+                "cover": 0.91,
+                "covered": 91,
+                "mean_ci_len": 0.015831560455943347,
+                "valid": 100,
+                "wilson_95": [
+                  0.837737871472837,
+                  0.9519274599974348
+                ]
+              },
+              "rmse": 0.004632935309775135,
+              "se_valid": 100,
+              "transformed_interval": {
+                "all_attempts_bounds": [
+                  0.91,
+                  0.91
+                ],
+                "cover": 0.91,
+                "covered": 91,
+                "mean_ci_len": 0.01584135495999025,
+                "valid": 100,
+                "wilson_95": [
+                  0.837737871472837,
+                  0.9519274599974348
+                ]
+              },
+              "true": 0.1
+            },
+            {
+              "attempted": 100,
+              "bias": -0.0013399759289632052,
+              "emp_se": 0.003487192297074069,
+              "estimate_invalid": 0,
+              "estimate_valid": 100,
+              "mean": 0.0986600240710368,
+              "mean_se": 0.003969694186813607,
+              "mean_se_over_empirical_sd": 1.1383640042289558,
+              "paired_em_reference_max_abs_difference": null,
+              "paired_em_reference_mean_difference": null,
+              "paired_em_reference_rmse_difference": null,
+              "paired_em_reference_valid": 0,
+              "parameter": "$\\mu_{1,3}$",
+              "parameter_kind": "mu",
+              "raw_interval": {
+                "all_attempts_bounds": [
+                  0.97,
+                  0.97
+                ],
+                "cover": 0.97,
+                "covered": 97,
+                "mean_ci_len": 0.015560915271585376,
+                "valid": 100,
+                "wilson_95": [
+                  0.9154806357094724,
+                  0.9897454759759611
+                ]
+              },
+              "rmse": 0.0037194677718466393,
+              "se_valid": 100,
+              "transformed_interval": {
+                "all_attempts_bounds": [
+                  0.97,
+                  0.97
+                ],
+                "cover": 0.97,
+                "covered": 97,
+                "mean_ci_len": 0.01557041276371339,
+                "valid": 100,
+                "wilson_95": [
+                  0.9154806357094724,
+                  0.9897454759759611
+                ]
+              },
+              "true": 0.1
+            },
+            {
+              "attempted": 100,
+              "bias": -0.00015722549075448955,
+              "emp_se": 0.0039055041152932014,
+              "estimate_invalid": 0,
+              "estimate_valid": 100,
+              "mean": 0.09984277450924552,
+              "mean_se": 0.003507516361139751,
+              "mean_se_over_empirical_sd": 0.8980956766643755,
+              "paired_em_reference_max_abs_difference": null,
+              "paired_em_reference_mean_difference": null,
+              "paired_em_reference_rmse_difference": null,
+              "paired_em_reference_valid": 0,
+              "parameter": "$\\mu_{2,1}$",
+              "parameter_kind": "mu",
+              "raw_interval": {
+                "all_attempts_bounds": [
+                  0.9,
+                  0.9
+                ],
+                "cover": 0.9,
+                "covered": 90,
+                "mean_ci_len": 0.013749211486037796,
+                "valid": 100,
+                "wilson_95": [
+                  0.8256343384950865,
+                  0.9447708629393249
+                ]
+              },
+              "rmse": 0.0038891069187628933,
+              "se_valid": 100,
+              "transformed_interval": {
+                "all_attempts_bounds": [
+                  0.9,
+                  0.9
+                ],
+                "cover": 0.9,
+                "covered": 90,
+                "mean_ci_len": 0.01375552728584191,
+                "valid": 100,
+                "wilson_95": [
+                  0.8256343384950865,
+                  0.9447708629393249
+                ]
+              },
+              "true": 0.1
+            },
+            {
+              "attempted": 100,
+              "bias": -6.135166532816871e-05,
+              "emp_se": 0.00480077055621761,
+              "estimate_invalid": 0,
+              "estimate_valid": 100,
+              "mean": 0.7999386483346719,
+              "mean_se": 0.004784481436932016,
+              "mean_se_over_empirical_sd": 0.9966069781725981,
+              "paired_em_reference_max_abs_difference": null,
+              "paired_em_reference_mean_difference": null,
+              "paired_em_reference_rmse_difference": null,
+              "paired_em_reference_valid": 0,
+              "parameter": "$\\mu_{2,2}$",
+              "parameter_kind": "mu",
+              "raw_interval": {
+                "all_attempts_bounds": [
+                  0.95,
+                  0.95
+                ],
+                "cover": 0.95,
+                "covered": 95,
+                "mean_ci_len": 0.01875482260217439,
+                "valid": 100,
+                "wilson_95": [
+                  0.8882495307680808,
+                  0.9784563208456319
+                ]
+              },
+              "rmse": 0.0047771003737570785,
+              "se_valid": 100,
+              "transformed_interval": {
+                "all_attempts_bounds": [
+                  0.95,
+                  0.95
+                ],
+                "cover": 0.95,
+                "covered": 95,
+                "mean_ci_len": 0.018755255043540617,
+                "valid": 100,
+                "wilson_95": [
+                  0.8882495307680808,
+                  0.9784563208456319
+                ]
+              },
+              "true": 0.8
+            },
+            {
+              "attempted": 100,
+              "bias": 0.0002185771560825056,
+              "emp_se": 0.0033190933065921327,
+              "estimate_invalid": 0,
+              "estimate_valid": 100,
+              "mean": 0.10021857715608251,
+              "mean_se": 0.0035090835635320896,
+              "mean_se_over_empirical_sd": 1.0572416137149903,
+              "paired_em_reference_max_abs_difference": null,
+              "paired_em_reference_mean_difference": null,
+              "paired_em_reference_rmse_difference": null,
+              "paired_em_reference_valid": 0,
+              "parameter": "$\\mu_{2,3}$",
+              "parameter_kind": "mu",
+              "raw_interval": {
+                "all_attempts_bounds": [
+                  0.98,
+                  0.98
+                ],
+                "cover": 0.98,
+                "covered": 98,
+                "mean_ci_len": 0.013755354806528732,
+                "valid": 100,
+                "wilson_95": [
+                  0.929988209271456,
+                  0.9944980324498376
+                ]
+              },
+              "rmse": 0.0033096816383524205,
+              "se_valid": 100,
+              "transformed_interval": {
+                "all_attempts_bounds": [
+                  0.98,
+                  0.98
+                ],
+                "cover": 0.98,
+                "covered": 98,
+                "mean_ci_len": 0.013761651538139375,
+                "valid": 100,
+                "wilson_95": [
+                  0.929988209271456,
+                  0.9944980324498376
+                ]
+              },
+              "true": 0.1
+            },
+            {
+              "attempted": 100,
+              "bias": -0.00052183218991049,
+              "emp_se": 0.004281654007186876,
+              "estimate_invalid": 0,
+              "estimate_valid": 100,
+              "mean": 0.09947816781008952,
+              "mean_se": 0.004380728585838271,
+              "mean_se_over_empirical_sd": 1.02313932384193,
+              "paired_em_reference_max_abs_difference": null,
+              "paired_em_reference_mean_difference": null,
+              "paired_em_reference_rmse_difference": null,
+              "paired_em_reference_valid": 0,
+              "parameter": "$\\mu_{3,1}$",
+              "parameter_kind": "mu",
+              "raw_interval": {
+                "all_attempts_bounds": [
+                  0.94,
+                  0.94
+                ],
+                "cover": 0.94,
+                "covered": 94,
+                "mean_ci_len": 0.017172140508576187,
+                "valid": 100,
+                "wilson_95": [
+                  0.8752318455410406,
+                  0.9722138760368118
+                ]
+              },
+              "rmse": 0.004292032649143483,
+              "se_valid": 100,
+              "transformed_interval": {
+                "all_attempts_bounds": [
+                  0.93,
+                  0.93
+                ],
+                "cover": 0.93,
+                "covered": 93,
+                "mean_ci_len": 0.01718485348724863,
+                "valid": 100,
+                "wilson_95": [
+                  0.8625048526092651,
+                  0.9656807389327273
+                ]
+              },
+              "true": 0.1
+            },
+            {
+              "attempted": 100,
+              "bias": 0.00047305891215518314,
+              "emp_se": 0.005183929269184897,
+              "estimate_invalid": 0,
+              "estimate_valid": 100,
+              "mean": 0.15047305891215518,
+              "mean_se": 0.0051893809491862656,
+              "mean_se_over_empirical_sd": 1.0010516501515125,
+              "paired_em_reference_max_abs_difference": null,
+              "paired_em_reference_mean_difference": null,
+              "paired_em_reference_rmse_difference": null,
+              "paired_em_reference_valid": 0,
+              "parameter": "$\\mu_{3,2}$",
+              "parameter_kind": "mu",
+              "raw_interval": {
+                "all_attempts_bounds": [
+                  0.96,
+                  0.96
+                ],
+                "cover": 0.96,
+                "covered": 96,
+                "mean_ci_len": 0.020341999524926716,
+                "valid": 100,
+                "wilson_95": [
+                  0.9016292856411208,
+                  0.9843366960084523
+                ]
+              },
+              "rmse": 0.005179592278896301,
+              "se_valid": 100,
+              "transformed_interval": {
+                "all_attempts_bounds": [
+                  0.96,
+                  0.96
+                ],
+                "cover": 0.96,
+                "covered": 96,
+                "mean_ci_len": 0.02034721380962453,
+                "valid": 100,
+                "wilson_95": [
+                  0.9016292856411208,
+                  0.9843366960084523
+                ]
+              },
+              "true": 0.15
+            },
+            {
+              "attempted": 100,
+              "bias": 4.8773277755209676e-05,
+              "emp_se": 0.0063449979619800674,
+              "estimate_invalid": 0,
+              "estimate_valid": 100,
+              "mean": 0.7500487732777552,
+              "mean_se": 0.006398117544534241,
+              "mean_se_over_empirical_sd": 1.008371883312252,
+              "paired_em_reference_max_abs_difference": null,
+              "paired_em_reference_mean_difference": null,
+              "paired_em_reference_rmse_difference": null,
+              "paired_em_reference_valid": 0,
+              "parameter": "$\\mu_{3,3}$",
+              "parameter_kind": "mu",
+              "raw_interval": {
+                "all_attempts_bounds": [
+                  0.95,
+                  0.95
+                ],
+                "cover": 0.95,
+                "covered": 95,
+                "mean_ci_len": 0.025080159912281914,
+                "valid": 100,
+                "wilson_95": [
+                  0.8882495307680808,
+                  0.9784563208456319
+                ]
+              },
+              "rmse": 0.006313381659521218,
+              "se_valid": 100,
+              "transformed_interval": {
+                "all_attempts_bounds": [
+                  0.95,
+                  0.95
+                ],
+                "cover": 0.95,
+                "covered": 95,
+                "mean_ci_len": 0.025077720279568946,
+                "valid": 100,
+                "wilson_95": [
+                  0.8882495307680808,
+                  0.9784563208456319
+                ]
+              },
+              "true": 0.75
+            },
+            {
+              "attempted": 100,
+              "bias": 1.7191770791820176,
+              "emp_se": 10.413712081373902,
+              "estimate_invalid": 0,
+              "estimate_valid": 100,
+              "mean": 81.71917707918202,
+              "mean_se": 10.342801126621712,
+              "mean_se_over_empirical_sd": 0.9931906169290947,
+              "paired_em_reference_max_abs_difference": null,
+              "paired_em_reference_mean_difference": null,
+              "paired_em_reference_rmse_difference": null,
+              "paired_em_reference_valid": 0,
+              "parameter": "$\\tau_{1}$",
+              "parameter_kind": "tau",
+              "raw_interval": {
+                "all_attempts_bounds": [
+                  0.97,
+                  0.97
+                ],
+                "cover": 0.97,
+                "covered": 97,
+                "mean_ci_len": 40.54303541487769,
+                "valid": 100,
+                "wilson_95": [
+                  0.9154806357094724,
+                  0.9897454759759611
+                ]
+              },
+              "rmse": 10.50316691051799,
+              "se_valid": 100,
+              "transformed_interval": {
+                "all_attempts_bounds": [
+                  0.94,
+                  0.94
+                ],
+                "cover": 0.94,
+                "covered": 94,
+                "mean_ci_len": 40.9741233474803,
+                "valid": 100,
+                "wilson_95": [
+                  0.8752318455410406,
+                  0.9722138760368118
+                ]
+              },
+              "true": 80.0
+            },
+            {
+              "attempted": 100,
+              "bias": 2.5675047228820347,
+              "emp_se": 11.242005933723679,
+              "estimate_invalid": 0,
+              "estimate_valid": 100,
+              "mean": 92.56750472288203,
+              "mean_se": 10.599907736543221,
+              "mean_se_over_empirical_sd": 0.9428840190117409,
+              "paired_em_reference_max_abs_difference": null,
+              "paired_em_reference_mean_difference": null,
+              "paired_em_reference_rmse_difference": null,
+              "paired_em_reference_valid": 0,
+              "parameter": "$\\tau_{2}$",
+              "parameter_kind": "tau",
+              "raw_interval": {
+                "all_attempts_bounds": [
+                  0.97,
+                  0.97
+                ],
+                "cover": 0.97,
+                "covered": 97,
+                "mean_ci_len": 41.55087480614439,
+                "valid": 100,
+                "wilson_95": [
+                  0.9154806357094724,
+                  0.9897454759759611
+                ]
+              },
+              "rmse": 11.476539153497498,
+              "se_valid": 100,
+              "transformed_interval": {
+                "all_attempts_bounds": [
+                  0.91,
+                  0.91
+                ],
+                "cover": 0.91,
+                "covered": 91,
+                "mean_ci_len": 41.912657691819696,
+                "valid": 100,
+                "wilson_95": [
+                  0.837737871472837,
+                  0.9519274599974348
+                ]
+              },
+              "true": 90.0
+            },
+            {
+              "attempted": 100,
+              "bias": 4.038870048535671,
+              "emp_se": 14.98828937528349,
+              "estimate_invalid": 0,
+              "estimate_valid": 100,
+              "mean": 104.03887004853567,
+              "mean_se": 16.33990041292517,
+              "mean_se_over_empirical_sd": 1.0901778050716422,
+              "paired_em_reference_max_abs_difference": null,
+              "paired_em_reference_mean_difference": null,
+              "paired_em_reference_rmse_difference": null,
+              "paired_em_reference_valid": 0,
+              "parameter": "$\\tau_{3}$",
+              "parameter_kind": "tau",
+              "raw_interval": {
+                "all_attempts_bounds": [
+                  0.99,
+                  0.99
+                ],
+                "cover": 0.99,
+                "covered": 99,
+                "mean_ci_len": 64.051232640609,
+                "valid": 100,
+                "wilson_95": [
+                  0.9455138038212946,
+                  0.9982325679358593
+                ]
+              },
+              "rmse": 15.450398101091835,
+              "se_valid": 100,
+              "transformed_interval": {
+                "all_attempts_bounds": [
+                  0.98,
+                  0.98
+                ],
+                "cover": 0.98,
+                "covered": 98,
+                "mean_ci_len": 65.12612753715338,
+                "valid": 100,
+                "wilson_95": [
+                  0.929988209271456,
+                  0.9944980324498376
+                ]
+              },
+              "true": 100.0
+            }
+          ]
+        }
+      },
+      "n": 200,
+      "p": 3,
+      "scenario": 1
+    }
+  ],
+  "datasets": 200,
+  "excluded_pilot_datasets": 4,
+  "interpretation": [
+    "The two mean model SEs use Louis and uncentred observation-score OPG information at identical saved estimates.",
+    "Empirical SD across repetitions is a separate reference, not a third information estimator.",
+    "Raw and marginal log/logit intervals are separate; neither is a joint simplex region.",
+    "R=100 near95% coverage implies Monte Carlo SE about2.18 percentage points; report Wilson intervals and valid denominators."
+  ],
+  "invalid_estimates": 0,
+  "invalid_louis": 0,
+  "invalid_opg": 0,
+  "maximum_abs_likelihood_difference": 0.0,
+  "new_datasets": 200,
+  "opg_failure_reasons": {},
+  "pilot_wall_seconds": 3.266502300999491,
+  "production_wall_seconds": 7.431706448000114,
+  "rank_deficient_opg": 0,
+  "refits": 0,
+  "runtime_by_sample_size": [
+    {
+      "attempted": 100,
+      "maximum_seconds": 0.17699732899927767,
+      "mean_seconds": 0.12234880969986989,
+      "median_seconds": 0.12164675100120803,
+      "n": 100,
+      "scope": "Original campaign worker: historical EM, five-start likelihood search, diagnostics and Louis inference"
+    },
+    {
+      "attempted": 100,
+      "maximum_seconds": 0.2016852189990459,
+      "mean_seconds": 0.1490681178100749,
+      "median_seconds": 0.1463462174988308,
+      "n": 200,
+      "scope": "Original campaign worker: historical EM, five-start likelihood search, diagnostics and Louis inference"
+    }
+  ],
+  "scope": "Scenario1 only; p3,k3; N100,N200; R100 each; no hypothesis tests",
+  "settings": {
+    "confidence_level": 0.95,
+    "em_max_iter": 200,
+    "em_timeout_seconds": 120,
+    "em_tol": 1e-06,
+    "gradient_tolerance": 1e-05,
+    "levels": [
+      0.01,
+      0.05,
+      0.1
+    ],
+    "max_iter": 1000,
+    "n_starts": 5,
+    "task_timeout_seconds": 300
+  },
+  "valid_louis_inference": 200,
+  "valid_opg_inference": 200,
+  "wall_seconds_including_pilot": 11.027316538000377
+}

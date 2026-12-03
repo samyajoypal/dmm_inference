@@ -16,6 +16,7 @@ from revision.likelihood import evaluate
 from revision.highdim_information import StructuredInformation
 from revision.precision_bias_correction import dirichlet_precision_bias_constant
 from revision.campaign_design import make_tasks
+from revision.consistency_extension import make_tasks as small_n_tasks, summarise_attempts
 from revision.moderate_benchmark_design import make_tasks as moderate_tasks
 from revision.precision_validation_production_worker import plan_specifications
 for name in ('revision.campaign_worker','revision.run_power_retry','revision.moderate_benchmark_runner',
@@ -27,6 +28,20 @@ for row in manifest['files']:
     assert hashlib.sha256((ROOT/row['path']).read_bytes()).hexdigest()==row['release_sha256'],row['path']
 historical_source_metadata()
 assert len(make_tasks(profile='full',include_null_centred=False))==8000
+extension=small_n_tasks()
+design=json.loads((ROOT/'configs/consistency_small_n_design.json').read_text())
+assert len(extension)==200
+assert [sum(t['n']==n for t in extension) for n in (100,200)]==[100,100]
+assert hashlib.sha256(json.dumps(extension,sort_keys=True,separators=(',',':')).encode()).hexdigest()==design['task_sha256_canonical_json']
+# Unavailable fits must remain in the attempted denominators for both methods.
+unavailable=[{'task':t,'error':'deliberate synthetic unavailable-fit check'} for t in extension]
+failed=summarise_attempts(unavailable,unavailable)
+assert failed['datasets']==200 and failed['valid_point_estimates']==0
+for cell in failed['cells']:
+    assert cell['attempted']==100
+    for method in cell['methods'].values():
+        assert len(method['parameters'])==24
+        assert all(p['attempted']==100 and p['estimate_valid']==0 and p['se_valid']==0 for p in method['parameters'])
 assert len(moderate_tasks('production'))==200
 specs=plan_specifications();assert len(specs)==400
 assert {s['p'] for s in specs}=={10000,15000}
@@ -45,4 +60,5 @@ for j in range(len(a)):
     numeric.append((dirichlet_precision_bias_constant(a+e)['bias_constant']-dirichlet_precision_bias_constant(a-e)['bias_constant'])/2e-4)
 assert_allclose(result['gradient'],numeric,rtol=2e-6,atol=2e-6)
 print('PASS: source hashes, imports, frozen designs, structured information and bias-gradient checks.')
+print('PASS: frozen N100/N200 tasks and unavailable-fit denominator checks.')
 print('Largest generated matrix: 200 observations by 3 parts. No fitting or production execution.')

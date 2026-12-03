@@ -40,9 +40,23 @@ A run directory must not already exist. `--limit 1` limits a simulation command 
 python reproduce.py original --reported-only --output runs/original
 ```
 
-This runs the four estimation scenarios, four sample sizes for consistency and uncertainty assessment, all four null-size experiments, and test T4 power, including its six-point curve. The complete original 8,000-dataset design, including the diagnostic T1–T3 power experiments, is available by omitting `--reported-only`. Only T4 is used for the paper's power presentation. Seeds, sample sizes and generating parameters come from `revision/campaign_design.py`. T4 uses the saved-data component-assignment search in `revision/run_power_retry.py`; initial records and subsequent search records are both retained.
+This runs the four estimation scenarios, the original consistency sample sizes **500, 1000, 5000 and 10000**, all four null-size experiments, and test T4 power, including its six-point curve. The complete original 8,000-dataset design, including the diagnostic T1–T3 power experiments, is available by omitting `--reported-only`. Only T4 is used for the paper's power presentation. Seeds, sample sizes and generating parameters come from `revision/campaign_design.py`. T4 uses the saved-data component-assignment search in `revision/run_power_retry.py`; initial records and subsequent search records are both retained.
 
 Each dataset produces JSON containing fitting diagnostics, parameter estimates, standard errors, interval endpoints and test results. `summary.json` reports bias, root mean squared error, empirical standard deviation, mean standard error, coverage and valid denominators. The historical sampling scheme and mean/precision starting fit are preserved; constrained models are maximised under their actual restrictions.
+
+## Smaller-sample consistency and uncertainty
+
+The complete Scenario 1 sample-size study uses **100, 200, 500, 1000, 5000 and 10000 observations**, with **100 datasets at each size**. The following command adds the two smallest sizes to the four original sizes; it does not change or rerun their results:
+
+```bash
+python reproduce.py consistency-small-n --output runs/consistency-small-n
+```
+
+This runs 200 production datasets at `N=100` and `N=200`. It retains Scenario 1's three components, three compositional parts, weights, means and precisions, and the same five-start fit and numerical acceptance rules. Data and fitting seeds are fixed separately in `revision/consistency_extension.py` and match the recorded production study; the four engineering-pilot datasets are excluded. There is no selection on bias, coverage or any favourable result.
+
+The output contains the task definitions, raw fitting records, paired Louis/outer-product-of-gradients (OPG) assessments, and `summary.json`/`summary.csv`. Both information calculations use the same point estimates. The summaries give bias, root mean squared error, empirical standard deviation, mean standard error, raw-scale 95% coverage and valid denominators for every parameter, with marginal transformed-interval sensitivities stored separately. Failures are retained and are never replaced. As elsewhere, `--limit 1` is an execution check only and must not be reported as a Monte Carlo study. The `original` command above and this extension together reproduce all six sample sizes.
+
+The recorded 200-dataset extension summaries are available as [JSON](results/consistency-small-n/summary.json) and [CSV](results/consistency-small-n/summary.csv). These are the saved production results, not outputs from an execution check. All results for the four larger sample sizes remain unchanged.
 
 ## Moderate-separation comparisons and component-number selection
 
